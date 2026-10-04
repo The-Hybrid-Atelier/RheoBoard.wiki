@@ -10,9 +10,17 @@ RheoBoard is open hardware for pneumatic retraction-extrusion measurements. The 
 two air pumps, one valve, an ESP32 with BLE, and a Qwiic MicroPressure sensor. On command, it runs
 a REP (retraction-extrusion pulse) and streams the pressure trace.
 
+## Where to start the build
+
+[Assembly instructions](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Assembly-instructions)
+
+## Community
+
+[Community](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Community)
+
 ## Start here
 
-1. [Step-by-step DIY build guide](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Build-Your-Own)
+1. [Step-by-step DIY build guide](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Assembly-instructions)
 2. [Custom PCB](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/README.md)
 
 ## DIY version
@@ -41,7 +49,7 @@ DIY module build. Read [`RheoBoard_PCB/README.md`](https://github.com/The-Hybrid
 - [Specifications](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Specifications)
 - [Safety](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Safety)
 - [FAQ](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/FAQ)
-- [Changelog](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Changelog)
+- [Versions](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Versions)
 - [Contributing](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Contributing)
 
 Pages still to be written:

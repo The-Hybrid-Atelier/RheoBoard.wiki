@@ -1,18 +1,67 @@
-[Home](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki)
-[Specifications](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Specifications)
-[Safety](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Safety)
-[FAQ](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/FAQ)
-[Assembly packets](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Assembly-packets)
-[Tools](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Tools)
-[Mods](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Mods)
-[Troubleshooting](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Troubleshooting)
-[Certification](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Certification)
-[Logo](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Logo)
-[Acknowledgements](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Acknowledgements)
-[Kit vendors](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Kit-vendors)
-[Community](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Community)
-[Citation](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Citation)
-[Assembly video](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Assembly-video)
-[Changelog](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Changelog)
-[Contributing](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Contributing)
-[Build Your Own Rheometer — Step-by-Step Guide](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Build-Your-Own)
+[Home](Home)
+
+### Getting Started
+
+- [Specifications](Specifications)
+- [Panel layout](Panel-layout)
+- [Safety](Safety)
+
+### Background
+
+- [Project goals](Project-goals)
+- [Part numbers](Part-numbers)
+- [Versions](Versions)
+
+### Building
+
+- [Build options](Build-options)
+- [Parts to buy](Parts-to-buy)
+- [Parts to 3D print](Parts-to-3D-print)
+- [Parts to laser-cut](Parts-to-laser-cut)
+- [Parts to machine](Parts-to-machine)
+- [Assembly tools](Assembly-tools)
+- [Assembly instructions](Assembly-instructions)
+- [Wiring](Wiring)
+- [Firmware](Firmware)
+
+### Using
+
+- [Connecting](Connecting)
+- [Power-on checks](Power-on-checks)
+- [Calibration and measurement](Calibration-and-measurement)
+
+### Maintenance
+
+- [Maintenance](Maintenance)
+
+### Extending
+
+- [Mods](Mods)
+- [Guidelines](Guidelines)
+
+### Troubleshooting
+
+- [Troubleshooting](Troubleshooting)
+
+### Contributing
+
+- [Contributing](Contributing)
+
+### Acknowledgements
+
+- [Acknowledgements](Acknowledgements)
+
+### FAQ
+
+- [FAQ](FAQ)
+
+### Pages still to be written
+
+- [Certification](Certification)
+- [Logo](Logo)
+- [Kit vendors](Kit-vendors)
+- [Citation](Citation)
+- [Assembly video](Assembly-video)
+- [Assembly packets](Assembly-packets)
+- [Community](Community)
+- [Tools](Tools)
