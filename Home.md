@@ -34,8 +34,9 @@ Supporting instructions:
 - [Firmware and OSC API](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/software)
 - [Sensing-tube CAD](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/connector)
 
-> **Build status:** The current panel files are Rev C
-> ([laser-cut panel](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/laser-cut/README.md)). Physical test-fit is still required.
+> **Build status:** A future enclosure concept — STEP exports and photos — is in
+> [`BuildYourOwn/cad/encloser/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser);
+> the editable source and print files are not in the repo yet.
 > OSHWA certification has not yet been submitted.
 
 ## Custom PCB
@@ -71,7 +72,6 @@ Linked statements already in the repository:
 - [PCB has no firmware](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/README.md)
 - [Connector meshes without an editable source](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/README.md)
 - [Enclosure STEP without an editable source](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/README.md)
-- [Rev C panel has not been test-fit](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/laser-cut/README.md)
 
 ## Repository layout
 
