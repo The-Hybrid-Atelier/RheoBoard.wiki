@@ -2,7 +2,7 @@
 
 ### A low-cost pneumatic rheometer for RheoMap, RheoData, and SlipAtlas
 
-Maintained by Charlie Vuong (The Hybrid Atelier at UT Arlington).
+Maintained by [Charlie Vuong](https://charlie-vuong.com) (The Hybrid Atelier at UT Arlington).
 
 <img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/images/teaser.jpg" alt="RheoBoard assembled bench prototype" width="480">
 
