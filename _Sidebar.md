@@ -11,6 +11,7 @@
 - [Project goals](Project-goals)
 - [Part numbers](Part-numbers)
 - [Versions](Versions)
+- [Certification](Certification)
 
 ### Building
 
@@ -57,7 +58,6 @@
 
 ### Pages still to be written
 
-- [Certification](Certification)
 - [Logo](Logo)
 - [Kit vendors](Kit-vendors)
 - [Citation](Citation)

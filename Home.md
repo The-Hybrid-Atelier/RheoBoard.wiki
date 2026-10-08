@@ -37,7 +37,8 @@ Supporting instructions:
 > **Build status:** A future enclosure concept — STEP exports and photos — is in
 > [`BuildYourOwn/cad/encloser/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser);
 > the editable source and print files are not in the repo yet.
-> OSHWA certification has not yet been submitted.
+> RheoBoard is OSHWA-certified open source hardware, UID
+> [US002865](https://certification.oshwa.org/us002865.html).
 
 ## Custom PCB
 
@@ -51,6 +52,7 @@ DIY module build. Read [`RheoBoard_PCB/README.md`](https://github.com/The-Hybrid
 - [Safety](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Safety)
 - [FAQ](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/FAQ)
 - [Versions](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Versions)
+- [Certification](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Certification)
 - [Contributing](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Contributing)
 
 Pages still to be written:
@@ -59,7 +61,6 @@ Pages still to be written:
 - [Tools](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Tools)
 - [Mods](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Mods)
 - [Troubleshooting](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Troubleshooting)
-- [Certification](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Certification)
 - [Logo](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Logo)
 - [Acknowledgements](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Acknowledgements)
 - [Kit vendors](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Kit-vendors)
@@ -104,8 +105,12 @@ Third-party parts, photos, datasheets, and libraries remain under their original
 are listed in [`BuildYourOwn/images/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/images/README.md) and
 [`BuildYourOwn/hardware/references/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/hardware/references/README.md).
 
-RheoBoard is not yet OSHWA-certified. Machine-readable project metadata and the current version
-are in [`okh-RheoBoard.yml`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/okh-RheoBoard.yml).
+<a href="https://certification.oshwa.org/us002865.html"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/oshwa-certification-mark-US002865-wide.svg" alt="OSHW certification mark US002865" height="48"></a>
+
+RheoBoard is certified open source hardware by the Open Source Hardware Association, UID
+[US002865](https://certification.oshwa.org/us002865.html) (certified 2026-10-08). See
+[Certification](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Certification). Machine-readable
+project metadata and the current version are in [`okh-RheoBoard.yml`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/okh-RheoBoard.yml).
 
 If you build or distribute a derived unit, do not imply that it is manufactured, sold, warranted,
 or endorsed by the original designer.

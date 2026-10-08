@@ -1,7 +1,31 @@
 # Certification
 
-License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
+License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE). This license does not cover the OSHWA certification mark files; see below.
 
-RheoBoard is not yet OSHWA-certified. OSHWA certification has not yet been submitted.
+<a href="https://certification.oshwa.org/us002865.html"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/oshwa-certification-mark-US002865-stacked.svg" alt="OSHW certification mark US002865" width="160"></a>
 
-TODO: OSHWA certification mark and number.
+RheoBoard is certified open source hardware by the
+[Open Source Hardware Association](https://www.oshwa.org/) (OSHWA).
+
+- UID: **US002865**
+- Certification date: 2026-10-08
+- Directory listing: https://certification.oshwa.org/us002865.html
+- Licenses on file: CERN-OHL-W-2.0 (hardware), MIT (software), CC-BY-SA-4.0 (documentation)
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/oshwa-license-facts.svg" alt="Open Source Licenses: hardware CERN-OHL-W-2.0, software MIT, documentation CC-BY-SA-4.0" width="360">
+
+## Mark files
+
+The mark SVGs are in the repository under
+[`docs/images/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/docs/images). The two
+mark files are OSHWA's templates from https://certification.oshwa.org with the UID filled in, the
+same output as the SVG buttons on the directory page. The license label comes from the
+[OSHWA facts generator](https://oshwa.github.io/certification-mark-generator/facts).
+
+The OSHW certification mark is a trademark used under the OSHWA Certification Mark License
+Agreement, not under this repository's licenses. Do not modify the mark. Follow the
+[usage guidelines](https://github.com/oshwa/certification-mark) when placing it on hardware or
+documentation.
+
+The certification covers RheoBoard as described in this repository. A derived or modified build is
+not covered by US002865 and should not carry this mark.
