@@ -28,17 +28,16 @@ a REP (retraction-extrusion pulse) and streams the pressure trace.
 Supporting instructions:
 
 - [Hardware and bill of materials](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/hardware/README.md)
-- [Laser-cut panel](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/laser-cut)
+- [3D-printed panel and enclosure](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser)
 - [Electronic wiring](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/hardware/electronic-wiring)
 - [Tube wiring](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/hardware/tube-wiring)
 - [Firmware and OSC API](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/software)
 - [Sensing-tube CAD](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/connector)
 
-> **Build status:** A future enclosure concept — STEP exports and photos — is in
-> [`BuildYourOwn/cad/encloser/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser);
-> the editable source and print files are not in the repo yet.
-> RheoBoard is OSHWA-certified open source hardware, UID
-> [US002865](https://certification.oshwa.org/us002865.html).
+> **Build status:** Version 2 uses a 3D-printed PLA panel and enclosure; print files and notes are in
+> [`BuildYourOwn/cad/encloser/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser). There are no laser-cut parts.
+> Version 1 (laser-cut panel) is OSHWA-certified open source hardware, UID
+> [US002865](https://certification.oshwa.org/us002865.html); version 2 is not certified yet.
 
 ## Custom PCB
 
@@ -80,8 +79,8 @@ Linked statements already in the repository:
 BuildYourOwn/
 ├── README.md              Step-by-step DIY build guide
 ├── hardware/              BOM, wiring, tube diagram, datasheets
-├── laser-cut/             Panel vectors and cutting instructions
-├── cad/                   Sensing-tube CAD; enclosure STEP exports
+├── cad/                   3D-printed panel and enclosure; sensing-tube CAD
+├── archive/               Version 1 laser-cut panel (archived)
 ├── software/              ESP32 firmware and API (DIY build)
 └── images/                Project and component photos
 
@@ -107,8 +106,9 @@ are listed in [`BuildYourOwn/images/README.md`](https://github.com/The-Hybrid-At
 
 <a href="https://certification.oshwa.org/us002865.html"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/oshwa-certification-mark-US002865-wide.svg" alt="OSHW certification mark US002865" height="48"></a>
 
-RheoBoard is certified open source hardware by the Open Source Hardware Association, UID
-[US002865](https://certification.oshwa.org/us002865.html) (certified 2026-10-08). See
+RheoBoard version 1 is certified open source hardware by the Open Source Hardware Association,
+UID [US002865](https://certification.oshwa.org/us002865.html) (certified 2026-10-08); its docs are
+at the [`v1` tag](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/v1). Version 2, the 3D-printed build on `main`, is not certified yet. See
 [Certification](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Certification). Machine-readable
 project metadata and the current version are in [`okh-RheoBoard.yml`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/okh-RheoBoard.yml).
 

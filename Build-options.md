@@ -2,7 +2,7 @@
 
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
 
-Claims below are already in [`README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/README.md) and [`RheoBoard_PCB/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/README.md). The DIY build comes first. The custom PCB comes second.
+The DIY build comes first and the custom PCB comes second, matching [`README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/README.md). Board details are in [`RheoBoard_PCB/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/README.md).
 
 ## DIY
 
@@ -10,7 +10,7 @@ Start with the [step-by-step DIY build guide](Assembly-instructions).
 
 The DIY version uses two air pumps, one valve, an ESP32 with BLE, and a Qwiic MicroPressure sensor. On command, it runs a REP (retraction-extrusion pulse) and streams the pressure trace.
 
-The current panel files are version 1 ([laser-cut panel](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/laser-cut/README.md)). A future enclosure concept — STEP exports and photos — is in [`BuildYourOwn/cad/encloser/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser); the editable source and print files are not in the repo yet.
+Version 2 uses a 3D-printed panel and enclosure ([print files and notes](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/README.md)). There are no laser-cut parts. The version 1 laser-cut panel, certified by OSHWA as US002865, is archived in [`BuildYourOwn/archive/laser-cut-v1/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/archive/laser-cut-v1).
 
 ## Custom PCB
 
