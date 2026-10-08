@@ -9,6 +9,7 @@ RheoBoard is certified open source hardware by the
 
 - UID: **US002865**
 - Certification date: 2026-10-08
+- Certified version: 1
 - Directory listing: https://certification.oshwa.org/us002865.html
 - Licenses on file: CERN-OHL-W-2.0 (hardware), MIT (software), CC-BY-SA-4.0 (documentation)
 
