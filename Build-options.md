@@ -10,7 +10,7 @@ Start with the [step-by-step DIY build guide](Assembly-instructions).
 
 The DIY version uses two air pumps, one valve, an ESP32 with BLE, and a Qwiic MicroPressure sensor. On command, it runs a REP (retraction-extrusion pulse) and streams the pressure trace.
 
-The current panel files are Rev C ([laser-cut panel](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/laser-cut/README.md)). A future enclosure concept — STEP exports and photos — is in [`BuildYourOwn/cad/encloser/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser); the editable source and print files are not in the repo yet.
+The current panel files are version 1 ([laser-cut panel](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/laser-cut/README.md)). A future enclosure concept — STEP exports and photos — is in [`BuildYourOwn/cad/encloser/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser); the editable source and print files are not in the repo yet.
 
 ## Custom PCB
 
