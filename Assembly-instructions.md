@@ -13,4 +13,4 @@ in the repository. This page does not repeat it.
 - [Step 05 — Calibrate and use](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/README.md#step-05-calibrate-and-use)
 
 **Next:** follow Step 01 in that guide. Parts are on [Parts to buy](Parts-to-buy); tools are on
-[Tools you need](Assembly-tools).
+[Tools you may need](Assembly-tools).

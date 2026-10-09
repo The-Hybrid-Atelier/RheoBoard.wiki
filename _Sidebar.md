@@ -9,7 +9,7 @@
 - [Build options](Build-options)
 - [Parts to buy](Parts-to-buy)
 - [Parts to 3D print](Parts-to-3D-print)
-- [Tools you need](Assembly-tools)
+- [Tools you may need](Assembly-tools)
 - [Build guide](Assembly-instructions)
 - [Panel layout](Panel-layout)
 - [Wiring](Wiring)

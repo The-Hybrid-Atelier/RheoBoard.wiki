@@ -16,7 +16,7 @@ See [Before you start](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main
 
 ## What tools does the build guide name?
 
-See [Tools you need](Assembly-tools).
+See [Tools you may need](Assembly-tools).
 
 ## How is the panel assembled?
 
@@ -46,7 +46,7 @@ TODO
 
 ## What tools are required beyond the build guide?
 
-See [Tools you need](Assembly-tools). TODO: tools the build needs that are not named in the
+See [Tools you may need](Assembly-tools). TODO: tools the build needs that are not named in the
 repository yet.
 
 ## What modifications are documented?

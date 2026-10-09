@@ -16,7 +16,7 @@ a REP (retraction-extrusion pulse) and streams the pressure trace.
 2. [Build options](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Build-options)
 3. [Parts to buy](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Parts-to-buy)
 4. [Parts to 3D print](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Parts-to-3D-print)
-5. [Tools you need](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Assembly-tools)
+5. [Tools you may need](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Assembly-tools)
 6. [Build guide](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Assembly-instructions)
 7. [Custom PCB](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/README.md)
 
