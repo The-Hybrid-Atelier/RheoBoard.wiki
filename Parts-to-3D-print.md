@@ -4,13 +4,13 @@ License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/
 
 ## Print these
 
-Enclosure sizes and likely roles are from
+Panel sizes and likely roles are from
 [`BuildYourOwn/cad/encloser/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/README.md).
 Sensing-tube and small-connector facts are from
 [`BuildYourOwn/cad/connector/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/README.md).
 Where that README leaves copy count, orientation, or supports open, the cell below is TODO.
 
-### Panel and enclosure
+### Panel
 
 Print in PLA on a Bambu Lab printer with the normal profile. Bambu Studio opens the STEP files
 directly. There are no STL or slicer project files for these parts yet. Files are in
@@ -19,13 +19,14 @@ directly. There are no STL or slicer project files for these parts yet. Files ar
 | File | Approx. size (mm) | Likely role | Copies |
 |---|---|---|---|
 | [`part/part_01_holes_4mm.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_01_holes_4mm.STEP) | 170 × 170 × 4 | Base panel, with 4 mm holes | TODO |
-| [`part/part_2.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_2.STEP) | 42.5 × 45 × 81 | Pump holder (the renders show two) | TODO |
+| [`part/part_2.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_2.STEP) | 42.5 × 45 × 81 | Pump holder | TODO |
 | [`part/part_03.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_03.STEP) | 45 × 12 × 15 | Small bracket, likely for the valve | TODO |
-| [`part/part_04.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_04.STEP) | about 195 wide | Enclosure body | TODO |
-| [`part/part_05.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_05.STEP) | 195 × 195 × 29 | Lid | TODO |
+| [`part/part_04.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_04.STEP) | about 195 wide | TODO | TODO |
+| [`part/part_05.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_05.STEP) | 195 × 195 × 29 | TODO | TODO |
 
-TODO: confirm each part's role and the number of copies. TODO: print orientation, supports, and
-any non-default settings per part.
+TODO: confirm each part's role and the number of copies. The annotated photo does not label
+`part_04.STEP` or `part_05.STEP`. TODO: print orientation, supports, and any non-default settings
+per part.
 
 [`Concept_v2.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/Concept_v2.STEP)
 is the full assembly, including the purchased components. The editable CAD project that produced

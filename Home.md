@@ -25,14 +25,14 @@ a REP (retraction-extrusion pulse) and streams the pressure trace.
 Supporting instructions:
 
 - [Hardware and bill of materials](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/hardware/README.md)
-- [3D-printed panel and enclosure](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser)
+- [3D-printed panel](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser)
 - [Electronic wiring](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/hardware/electronic-wiring)
 - [Tube wiring](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/hardware/tube-wiring)
 - [Firmware](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/firmware)
 - [RheoData notes](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/software/README.md)
 - [Sensing-tube CAD](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/connector)
 
-> **Build status:** Version 2 uses a 3D-printed PLA panel and enclosure; print files and notes are in
+> **Build status:** Version 2 uses a 3D-printed PLA panel; print files and notes are in
 > [`BuildYourOwn/cad/encloser/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser). There are no laser-cut parts.
 > Version 1 (laser-cut panel) is OSHWA-certified open source hardware, UID
 > [US002865](https://certification.oshwa.org/us002865.html); version 2 is not certified yet.
@@ -67,7 +67,7 @@ Linked statements already in the repository:
 
 - [Shared firmware and RheoData notes](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/firmware/README.md)
 - [Connector meshes without an editable source](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/README.md)
-- [Enclosure STEP without an editable source](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/README.md)
+- [Panel STEP files without an editable source](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/README.md)
 
 ## Repository layout
 
@@ -77,7 +77,7 @@ software/                  Shared RheoData notes (download and pairing are TODO)
 BuildYourOwn/
 ├── README.md              Step-by-step DIY build guide
 ├── hardware/              BOM, wiring, tube diagram, datasheets
-├── cad/                   3D-printed panel and enclosure; sensing-tube CAD
+├── cad/                   3D-printed panel; sensing-tube CAD
 ├── archive/               Version 1 laser-cut panel (archived)
 ├── software/              Pointer to /firmware and /software
 └── images/                Project and component photos

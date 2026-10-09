@@ -2,19 +2,26 @@
 
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
 
-Version 2 uses a 3D-printed panel inside a 3D-printed enclosure. The files and print notes are in
-[`BuildYourOwn/cad/encloser/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/README.md), and assembly is
+Version 2 mounts the parts on a flat 3D-printed panel. Print files and notes are in
+[`BuildYourOwn/cad/encloser/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/README.md). That folder name
+stays `BuildYourOwn/cad/encloser/`. Assembly is
 [Step 01 of the build guide](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/README.md#step-01-assemble-the-platform).
 
-<a href="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/cad/encloser/encloser_pic1.jpg"><img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/cad/encloser/encloser_pic1.jpg" alt="Version 2 enclosure render: two upright pumps in printed holders on the printed panel" width="700"></a>
+The placement reference is the annotated panel photo. The annotated panel file is `BuildYourOwn/cad/encloser/panel-annotated.pdf` and will show after the repo is pushed.
 
-<a href="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/cad/encloser/encloser_pic2.jpg"><img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/cad/encloser/encloser_pic2.jpg" alt="Version 2 enclosure render, top view with the lid removed" width="700"></a>
+Readable labels in that photo, and where they point:
 
-<a href="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/cad/encloser/encloser_pic3.jpg"><img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/cad/encloser/encloser_pic3.jpg" alt="Version 2 enclosure render, encloser_pic3.jpg" width="700"></a>
+- "3-D-printed panel" points at the flat panel.
+- "Air pump" appears twice, once on each pump along the top of the photo.
+- "Pressure sensor" points at the board between those pumps.
+- "ESP32 Thing Plus" points at the board on the left side of the photo.
+- "Qwiic Button" points at the board on the right side of the photo.
+- "Valve" points at the part in the center of the photo.
+- "L298N drivers" points at the two boards along the bottom of the photo. The callout does not say which board is which.
 
-From the renders: the two pumps stand upright in printed holders, with the valve between them and
-the L298N drivers behind the pumps.
+Hole positions are not labeled. TODO: which L298N board is the pump driver and which is the valve driver.
 
-Fasteners are 4 mm zip ties. A count is not stated. Board positions are not documented yet.
-The files stay in
-[`BuildYourOwn/cad/encloser/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser). TODO: describe `encloser_pic3.jpg`.
+Fasteners are 4 mm zip ties. A count is not stated.
+
+`encloser_pic1.jpg`, `encloser_pic2.jpg`, and `encloser_pic3.jpg` in
+[`BuildYourOwn/cad/encloser/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser) are CAD views stored beside the print files.
