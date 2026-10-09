@@ -25,9 +25,8 @@ From the [print notes](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main
 - Placement, from the renders: the two pumps stand upright in printed holders, with the valve
   between them and the L298N drivers behind the pumps
 
-Fasteners are 4 mm zip ties. A count is not stated. TODO: overall assembled size, and placement of
-the MPRLS, seesaw, ESP32, and Button. Those board positions stay open until the enclosure CAD is
-updated. The files stay in [`BuildYourOwn/cad/encloser/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser).
+Fasteners are 4 mm zip ties. A count is not stated. TODO: overall assembled size. Board positions
+are not documented yet. The files stay in [`BuildYourOwn/cad/encloser/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser).
 
 Component sizes, from the bill of materials and the component datasheets:
 

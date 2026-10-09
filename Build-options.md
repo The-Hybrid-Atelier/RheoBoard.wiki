@@ -22,4 +22,4 @@ From that README: this is a separate board from the DIY module build in `BuildYo
 
 ## Portable
 
-The same firmware and RheoData notes apply. USB uploads firmware to the SparkFun ESP32 Thing Plus. After upload, USB may be disconnected. Portable power is a single-cell LiPo on that board's JST connector. The vendored schematic says V_BATT should be a single-cell LiPo, 4.2 V maximum. TODO: the maintainer said 3–5 V; the datasheet maximum is 4.2 V. Confirm. No battery part number is specified.
+The same firmware and RheoData notes apply. USB uploads firmware to the SparkFun ESP32 Thing Plus. After upload, USB may be disconnected. Portable power is a [SparkFun Lithium Ion Battery 1500 mAh, IEC62133 certified (PRT-26059)](https://www.sparkfun.com/lithium-ion-battery-1500mah-iec62133-certified.html): nominal 3.7 V, and it plugs into that board's JST battery connector (schematic V_BATT, 4.2 V maximum).

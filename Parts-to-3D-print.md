@@ -51,7 +51,7 @@ of the build guide.
 
 ### Probe (print files not in the repo yet)
 
-The probe is a 3D-printed GL45 two-port cap, the [Adafruit 4661](https://www.adafruit.com/product/4661) tube, and a 3D-printed tube that fits GL45. Those two print files are not in this repository yet. TODO. [`sensing_tube.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.stl) and [`connector_small.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/connector_small.stl) are not those GL45 parts.
+Exactly two models are still to be added, both TODO because the files are not in this repository: one GL45 two-port cap, and one tube that connects to that GL45 cap. The probe also uses the [Adafruit 4661](https://www.adafruit.com/product/4661) tube. [`sensing_tube.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.stl) and [`connector_small.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/connector_small.stl) are not those parts.
 
 ## Meshes without an editable source
 
