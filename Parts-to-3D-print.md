@@ -46,6 +46,8 @@ Test-print both parts and verify the thread, luer, tubing, airflow, and leak-tig
 real hardware before use. Use these two files for the current sensing-system assembly unless the
 build instructions specify otherwise.
 
+`sensing_tube.stl` and `connector_small.stl` are not the probe.
+
 Printing both groups is
 [Step 01](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/README.md#step-01-assemble-the-platform)
 of the build guide.

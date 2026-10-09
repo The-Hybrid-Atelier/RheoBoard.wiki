@@ -62,6 +62,9 @@ Pages still to be written:
 - [Assembly video](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Assembly-video)
 - [Assembly packets](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Assembly-packets)
 - [Community](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Community)
+- [Troubleshooting](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Troubleshooting)
+- [Mods](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Mods)
+- [Acknowledgements](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Acknowledgements)
 
 Linked statements already in the repository:
 

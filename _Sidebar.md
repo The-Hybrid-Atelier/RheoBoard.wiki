@@ -27,7 +27,6 @@
 ### Care
 
 - [Maintenance](Maintenance)
-- [Troubleshooting](Troubleshooting)
 
 ### Background
 
@@ -43,16 +42,11 @@
 
 ### Extending
 
-- [Mods](Mods)
 - [Guidelines](Guidelines)
 
 ### Contributing
 
 - [Contributing](Contributing)
-
-### Acknowledgements
-
-- [Acknowledgements](Acknowledgements)
 
 ### FAQ
 
@@ -66,3 +60,6 @@
 - [Assembly video](Assembly-video)
 - [Assembly packets](Assembly-packets)
 - [Community](Community)
+- [Troubleshooting](Troubleshooting)
+- [Mods](Mods)
+- [Acknowledgements](Acknowledgements)
