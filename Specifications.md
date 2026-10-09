@@ -29,12 +29,12 @@ Fasteners are 4 mm zip ties. A count is not stated. TODO: overall assembled size
 
 Component sizes, from the bill of materials and the component datasheets:
 
-- <img src="img/air-pump-4699/air-pump-4699.jpg" width="480" alt="Adafruit 4699 air pump"> Pumps: Adafruit 4699 / ZR370-02PM, **58.2 × Ø27.0 mm nominal**
-- <img src="img/air-valve-4663/air-valve-4663.jpg" width="480" alt="Adafruit 4663 air valve"> VALVE2: Adafruit 4663 / FA0520E, **36.02 × 14.5 mm** top-view envelope
-- <img src="img/attiny1616-seesaw/attiny1616-seesaw.jpg" width="480" alt="Adafruit ATtiny1616 Breakout with seesaw"> ATtiny1616 seesaw: **25.5 × 17.8 mm**
-- <img src="img/esp32-thing-plus/esp32-thing-plus.jpg" width="480" alt="ESP32 Thing Plus"> ESP32 Thing Plus WRL-15663: **64.77 × 22.86 mm**
-- <img src="img/qwiic-micropressure/qwiic-micropressure.jpg" width="480" alt="Qwiic MicroPressure"> SparkFun MPRLS and <img src="img/qwiic-button/qwiic-button.jpg" width="480" alt="Qwiic Button"> Qwiic Button: **25.4 × 25.4 mm** each
-- <img src="img/l298n/l298n.jpg" width="248" alt="L298N"> L298N modules: generic module dimensions vary; check your exact boards
+- <img src="img/air-pump-4699/air-pump-4699.jpg" width="384" alt="Adafruit 4699 air pump"> Pumps: Adafruit 4699 / ZR370-02PM, **58.2 × Ø27.0 mm nominal**
+- <img src="img/air-valve-4663/air-valve-4663.jpg" width="384" alt="Adafruit 4663 air valve"> VALVE2: Adafruit 4663 / FA0520E, **36.02 × 14.5 mm** top-view envelope
+- <img src="img/attiny1616-seesaw/attiny1616-seesaw.jpg" width="384" alt="Adafruit ATtiny1616 Breakout with seesaw"> ATtiny1616 seesaw: **25.5 × 17.8 mm**
+- <img src="img/esp32-thing-plus/esp32-thing-plus.jpg" width="384" alt="ESP32 Thing Plus"> ESP32 Thing Plus WRL-15663: **64.77 × 22.86 mm**
+- <img src="img/qwiic-micropressure/qwiic-micropressure.jpg" width="384" alt="Qwiic MicroPressure"> SparkFun MPRLS and <img src="img/qwiic-button/qwiic-button.jpg" width="384" alt="Qwiic Button"> Qwiic Button: **25.4 × 25.4 mm** each
+- <img src="img/l298n/l298n.jpg" width="198" alt="L298N"> L298N modules: generic module dimensions vary; check your exact boards
 
 ## Bill of materials
 
