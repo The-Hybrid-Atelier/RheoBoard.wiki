@@ -22,6 +22,8 @@ Everyday wall power for the DIY build and for the PCB is that 12 V plug.
 
 ## Portable battery
 
+<img src="img/battery-prt-26059/battery-prt-26059.jpg" width="120" alt="SparkFun Lithium Ion Battery PRT-26059">
+
 Portable power for the SparkFun ESP32 Thing Plus is the [SparkFun Lithium Ion Battery 1500 mAh, IEC62133 certified (PRT-26059)](https://www.sparkfun.com/lithium-ion-battery-1500mah-iec62133-certified.html) plugged into its JST battery connector (nominal 3.7 V; vendored schematic V_BATT, 4.2 V maximum).
 
 ## Soldering

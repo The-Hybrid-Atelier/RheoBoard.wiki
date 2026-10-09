@@ -22,20 +22,19 @@ From the [print notes](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main
 - Parts: base panel about 170 × 170 × 4 mm with 4 mm holes, pump holders about 42.5 × 45 × 81 mm,
   and a small bracket (sizes approximate, from the STEP geometry). `part_04.STEP` is about 195 mm
   wide and `part_05.STEP` is about 195 × 195 × 29 mm. The annotated photo does not label those two files.
-- Placement is the annotated panel photo. The annotated panel file is `BuildYourOwn/cad/encloser/panel-annotated.pdf` and will show after the repo is pushed.
-  See [Panel layout](Panel-layout).
+- Placement is the annotated panel photo. <img src="img/panel/panel-annotated.jpg" width="240" alt="3D-printed panel"> The annotated panel file in the repository is `BuildYourOwn/cad/encloser/panel-annotated.pdf`. See [Panel layout](Panel-layout).
 
 Fasteners are 4 mm zip ties. A count is not stated. TODO: overall assembled size. The files stay in
 [`BuildYourOwn/cad/encloser/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser).
 
 Component sizes, from the bill of materials and the component datasheets:
 
-- Pumps: Adafruit 4699 / ZR370-02PM, **58.2 × Ø27.0 mm nominal**
-- VALVE2: Adafruit 4663 / FA0520E, **36.02 × 14.5 mm** top-view envelope
-- ATtiny1616 seesaw: **25.5 × 17.8 mm**
-- ESP32 Thing Plus WRL-15663: **64.77 × 22.86 mm**
-- SparkFun MPRLS and Qwiic Button: **25.4 × 25.4 mm** each
-- L298N modules: generic module dimensions vary; check your exact boards
+- <img src="img/air-pump-4699/air-pump-4699.jpg" width="80" alt="Adafruit 4699 air pump"> Pumps: Adafruit 4699 / ZR370-02PM, **58.2 × Ø27.0 mm nominal**
+- <img src="img/air-valve-4663/air-valve-4663.jpg" width="80" alt="Adafruit 4663 air valve"> VALVE2: Adafruit 4663 / FA0520E, **36.02 × 14.5 mm** top-view envelope
+- <img src="img/attiny1616-seesaw/attiny1616-seesaw.jpg" width="80" alt="Adafruit ATtiny1616 Breakout with seesaw"> ATtiny1616 seesaw: **25.5 × 17.8 mm**
+- <img src="img/esp32-thing-plus/esp32-thing-plus.jpg" width="80" alt="ESP32 Thing Plus"> ESP32 Thing Plus WRL-15663: **64.77 × 22.86 mm**
+- <img src="img/qwiic-micropressure/qwiic-micropressure.jpg" width="80" alt="Qwiic MicroPressure"> SparkFun MPRLS and <img src="img/qwiic-button/qwiic-button.jpg" width="80" alt="Qwiic Button"> Qwiic Button: **25.4 × 25.4 mm** each
+- <img src="img/l298n/l298n.jpg" width="80" alt="L298N"> L298N modules: generic module dimensions vary; check your exact boards
 
 ## Bill of materials
 
