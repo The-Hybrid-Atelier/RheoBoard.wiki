@@ -33,7 +33,6 @@
 - [Versions](Versions)
 - [Certification](Certification)
 - [Changelog](Changelog)
-- [Build Your Own](Build-Your-Own)
 
 ### Archive
 
