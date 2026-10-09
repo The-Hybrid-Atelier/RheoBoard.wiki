@@ -16,7 +16,7 @@ Print the flat panel in PLA on a Bambu Lab printer with the normal profile. Bamb
 directly. There are no STL or slicer project files for these parts yet. Files are in
 [`BuildYourOwn/cad/encloser/part/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser/part).
 
-<img src="img/panel/panel-annotated.jpg" width="240" alt="3D-printed panel">
+<img src="img/panel/panel-annotated.jpg" width="480" alt="3D-printed panel">
 
 | File | Approx. size (mm) | Likely role | Copies |
 |---|---|---|---|
@@ -58,7 +58,7 @@ of the build guide.
 
 Exactly two models are still to be added, both TODO because the files are not in this repository: one GL45 two-port cap, and one tube that connects to that GL45 cap. The probe also uses the [Adafruit 4661](https://www.adafruit.com/product/4661) tube.
 
-<img src="img/silicone-tube-4661/silicone-tube-4661.jpg" width="160" alt="Adafruit 4661 silicone tubing">
+<img src="img/silicone-tube-4661/silicone-tube-4661.jpg" width="480" alt="Adafruit 4661 silicone tubing">
 
 [`sensing_tube.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.stl) and [`connector_small.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/connector_small.stl) are not those parts.
 

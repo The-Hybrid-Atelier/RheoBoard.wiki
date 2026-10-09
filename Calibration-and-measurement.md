@@ -13,7 +13,7 @@ cup, or any other fluid container is also fine) and the probe. Exactly two model
 added, both TODO because the files are not in the repo: one GL45 two-port cap, and one tube that
 connects to that GL45 cap. The probe also uses the Adafruit 4661 tube.
 
-<img src="img/silicone-tube-4661/silicone-tube-4661.jpg" width="160" alt="Adafruit 4661 silicone tubing">
+<img src="img/silicone-tube-4661/silicone-tube-4661.jpg" width="480" alt="Adafruit 4661 silicone tubing">
 
 `sensing_tube.stl` and
 `connector_small.stl` are not those parts. RheoData download, pairing, the connected indicator,

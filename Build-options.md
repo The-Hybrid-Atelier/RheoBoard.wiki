@@ -12,10 +12,10 @@ Start with the [step-by-step DIY build guide](https://github.com/The-Hybrid-Atel
 
 The DIY version uses two air pumps, one valve, an ESP32 with BLE, and a Qwiic MicroPressure sensor. On command, it runs a REP (retraction-extrusion pulse) and streams the pressure trace.
 
-<img src="img/air-pump-4699/air-pump-4699.jpg" width="80" alt="Adafruit 4699 air pump">
-<img src="img/air-valve-4663/air-valve-4663.jpg" width="80" alt="Adafruit 4663 air valve">
-<img src="img/esp32-thing-plus/esp32-thing-plus.jpg" width="80" alt="ESP32 Thing Plus">
-<img src="img/qwiic-micropressure/qwiic-micropressure.jpg" width="80" alt="Qwiic MicroPressure">
+<img src="img/air-pump-4699/air-pump-4699.jpg" width="480" alt="Adafruit 4699 air pump">
+<img src="img/air-valve-4663/air-valve-4663.jpg" width="480" alt="Adafruit 4663 air valve">
+<img src="img/esp32-thing-plus/esp32-thing-plus.jpg" width="480" alt="ESP32 Thing Plus">
+<img src="img/qwiic-micropressure/qwiic-micropressure.jpg" width="480" alt="Qwiic MicroPressure">
 
 Version 2 uses a flat 3D-printed panel ([print files and notes](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/README.md)). There are no laser-cut parts. The version 1 laser-cut panel, certified by OSHWA as US002865, is archived in [`BuildYourOwn/archive/laser-cut-v1/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/archive/laser-cut-v1).
 
@@ -29,5 +29,5 @@ From that README: this is a separate board from the DIY module build in `BuildYo
 
 The same firmware and RheoData notes apply. USB uploads firmware to the SparkFun ESP32 Thing Plus. After upload, USB may be disconnected. Portable power is a [SparkFun Lithium Ion Battery 1500 mAh, IEC62133 certified (PRT-26059)](https://www.sparkfun.com/lithium-ion-battery-1500mah-iec62133-certified.html): nominal 3.7 V, and it plugs into that board's JST battery connector (schematic V_BATT, 4.2 V maximum).
 
-<img src="img/esp32-thing-plus/esp32-thing-plus.jpg" width="120" alt="ESP32 Thing Plus">
-<img src="img/battery-prt-26059/battery-prt-26059.jpg" width="120" alt="SparkFun Lithium Ion Battery PRT-26059">
+<img src="img/esp32-thing-plus/esp32-thing-plus.jpg" width="480" alt="ESP32 Thing Plus">
+<img src="img/battery-prt-26059/battery-prt-26059.jpg" width="480" alt="SparkFun Lithium Ion Battery PRT-26059">

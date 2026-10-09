@@ -14,9 +14,9 @@ Qwiic MicroPressure + Qwiic Button + Adafruit ATtiny1616 seesaw breakout). The s
 BLE device name in code are `2P1V_Adafruit`. USB uploads the sketch. After upload, USB may be
 disconnected. Portable power is a SparkFun Lithium Ion Battery 1500 mAh, IEC62133 certified (PRT-26059): nominal 3.7 V, and it plugs into the board's JST battery connector (schematic V_BATT, 4.2 V maximum).
 
-<img src="img/esp32-thing-plus/esp32-thing-plus.jpg" width="80" alt="ESP32 Thing Plus">
-<img src="img/l298n/l298n.jpg" width="80" alt="L298N">
-<img src="img/qwiic-micropressure/qwiic-micropressure.jpg" width="80" alt="Qwiic MicroPressure">
-<img src="img/qwiic-button/qwiic-button.jpg" width="80" alt="Qwiic Button">
-<img src="img/attiny1616-seesaw/attiny1616-seesaw.jpg" width="80" alt="Adafruit ATtiny1616 Breakout with seesaw">
-<img src="img/battery-prt-26059/battery-prt-26059.jpg" width="80" alt="SparkFun Lithium Ion Battery PRT-26059">
+<img src="img/esp32-thing-plus/esp32-thing-plus.jpg" width="480" alt="ESP32 Thing Plus">
+<img src="img/l298n/l298n.jpg" width="248" alt="L298N">
+<img src="img/qwiic-micropressure/qwiic-micropressure.jpg" width="480" alt="Qwiic MicroPressure">
+<img src="img/qwiic-button/qwiic-button.jpg" width="480" alt="Qwiic Button">
+<img src="img/attiny1616-seesaw/attiny1616-seesaw.jpg" width="480" alt="Adafruit ATtiny1616 Breakout with seesaw">
+<img src="img/battery-prt-26059/battery-prt-26059.jpg" width="480" alt="SparkFun Lithium Ion Battery PRT-26059">

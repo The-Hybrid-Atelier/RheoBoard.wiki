@@ -26,8 +26,8 @@ The orange **12 V DC** box is that adapter. Its line enters **L298N #1 (Pumps)**
 
 ## Portable battery
 
-<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/images/esp32-thing-plus.jpg" width="180" alt="SparkFun ESP32 Thing Plus, with the micro-USB connector and the JST battery socket">
-<img src="images/battery-prt-26059.jpg" width="180" alt="SparkFun Lithium Ion Battery PRT-26059 with its 2-pin plug">
+<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/images/esp32-thing-plus.jpg" width="480" alt="SparkFun ESP32 Thing Plus, with the micro-USB connector and the JST battery socket">
+<img src="images/battery-prt-26059.jpg" width="480" alt="SparkFun Lithium Ion Battery PRT-26059 with its 2-pin plug">
 
 Portable power for the SparkFun ESP32 Thing Plus is the [SparkFun Lithium Ion Battery 1500 mAh, IEC62133 certified (PRT-26059)](https://www.sparkfun.com/lithium-ion-battery-1500mah-iec62133-certified.html) plugged into its JST battery connector (nominal 3.7 V; vendored schematic V_BATT, 4.2 V maximum).
 
@@ -35,7 +35,7 @@ The first photo is that ESP32 board. Its 2-pin JST socket is the battery connect
 
 ## Soldering
 
-<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/images/l298n-motor-driver.jpg" width="220" alt="Generic L298N module with screw terminals and a pin header">
+<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/images/l298n-motor-driver.jpg" width="248" alt="Generic L298N module with screw terminals and a pin header">
 
 From the health and safety notice: the build involves soldered wiring. Risk: burns from soldering.
 
@@ -61,8 +61,8 @@ On the wiring diagram above, each L298N box labels **+5 V** as that board's own 
 
 ## Pumps on the 12 V rail
 
-<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/images/adafruit-4699-air-pump.jpg" width="180" alt="Adafruit 4699 air pump. The silver can is the motor.">
-<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/images/adafruit-4663-air-valve.jpg" width="180" alt="Adafruit 4663 6 V air valve">
+<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/images/adafruit-4699-air-pump.jpg" width="480" alt="Adafruit 4699 air pump. The silver can is the motor.">
+<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/images/adafruit-4663-air-valve.jpg" width="480" alt="Adafruit 4663 6 V air valve">
 
 From the health and safety notice: air pumps are ~4.5 V parts on a 12 V rail — limit duty cycle to avoid overheating.
 
