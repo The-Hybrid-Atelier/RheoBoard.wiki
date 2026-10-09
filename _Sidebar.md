@@ -39,10 +39,6 @@
 - [Laser-cut panel (archived version 1)](Parts-to-laser-cut)
 - [Parts to machine (not the current build)](Parts-to-machine)
 
-### Extending
-
-- [Guidelines](Guidelines)
-
 ### Contributing
 
 - [Contributing](Contributing)
