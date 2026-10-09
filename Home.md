@@ -10,18 +10,15 @@ RheoBoard is open hardware for pneumatic retraction-extrusion measurements. The 
 two air pumps, one valve, an ESP32 with BLE, and a Qwiic MicroPressure sensor. On command, it runs
 a REP (retraction-extrusion pulse) and streams the pressure trace.
 
-## Where to start the build
-
-[Assembly instructions](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Assembly-instructions)
-
-## Community
-
-[Community](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Community)
-
 ## Start here
 
-1. [Step-by-step DIY build guide](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Assembly-instructions)
-2. [Custom PCB](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/README.md)
+1. [Safety](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Safety)
+2. [Build options](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Build-options)
+3. [Parts to buy](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Parts-to-buy)
+4. [Parts to 3D print](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Parts-to-3D-print)
+5. [Tools you need](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Assembly-tools)
+6. [Build guide](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Assembly-instructions)
+7. [Custom PCB](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/README.md)
 
 ## DIY version
 
@@ -56,16 +53,12 @@ DIY module build. Read [`RheoBoard_PCB/README.md`](https://github.com/The-Hybrid
 
 Pages still to be written:
 
-- [Assembly packets](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Assembly-packets)
-- [Tools](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Tools)
-- [Mods](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Mods)
-- [Troubleshooting](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Troubleshooting)
 - [Logo](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Logo)
-- [Acknowledgements](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Acknowledgements)
 - [Kit vendors](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Kit-vendors)
-- [Community](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Community)
 - [Citation](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Citation)
 - [Assembly video](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Assembly-video)
+- [Assembly packets](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Assembly-packets)
+- [Community](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Community)
 
 Linked statements already in the repository:
 
