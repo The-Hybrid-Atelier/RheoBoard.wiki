@@ -2,10 +2,10 @@
 
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
 
-The ESP32 sketch is [`2P1V_Adafruit.ino`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/firmware/2P1V_Adafruit/2P1V_Adafruit.ino).
-Install steps are in the [Toolchain section](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/firmware/README.md#toolchain) of the
-firmware reference, [`firmware/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/firmware/README.md). That firmware, and the RheoData
-notes in [`software/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/software/README.md), apply to the DIY build, the PCB, and the
+The ESP32 sketch is [`2P1V_Adafruit.ino`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/2P1V_Adafruit/2P1V_Adafruit.ino).
+Install steps are in the [Toolchain section](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md#toolchain) of the
+firmware reference, [`code/firmware/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md). That firmware, and the RheoData
+notes in [`code/software/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/software/README.md), apply to the DIY build, the PCB, and the
 portable version.
 
 From that README: the entry point is `2P1V_Adafruit/2P1V_Adafruit.ino`, this design's 2 pumps, 1

@@ -28,8 +28,8 @@ Supporting instructions:
 - [Flat 3D-printed panel](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser)
 - [Electronic wiring](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/hardware/electronic-wiring)
 - [Tube wiring](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/hardware/tube-wiring)
-- [Firmware](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/firmware)
-- [RheoData notes](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/software/README.md)
+- [Firmware](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware)
+- [RheoData notes](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/software/README.md)
 - [Sensing-tube CAD](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/connector)
 
 > **Build status:** Version 2 uses a flat 3D-printed PLA panel; print files and notes are in
@@ -41,8 +41,8 @@ Supporting instructions:
 
 [`RheoBoard_PCB/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB) is a separate KiCad 10 board: schematic, layout, libraries,
 Gerbers, assembly BOM, and pick-and-place. Everyday wall power for this board is a 12 V plug.
-The firmware in [`firmware/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/firmware)
-and the RheoData notes in [`software/`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/software/README.md)
+The firmware in [`code/firmware/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware)
+and the RheoData notes in [`code/software/`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/software/README.md)
 apply to the DIY build, this PCB, and the portable version. Read [`RheoBoard_PCB/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/README.md) before ordering boards.
 
 ## Documentation
@@ -68,21 +68,22 @@ Pages still to be written:
 
 Linked statements already in the repository:
 
-- [Shared firmware and RheoData notes](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/firmware/README.md)
+- [Shared firmware and RheoData notes](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md)
 - [Connector meshes without an editable source](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/README.md)
 - [Panel STEP files without an editable source](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/README.md)
 
 ## Repository layout
 
 ```text
-firmware/                  Shared ESP32 sketch (DIY, PCB, and portable)
-software/                  Shared RheoData notes (download and pairing are TODO)
+code/
+├── firmware/              Shared ESP32 sketch (DIY, PCB, and portable)
+└── software/              Shared RheoData notes (download and pairing are TODO)
 BuildYourOwn/
 ├── README.md              Step-by-step DIY build guide
 ├── hardware/              BOM, wiring, tube diagram, datasheets
 ├── cad/                   Flat 3D-printed panel; sensing-tube CAD
 ├── archive/               Version 1 laser-cut panel (archived)
-├── software/              Pointer to /firmware and /software
+├── software/              Pointer to /code/firmware and /code/software
 └── images/                Project and component photos
 
 docs/                      Specifications, safety, FAQ, and pages still to be written

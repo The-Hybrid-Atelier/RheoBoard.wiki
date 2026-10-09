@@ -23,7 +23,7 @@ Version 2 uses a flat 3D-printed panel ([print files and notes](https://github.c
 
 [`RheoBoard_PCB/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB) is a separate KiCad 10 board: schematic, layout, libraries, Gerbers, assembly BOM, and pick-and-place. Everyday wall power for this board is a 12 V plug. Read [`RheoBoard_PCB/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/README.md) before ordering boards.
 
-From that README: this is a separate board from the DIY module build in `BuildYourOwn/`. The firmware in [`firmware/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/firmware) and the RheoData notes in [`software/`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/software/README.md) apply to the DIY build, this PCB, and the portable version. Open `RheoBoard_v1/RheoboardV1/1.kicad_pro` in KiCad 10. The board is a 1.6 mm, two-copper-layer layout. This board is a prototype.
+From that README: this is a separate board from the DIY module build in `BuildYourOwn/`. The firmware in [`code/firmware/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware) and the RheoData notes in [`code/software/`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/software/README.md) apply to the DIY build, this PCB, and the portable version. Open `RheoBoard_v1/RheoboardV1/1.kicad_pro` in KiCad 10. The board is a 1.6 mm, two-copper-layer layout. This board is a prototype.
 
 ## Portable
 
