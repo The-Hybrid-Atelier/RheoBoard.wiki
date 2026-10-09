@@ -6,7 +6,7 @@ These notes are [`CHANGELOG.md`](https://github.com/The-Hybrid-Atelier/RheoBoard
 
 ## Version 2 (in progress on `main`)
 
-The panel is now 3D printed in PLA (Bambu Lab printer, normal profile). Files and
+The panel is now a flat 3D-printed panel in PLA (Bambu Lab printer, normal profile). Files and
 notes are in [`BuildYourOwn/cad/encloser/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser). There are no laser-cut
 parts; the version 1 laser-cut panel is archived in
 [`BuildYourOwn/archive/laser-cut-v1/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/archive/laser-cut-v1). Version 2 is not

@@ -3,20 +3,17 @@
 ### Before you build
 
 - [Safety](Safety)
+
+### Building
+
 - [Build options](Build-options)
 - [Parts to buy](Parts-to-buy)
 - [Parts to 3D print](Parts-to-3D-print)
 - [Tools you need](Assembly-tools)
-
-### Build
-
 - [Build guide](Assembly-instructions)
 - [Panel layout](Panel-layout)
 - [Wiring](Wiring)
 - [Firmware](Firmware)
-
-### First run
-
 - [Power-on checks](Power-on-checks)
 - [Connecting](Connecting)
 
@@ -35,10 +32,13 @@
 - [Part numbers](Part-numbers)
 - [Versions](Versions)
 - [Certification](Certification)
-- [Parts to laser-cut](Parts-to-laser-cut)
-- [Parts to machine](Parts-to-machine)
 - [Changelog](Changelog)
 - [Build Your Own](Build-Your-Own)
+
+### Archive
+
+- [Laser-cut panel (archived version 1)](Parts-to-laser-cut)
+- [Parts to machine (not the current build)](Parts-to-machine)
 
 ### Extending
 

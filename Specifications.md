@@ -8,7 +8,7 @@ Figures on this page are already written in the [bill of materials](https://gith
 
 From the build guide:
 
-This simple rheometer is a pneumatic retraction-extrusion system with 2 air pumps + 1 valve on a 3D-printed panel, driven by an ESP32 over BLE and sensed by a Qwiic MicroPressure sensor.
+This simple rheometer is a pneumatic retraction-extrusion system with 2 air pumps + 1 valve on a flat 3D-printed panel, driven by an ESP32 over BLE and sensed by a Qwiic MicroPressure sensor.
 
 The sensing routine runs a REP (retraction-extrusion pulse) on command and streams a pressure trace.
 

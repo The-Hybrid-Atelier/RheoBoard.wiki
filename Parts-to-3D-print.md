@@ -12,7 +12,7 @@ Where that README leaves copy count, orientation, or supports open, the cell bel
 
 ### Panel
 
-Print in PLA on a Bambu Lab printer with the normal profile. Bambu Studio opens the STEP files
+Print the flat panel in PLA on a Bambu Lab printer with the normal profile. Bambu Studio opens the STEP files
 directly. There are no STL or slicer project files for these parts yet. Files are in
 [`BuildYourOwn/cad/encloser/part/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser/part).
 
