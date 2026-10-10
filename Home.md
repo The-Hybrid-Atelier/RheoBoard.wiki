@@ -1,7 +1,5 @@
 **Welcome to the RheoBoard wiki.**
 
-Maintained by [Charlie Vuong](https://charlie-vuong.com) (The Hybrid Atelier at UT Arlington).
-
 <img src="images/home-versions.png" width="720" alt="RheoBoard versions">
 
 RheoBoard is open hardware for RheoMap, RheoData, and SlipAtlas. It is a pneumatic retraction-extrusion measurement tool. A REP (retraction-extrusion pulse) is the measurement, and a pressure sensor streams the trace. It is for makers, students, and researchers who can use the Arduino IDE and read a wiring diagram. Soldering is only needed if headers or actuator leads are not already fitted. It is not a medical or safety-critical device.
@@ -23,3 +21,7 @@ Hardware designs are CERN-OHL-W-2.0. Firmware is MIT. Documentation is [CC BY-SA
 <a href="https://certification.oshwa.org/us002865.html"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/oshwa-certification-mark-US002865-wide.svg" alt="OSHW certification mark US002865" height="48"></a>
 
 Certified open source hardware, UID [US002865](https://certification.oshwa.org/us002865.html). The flat 3D-printed panel is not covered by that certification. See [Certification](Certification).
+
+## Author
+
+Created and maintained by Charlie Vuong (The Hybrid Atelier at UT Arlington).
