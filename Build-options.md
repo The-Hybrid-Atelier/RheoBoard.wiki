@@ -1,6 +1,6 @@
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
 
-Choose one path. Each section below repeats that path's page, including its picture. The separate pages stay: [DIY](DIY), [PCB](PCB), and [Portable](Portable).
+Choose one path. The DIY and Portable sections repeat those pages, including their pictures. The PCB section shows the block diagram and the submitted Rheoboard V1 placement. The separate pages stay: [DIY](DIY), [PCB](PCB), and [Portable](Portable).
 
 ## DIY
 
@@ -16,9 +16,13 @@ The DIY version uses two air pumps, one valve, an ESP32 with BLE, and a Qwiic Mi
 
 This is a separate KiCad 10 board: schematic, layout, libraries, Gerbers, assembly BOM, and pick-and-place. Everyday wall power is a 12 V plug. The board is a 1.6 mm, two-copper-layer layout. It is a prototype.
 
-<img src="images/pcb-v105-schematic-and-board.png" width="720" alt="v1.05 schematic on the left and v1.05 board on the right">
+<img src="images/custom-pcb-block-diagram.png" width="480" alt="Schematic. ESP32 Thing Plus block diagram: 12 V in, 3.3 V, valves at 6 V, pumps at 4.5 V.">
 
-Left is the v1.05 schematic. Right is the v1.05 board.
+Schematic
+
+<img src="images/pcb-v1-corrected-placement.png" width="480" alt="PCB. Submitted Rheoboard V1 top placement, order 8815214A_Y73 / SMT026093063736.">
+
+PCB
 
 **Next:** [BOM](BOM).
 
