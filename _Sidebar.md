@@ -31,21 +31,24 @@
 - [Safety](Safety)
 - [Calibration and measurement](Calibration-and-measurement)
 - [Tools you may need](Assembly-tools)
-- [Maintenance](Maintenance)
-- [FAQ](FAQ)
 - [Specifications](Specifications)
-- [Versions](Versions)
-- [Certification](Certification)
 - [Wiring](Wiring)
-- [Firmware](Firmware)
-- [Power-on checks](Power-on-checks)
-- [Connecting](Connecting)
 - [Laser-cut panel (archived version 1)](Parts-to-laser-cut)
 - [Parts to machine (not the current build)](Parts-to-machine)
+
+### Care
+
+- [Troubleshooting](Troubleshooting)
+- [FAQ](FAQ)
+- [Maintenance](Maintenance)
+
+### About
+
+- [Certification](Certification)
+- [Versions](Versions)
 
 ### Pages still to be written
 
 - [Assembly video](Assembly-video)
 - [Community](Community)
-- [Troubleshooting](Troubleshooting)
 - [Acknowledgements and Citation](Acknowledgements-and-Citation)

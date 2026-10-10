@@ -35,24 +35,12 @@ See [Step 03 of the assembly instructions](Assembly-instructions#step-03-install
 
 See [Step 05 of the assembly instructions](Assembly-instructions#step-05-calibrate-and-use). Calibrate is [one section](Assembly-instructions#calibrate); measuring is the [next](Assembly-instructions#measure).
 
-## Where are the assembly packets?
-
-TODO
-
 ## What tools are required beyond the build guide?
 
 See [Tools you may need](Assembly-tools). TODO: tools the build needs that are not named in the
 repository yet.
 
-## What modifications are documented?
-
-TODO
-
 ## How do I troubleshoot a build?
-
-TODO
-
-## Where is the logo?
 
 TODO
 
@@ -61,14 +49,6 @@ TODO
 TODO
 
 ## Where is the community?
-
-TODO
-
-## Who sells a kit?
-
-TODO
-
-## How do I cite this project?
 
 TODO
 
