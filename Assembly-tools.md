@@ -2,12 +2,11 @@
 
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
 
-This is the one tools list for the DIY build. The [build guide](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/README.md) lists
-the same tools before Step 01. The [Tools](Tools) page points here.
+This is the tool list for the DIY build.
 
 ## Named in the build guide
 
-- 3D printer: Bambu Lab, PLA, normal profile (see the [print notes](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/README.md))
+- 3D printer: Bambu Lab, PLA, normal profile
 - Flush cutters
 - Wire strippers, small screwdriver, and multimeter
 - Soldering iron and solder only if headers or wire leads are not already fitted
@@ -16,9 +15,11 @@ the same tools before Step 01. The [Tools](Tools) page points here.
 
 ## Also named for those steps
 
-- **Bambu Studio**, for the panel STEP files. The [print notes](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/README.md) say Bambu Studio opens STEP files directly, and that there are no STL or slicer project files for those parts yet.
-- **A slicer or mesh viewer**, for the sensing-tube STL files. The [connector README](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/README.md) says to open the STL in your preferred slicer or mesh viewer.
-- **Arduino IDE 2.x**, for Step 03. The [firmware reference](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md#toolchain) toolchain table names Arduino IDE 2.x.
-- **git**, for the manual library install in that same firmware reference (`git clone` of ThingPlusBLEOSC).
+- **Bambu Studio**, for the panel STEP files. It opens STEP files directly. There are no STL or slicer project files for those parts yet.
+- **A slicer or mesh viewer**, for the sensing-tube STL files.
+- **Arduino IDE 2.x**, for Step 03.
+- **git**, for the manual library install (`git clone` of ThingPlusBLEOSC).
 
 TODO: tools the build needs that are not named in the repository yet.
+
+**Next:** [Build guide](Assembly-instructions).

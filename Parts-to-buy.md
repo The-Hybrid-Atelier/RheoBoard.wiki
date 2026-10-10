@@ -22,3 +22,5 @@ Photos below are so a builder can recognize the part. Vendor photos stay under t
 Fasteners are 4 mm zip ties. A count is not stated. Sample container: a GL45 lab reagent bottle is recommended. A beaker, cup, or any other fluid container is also fine. Between samples, rinse the tube with water.
 
 Everyday wall power for the DIY build and the PCB is a 12 V plug. Pump and valve current does not go through the ESP32 5 V pin.
+
+**Next:** [Parts to 3D print](Parts-to-3D-print).

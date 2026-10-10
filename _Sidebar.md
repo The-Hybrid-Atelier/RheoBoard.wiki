@@ -11,6 +11,9 @@
 - [Parts to 3D print](Parts-to-3D-print)
 - [Tools you may need](Assembly-tools)
 - [Build guide](Assembly-instructions)
+
+### Reference
+
 - [Panel layout](Panel-layout)
 - [Wiring](Wiring)
 - [Firmware](Firmware)
