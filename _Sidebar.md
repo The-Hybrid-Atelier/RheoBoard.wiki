@@ -41,4 +41,5 @@
 ### About
 
 - [Certification](Certification)
+- [Disclaimer](Disclaimer)
 - [Versions](Versions)
