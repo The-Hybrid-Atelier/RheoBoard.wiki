@@ -4,24 +4,24 @@
 
 - [Build options](Build-options)
 
-#### DIY
+#### RheoBoardOTS - DIY
 
-- [DIY](DIY)
+- [RheoBoardOTS - DIY](RheoBoardOTS-‐-DIY)
 - [Parts to buy](Parts-to-buy)
 - [Parts to 3D print](Parts-to-3D-print)
 - [Assembly instructions](Assembly-instructions)
 - [Code](Code)
 
-#### PCB
+#### RheoBoard_v1 - PCB
 
-- [PCB](PCB)
+- [RheoBoard_v1 - PCB](RheoBoard_v1-‐-PCB)
 - [BOM](BOM)
 - [PCB KiCad design](PCB-KiCad-design)
 - [Code](Code)
 
-#### Portable
+#### RheoBoardPipette - Portable
 
-- [Portable](Portable)
+- [RheoBoardPipette - Portable](RheoBoardPipette-‐-Portable)
 - [Portable parts to buy](Portable-parts-to-buy)
 - [Portable parts to 3D print](Portable-parts-to-3D-print)
 - [Code](Code)

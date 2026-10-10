@@ -1,14 +1,14 @@
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
 
-Answers for the DIY path point at the [assembly instructions](Assembly-instructions), which write the steps on that page.
+Answers for RheoBoardOTS - DIY point at the [assembly instructions](Assembly-instructions), which write the steps on that page.
 
 ## Do I need soldering, CAD, or a custom PCB?
 
-See the [assembly instructions](Assembly-instructions). Basic soldering is not required if the boards already have headers and the actuator leads are prepared. You need Arduino IDE familiarity and the ability to read a wiring diagram. The DIY path does not require CAD or a custom PCB. The PCB path is separate.
+See the [assembly instructions](Assembly-instructions). Basic soldering is not required if the boards already have headers and the actuator leads are prepared. You need Arduino IDE familiarity and the ability to read a wiring diagram. RheoBoardOTS - DIY does not require CAD or a custom PCB. RheoBoard_v1 - PCB is separate.
 
 ## Where are the parts, design files, and software?
 
-DIY parts are on [Parts to buy](Parts-to-buy) and [Parts to 3D print](Parts-to-3D-print). Firmware is in [`code/firmware/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware). RheoData notes are in [`code/software/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software).
+RheoBoardOTS - DIY parts are on [Parts to buy](Parts-to-buy) and [Parts to 3D print](Parts-to-3D-print). Firmware is in [`code/firmware/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware). RheoData notes are in [`code/software/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software).
 
 ## What tools does the build guide name?
 

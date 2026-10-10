@@ -4,6 +4,6 @@ The same firmware and RheoData notes apply. USB uploads firmware to the SparkFun
 
 <img src="images/portable-concept.jpg" width="480" alt="Packaging concept for a compact stack">
 
-Packaging concept. Board, battery, and connector dimensions must be measured. There is no separate portable enclosure in the repository.
+Packaging concept. Board, battery, and connector dimensions must be measured. There is no separate RheoBoardPipette - Portable enclosure in the repository.
 
 **Next:** [Portable parts to buy](Portable-parts-to-buy).
