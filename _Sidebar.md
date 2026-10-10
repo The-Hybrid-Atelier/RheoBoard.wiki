@@ -2,6 +2,7 @@
 
 ### Start here
 
+- [What is REP?](What-is-REP)
 - [Build options](Build-options)
 
 #### RheoBoardOTS - DIY
