@@ -3,52 +3,44 @@
 ### Building
 
 - [Build options](Build-options)
+
+#### DIY
+
 - [Parts to buy](Parts-to-buy)
 - [Parts to 3D print](Parts-to-3D-print)
-- [Tools you may need](Assembly-tools)
-- [Build guide](Assembly-instructions)
+- [Assembly instructions](Assembly-instructions)
 
-### After building
+#### PCB
+
+- [PCB bill of materials](PCB-bill-of-materials)
+- [PCB KiCad design](PCB-KiCad-design)
+- [PCB firmware and software](PCB-firmware-and-software)
+
+#### Portable
+
+- [Portable parts to buy](Portable-parts-to-buy)
+- [Portable parts to 3D print](Portable-parts-to-3D-print)
+- [Portable firmware and software](Portable-firmware-and-software)
+
+### Helpful
 
 - [Safety](Safety)
-
-### Reference
-
-- [Panel layout](Panel-layout)
+- [Calibration and measurement](Calibration-and-measurement)
+- [Tools you may need](Assembly-tools)
+- [Maintenance](Maintenance)
+- [FAQ](FAQ)
+- [Specifications](Specifications)
+- [Project goals](Project-goals)
+- [Versions](Versions)
+- [Certification](Certification)
+- [Changelog](Changelog)
+- [Contributing](Contributing)
 - [Wiring](Wiring)
 - [Firmware](Firmware)
 - [Power-on checks](Power-on-checks)
 - [Connecting](Connecting)
-
-### Measure
-
-- [Calibration and measurement](Calibration-and-measurement)
-
-### Care
-
-- [Maintenance](Maintenance)
-
-### Background
-
-- [Specifications](Specifications)
-- [Project goals](Project-goals)
-- [Part numbers](Part-numbers)
-- [Versions](Versions)
-- [Certification](Certification)
-- [Changelog](Changelog)
-
-### Archive
-
 - [Laser-cut panel (archived version 1)](Parts-to-laser-cut)
 - [Parts to machine (not the current build)](Parts-to-machine)
-
-### Contributing
-
-- [Contributing](Contributing)
-
-### FAQ
-
-- [FAQ](FAQ)
 
 ### Pages still to be written
 
@@ -61,3 +53,4 @@
 - [Troubleshooting](Troubleshooting)
 - [Mods](Mods)
 - [Acknowledgements](Acknowledgements)
+- [Part numbers](Part-numbers)

@@ -1,4 +1,4 @@
-# Build guide
+# Assembly instructions
 
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
 
@@ -16,6 +16,8 @@ Everyday wall power is a 12 V plug. It feeds the pump and valve supplies. Pump a
 
 <img src="img/panel/panel-annotated.jpg" width="480" alt="Annotated photo of the 3D-printed panel">
 
+The same photo is [`img/panel/panel-annotated.pdf`](img/panel/panel-annotated.pdf), copied from `BuildYourOwn/cad/encloser/panel-annotated.pdf`. That folder name stays `BuildYourOwn/cad/encloser/`. `encloser_pic1.jpg`, `encloser_pic2.jpg`, and `encloser_pic3.jpg` in [`img/panel/`](img/panel) are CAD views copied from beside the print files.
+
 **You need:** PLA; the two air pumps, the valve, the pressure sensor, the ESP32 Thing Plus, the Qwiic Button, and the two L298N drivers; a Value Plastics FTLLB220-6005 fitting; Adafruit 4661 silicone tubing (1 m, 3 mm ID, 5 mm OD, air only); 4 mm zip ties. A zip-tie count is not stated. Tools: a 3D printer, Bambu Studio, and a slicer for the STL files.
 
 ### Print
@@ -27,7 +29,7 @@ Everyday wall power is a 12 V plug. It feeds the pump and valve supplies. Pump a
 
 ### Mount
 
-5. Place the parts to match the photo. "Air pump" appears twice, once on each pump along the top. "Pressure sensor" is the board between the pumps. "ESP32 Thing Plus" is on the left. "Qwiic Button" is on the right. "Valve" is in the center. "L298N drivers" are the two boards along the bottom. The callout does not say which L298N is which. Hole positions are not labeled.
+5. Place the parts to match the photo. "3-D-printed panel" points at the flat panel. "Air pump" appears twice, once on each pump along the top. "Pressure sensor" is the board between the pumps. "ESP32 Thing Plus" is on the left. "Qwiic Button" is on the right. "Valve" is in the center. "L298N drivers" are the two boards along the bottom. The callout does not say which L298N is which. Hole positions are not labeled.
 6. Fasten with 4 mm zip ties.
 7. Confirm cable and tube clearance.
 
@@ -68,6 +70,8 @@ Reversing the pump motor wires does not flip airflow. The ZR370-02PM draws air i
 **Next:** Step 03 on this page.
 
 ## Step 03: Install firmware
+
+The sketch is in [`code/firmware/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware). The entry point is [`code/firmware/2P1V_Adafruit/2P1V_Adafruit.ino`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/2P1V_Adafruit/2P1V_Adafruit.ino). RheoData notes are in [`code/software/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software). Those two folders are shared by the DIY build, the PCB, and the portable version. Download, pairing, the connected indicator, and how to start and name a REP are still TODO in `code/software/`.
 
 **You need:** a data-capable micro-USB cable, a computer, Arduino IDE 2.x, and git.
 

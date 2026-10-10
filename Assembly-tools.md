@@ -21,5 +21,3 @@ This is the tool list for the DIY build.
 - **git**, for the manual library install (`git clone` of ThingPlusBLEOSC).
 
 TODO: tools the build needs that are not named in the repository yet.
-
-**Next:** [Build guide](Assembly-instructions).

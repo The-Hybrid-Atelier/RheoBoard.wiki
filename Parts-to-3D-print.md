@@ -50,13 +50,11 @@ build instructions specify otherwise.
 
 `sensing_tube.stl` and `connector_small.stl` are not the probe.
 
-**Next:** [Tools you may need](Assembly-tools).
-
 ### Probe (print files not in the repo yet)
 
 Exactly two models are still to be added, both TODO because the files are not in this repository: one GL45 two-port cap, and one tube that connects to that GL45 cap. The probe also uses the [Adafruit 4661](https://www.adafruit.com/product/4661) tube.
 
-<img src="img/silicone-tube-4661/silicone-tube-4661.jpg" width="480" alt="Adafruit 4661 silicone tubing">
+<img src="img/silicone-tube-4661/silicone-tube-4661.jpg" width="384" alt="Adafruit 4661 silicone tubing">
 
 [`sensing_tube.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.stl) and [`connector_small.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/connector_small.stl) are not those parts.
 
@@ -69,3 +67,5 @@ added:
 - `connector_small.stl` — current small connector (also in "Print these" above)
 - `connector_big.stl` — alternate larger connector
 - `sensing_tube_open.stl` — alternate open tube
+
+**Next:** [Assembly instructions](Assembly-instructions).

@@ -22,7 +22,7 @@ From the [print notes](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main
 - Parts: base panel about 170 × 170 × 4 mm with 4 mm holes, pump holders about 42.5 × 45 × 81 mm,
   and a small bracket (sizes approximate, from the STEP geometry). `part_04.STEP` is about 195 mm
   wide and `part_05.STEP` is about 195 × 195 × 29 mm. The annotated photo does not label those two files.
-- Placement is the annotated panel photo. <img src="img/panel/panel-annotated.jpg" width="480" alt="3D-printed panel"> The annotated panel file in the repository is `BuildYourOwn/cad/encloser/panel-annotated.pdf`. See [Panel layout](Panel-layout).
+- Placement is the annotated panel photo. <img src="img/panel/panel-annotated.jpg" width="480" alt="3D-printed panel"> The annotated panel file in the repository is `BuildYourOwn/cad/encloser/panel-annotated.pdf`. The readable labels are in Step 01 of the [assembly instructions](Assembly-instructions).
 
 Fasteners are 4 mm zip ties. A count is not stated. TODO: overall assembled size. The files stay in
 [`BuildYourOwn/cad/encloser/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser).
