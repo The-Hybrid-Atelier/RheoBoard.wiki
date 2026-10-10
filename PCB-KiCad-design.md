@@ -10,7 +10,7 @@ The other `.kicad_sch` files in `RheoboardV1/` are separate block drawings (powe
 
 Everyday wall power for this board is a 12 V plug.
 
-Gerbers for that v1 board are in `RheoBoard_PCB/RheoBoard_v1/Gerber/`. Drills are in `RheoBoard_PCB/RheoBoard_v1/Drill/`. The v1 assembly workbook is the archived file named on the bill of materials page. Pick-and-place for that v1 board is `RheoBoard_PCB/RheoBoard_v1/CPL/CPL.csv`. Re-export those outputs from `1.kicad_pcb` after any layout change.
+Gerbers for that v1 board are in `RheoBoard_PCB/RheoBoard_v1/Gerber/`. Drills are in `RheoBoard_PCB/RheoBoard_v1/Drill/`. The v1 assembly workbook is the archived file named on the [BOM](BOM) page. Pick-and-place for that v1 board is `RheoBoard_PCB/RheoBoard_v1/CPL/CPL.csv`. Re-export those outputs from `1.kicad_pcb` after any layout change.
 
 ## v1.05 project
 
@@ -24,4 +24,4 @@ That revision is an untested hardware revision. It is not approved for repeated 
 
 The custom-board block diagram shows 12 V in, the ESP32 Thing Plus, the Qwiic and I2C devices, a 6 V valve rail, and a 4.5 V pump rail. 12 V comes in at the top. The ESP32 Thing Plus sits in the center. The pressure sensor and Qwiic devices are on the left. This diagram is not a full v1.05 qualification.
 
-**Next:** [PCB firmware and software](PCB-firmware-and-software).
+**Next:** [Code](Code).

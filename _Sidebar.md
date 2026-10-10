@@ -6,21 +6,25 @@
 
 #### DIY
 
+- [DIY](DIY)
 - [Parts to buy](Parts-to-buy)
 - [Parts to 3D print](Parts-to-3D-print)
 - [Assembly instructions](Assembly-instructions)
+- [Code](Code)
 
 #### PCB
 
-- [PCB bill of materials](PCB-bill-of-materials)
+- [PCB](PCB)
+- [BOM](BOM)
 - [PCB KiCad design](PCB-KiCad-design)
-- [PCB firmware and software](PCB-firmware-and-software)
+- [Code](Code)
 
 #### Portable
 
+- [Portable](Portable)
 - [Portable parts to buy](Portable-parts-to-buy)
 - [Portable parts to 3D print](Portable-parts-to-3D-print)
-- [Portable firmware and software](Portable-firmware-and-software)
+- [Code](Code)
 
 ### Helpful
 

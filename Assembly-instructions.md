@@ -128,4 +128,6 @@ Defaults, held in RAM for this power cycle: pull power 54%, pull time 315 ms, pu
 
 **You should now see:** three repeatable traces from a triad, then the sample's pressure trace in RheoData. TODO: an example of a good trace.
 
-**Next:** between samples, rinse the tube with water.
+Between samples, rinse the tube with water.
+
+**Next:** [Code](Code).
