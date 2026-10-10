@@ -41,14 +41,11 @@
 - [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
 - [Maintenance](Maintenance)
+- [Community](Community)
 
 ### About
 
 - [Certification](Certification)
 - [Versions](Versions)
-
-### Pages still to be written
-
 - [Assembly video](Assembly-video)
-- [Community](Community)
 - [Acknowledgements and Citation](Acknowledgements-and-Citation)
