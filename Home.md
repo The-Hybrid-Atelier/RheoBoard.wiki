@@ -1,16 +1,16 @@
-# RheoBoard
-
 **Welcome to the RheoBoard wiki.**
 
 Maintained by [Charlie Vuong](https://charlie-vuong.com) (The Hybrid Atelier at UT Arlington).
 
 <img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/images/teaser.jpg" alt="RheoBoard assembled bench prototype" width="384">
 
-RheoBoard is an open-hardware pneumatic rheometer for RheoMap, RheoData, and SlipAtlas. Two air pumps and one valve run a retraction-extrusion pulse (REP). A pressure sensor streams the trace. The current build is a flat 3D-printed panel. There are no laser-cut parts.
+RheoBoard is open hardware for RheoMap, RheoData, and SlipAtlas. It is a pneumatic retraction-extrusion measurement tool. A REP (retraction-extrusion pulse) is the measurement, and a pressure sensor streams the trace. It is for makers, students, and researchers who can use the Arduino IDE and read a wiring diagram. Soldering is only needed if headers or actuator leads are not already fitted. It is not a medical or safety-critical device.
 
-RheoBoard is open hardware for pneumatic retraction-extrusion measurements. The DIY version uses two air pumps, one valve, an ESP32 with BLE, and a Qwiic MicroPressure sensor. On command, it runs a REP (retraction-extrusion pulse) and streams the pressure trace.
+Shared code is the [`2P1V_Adafruit`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/2P1V_Adafruit/2P1V_Adafruit.ino) sketch in [`code/firmware`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware) and the RheoData notes in [`code/software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software). Download, pairing, and how to start a REP are still TODO. The three ways to build are chosen on [Build options](Build-options):
 
-Bench research and teaching instrument for characterizing the pneumatic pressure response of soft/viscous samples. Built and operated by makers, students, and researchers comfortable with the Arduino IDE and reading wiring diagrams. Soldering is only needed when headers or actuator leads are not already fitted. Not a medical or safety-critical device.
+- **DIY:** version 2, in progress, a flat 3D-printed PLA panel with two air pumps, one valve, an ESP32 with BLE, and a Qwiic MicroPressure sensor. The current build has no laser-cut parts. Version 1, the archived laser-cut panel, is the OSHWA-certified build, UID [US002865](https://certification.oshwa.org/us002865.html), certified 2026-10-08. Version 2 is not certified yet.
+- **PCB:** a separate KiCad 10 prototype. Everyday wall power is a 12 V plug. It uses the same shared firmware and RheoData notes.
+- **Portable:** an ESP32 Thing Plus, a Qwiic MicroPressure sensor, and the SparkFun PRT-26059 battery (nominal 3.7 V, JST, schematic V_BATT 4.2 V max). The portable 3D-printed parts are not in the repo yet. The packaging picture is a concept; dimensions are not measured.
 
 ## Kicking off a RheoBoard build
 
