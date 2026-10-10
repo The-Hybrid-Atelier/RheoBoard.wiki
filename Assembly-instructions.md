@@ -131,5 +131,3 @@ Defaults, held in RAM for this power cycle: pull power 54%, pull time 315 ms, pu
 Between samples, rinse the tube with water.
 
 **Next:** [Code](Code).
-
-License: CC BY-SA 4.0 — see [Certification](Certification).

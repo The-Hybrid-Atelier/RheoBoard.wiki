@@ -6,5 +6,3 @@ parts in that build.
 
 The KiCad board in [`RheoBoard_PCB/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB) is a separate prototype. Its silkscreen name
 "Rheoboard V1" is the board's own label.
-
-License: CC BY-SA 4.0 — see [Certification](Certification).

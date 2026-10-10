@@ -74,5 +74,3 @@ A REP runs `BASELINE → RETRACT → EXTRUDE → RELAX` in a fixed 1500 ms windo
 The extrude drive ramps from `push/ramp/start` to `push/power` over `push/ramp/time`, then holds at `push/power` for the remainder of `push/time`.
 
 OSC address descriptions, serial commands, and the phase diagram are in the firmware reference.
-
-License: CC BY-SA 4.0 — see [Certification](Certification).

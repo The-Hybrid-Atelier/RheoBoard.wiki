@@ -5,5 +5,3 @@ This is a separate KiCad 10 board: schematic, layout, libraries, Gerbers, assemb
 Left is the v1.05 schematic. Right is the v1.05 board.
 
 **Next:** [BOM](BOM).
-
-License: CC BY-SA 4.0 — see [Certification](Certification).

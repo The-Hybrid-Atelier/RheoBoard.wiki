@@ -18,7 +18,7 @@ Hardware designs are CERN-OHL-W-2.0. Firmware is MIT. Documentation is [CC BY-SA
 
 <a href="https://certification.oshwa.org/us002865.html"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/oshwa-certification-mark-US002865-wide.svg" alt="OSHW certification mark US002865" height="48"></a>
 
-Certified open source hardware, UID [US002865](https://certification.oshwa.org/us002865.html). The flat 3D-printed panel is not covered by that certification. See [Certification](Certification).
+Certified open source hardware, UID [US002865](https://certification.oshwa.org/us002865.html). The flat 3D-printed panel is not covered by that certification.
 
 ## Author
 

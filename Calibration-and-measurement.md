@@ -12,5 +12,3 @@ connects to that GL45 cap. The probe also uses the Adafruit 4661 tube.
 
 `sensing_tube.stl` and
 `connector_small.stl` are not those parts.
-
-License: CC BY-SA 4.0 — see [Certification](Certification).

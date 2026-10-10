@@ -5,5 +5,3 @@ RheoBoardOTS - DIY uses two air pumps, one valve, an ESP32 with BLE, and a Qwiic
 <img src="images/diy-annotated.jpg" width="480" alt="Annotated photo of the RheoBoardOTS - DIY panel">
 
 **Next:** [Parts to buy](Parts-to-buy).
-
-License: CC BY-SA 4.0 — see [Certification](Certification).

@@ -26,5 +26,3 @@ Restart Arduino IDE after the clone.
 6. After upload, USB may be disconnected. On RheoBoardPipette - Portable, plug the PRT-26059 battery into the ESP32 JST connector.
 
 **You should now see:** `2P1V_Adafruit initialized` in Serial Monitor at 115200.
-
-License: CC BY-SA 4.0 — see [Certification](Certification).

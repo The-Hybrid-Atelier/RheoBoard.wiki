@@ -24,5 +24,3 @@ Sample container: a GL45 lab reagent bottle is recommended. A beaker, cup, or an
 Pumps are rated about 4.5–5 V and the valve about 6 V. Adafruit's about 50% pump duty-cycle recommendation describes intermittent run time, not a 50% PWM ceiling. Firmware may use brief higher-PWM pulses. The pumps should not run continuously.
 
 **Next:** [Parts to 3D print](Parts-to-3D-print).
-
-License: CC BY-SA 4.0 — see [Certification](Certification).

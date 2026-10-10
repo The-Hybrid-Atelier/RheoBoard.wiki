@@ -7,5 +7,3 @@ Buy these parts for the portable path. This page does not add parts beyond the o
 | <img src="img/battery-prt-26059/battery-prt-26059.jpg" width="384" alt="SparkFun Lithium Ion Battery PRT-26059"> | [SparkFun Lithium Ion Battery 1500 mAh, IEC62133 certified (PRT-26059)](https://www.sparkfun.com/lithium-ion-battery-1500mah-iec62133-certified.html) | 1 | Nominal 3.7 V, 1500 mAh, terminated with a 2-pin JST-PH connector (2 mm pin spacing), with built-in protection. It plugs into the ESP32 Thing Plus JST battery connector. Existing docs name this pack as portable power for the ESP32. The battery powers the ESP32 only. |
 
 **Next:** [Portable parts to 3D print](Portable-parts-to-3D-print).
-
-License: CC BY-SA 4.0 — see [Certification](Certification).

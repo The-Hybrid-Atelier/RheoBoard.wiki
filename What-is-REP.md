@@ -7,5 +7,3 @@ Hoang Vuong and Cesar Torres describe this routine in [RheoMap: Mapping Inks, Ge
 In the shared firmware, a REP runs `BASELINE → RETRACT → EXTRUDE → RELAX` in a fixed 1500 ms window. That timing is in [`code/firmware/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md).
 
 **Next:** [Build options](Build-options).
-
-License: CC BY-SA 4.0 — see [Certification](Certification).

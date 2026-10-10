@@ -17,5 +17,3 @@ This is the tool list for the DIY build.
 - **A slicer or mesh viewer**, for the sensing-tube STL files.
 - **Arduino IDE 2.x**, for Step 03.
 - **git**, for the manual library install (`git clone` of ThingPlusBLEOSC).
-
-License: CC BY-SA 4.0 — see [Certification](Certification).

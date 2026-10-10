@@ -35,5 +35,3 @@ See [Step 05 of the assembly instructions](Assembly-instructions#step-05-calibra
 ## What tools are required beyond the build guide?
 
 See [Tools you may need](Assembly-tools).
-
-License: CC BY-SA 4.0 — see [Certification](Certification).

@@ -62,5 +62,3 @@ added:
 - `sensing_tube_open.stl` — alternate open tube
 
 **Next:** [Assembly instructions](Assembly-instructions).
-
-License: CC BY-SA 4.0 — see [Certification](Certification).

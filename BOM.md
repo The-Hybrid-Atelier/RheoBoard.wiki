@@ -22,5 +22,3 @@ The original v1 workbook is [`BOM_RheoboardV1_JLCSMT.xlsx`](https://github.com/T
 JLCPCB's corrected top placement for the submitted Rheoboard V1 assembly. Order 8815214A_Y73, SMT job SMT026093063736. The silkscreen in the image reads Rheoboard V1. This file is the supplier's placement interpretation for that order. A new v1.05 order requires a new placement preview matching the revised BOM and placement export.
 
 **Next:** [PCB KiCad design](PCB-KiCad-design).
-
-License: CC BY-SA 4.0 — see [Certification](Certification).
