@@ -26,6 +26,13 @@
 - [Portable parts to 3D print](Portable-parts-to-3D-print)
 - [Code](Code)
 
+### Debug
+
+- [Troubleshooting](Troubleshooting)
+- [FAQ](FAQ)
+- [Maintenance](Maintenance)
+- [Community](Community)
+
 ### Helpful
 
 - [Safety](Safety)
@@ -35,13 +42,6 @@
 - [Wiring](Wiring)
 - [Laser-cut panel (archived version 1)](Parts-to-laser-cut)
 - [Parts to machine (not the current build)](Parts-to-machine)
-
-### Debug
-
-- [Troubleshooting](Troubleshooting)
-- [FAQ](FAQ)
-- [Maintenance](Maintenance)
-- [Community](Community)
 
 ### About
 
