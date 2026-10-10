@@ -1,3 +1,9 @@
+Shared code is the [`2P1V_Adafruit`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/2P1V_Adafruit/2P1V_Adafruit.ino) sketch in [`code/firmware`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware) and the RheoData notes in [`code/software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software). The three ways to build are:
+
+- **RheoBoardOTS - DIY:** a flat 3D-printed PLA panel with two air pumps, one valve, an ESP32 with BLE, and a Qwiic MicroPressure sensor. There are no laser-cut parts in that build.
+- **RheoBoard_v1 - PCB:** a separate KiCad 10 prototype. Everyday wall power is a 12 V plug. It uses the same shared firmware and RheoData notes.
+- **RheoBoardPipette - Portable:** an ESP32 Thing Plus, a Qwiic MicroPressure sensor, and the SparkFun PRT-26059 battery (nominal 3.7 V, JST, schematic V_BATT 4.2 V max). The RheoBoardPipette - Portable 3D-printed parts are not in the repo yet. The packaging picture is a concept; dimensions are not measured.
+
 Choose one path. The RheoBoardOTS - DIY and RheoBoardPipette - Portable sections repeat those pages, including their pictures. The RheoBoard_v1 - PCB section shows the block diagram and the submitted Rheoboard V1 placement. The separate pages stay: [Main (DIY)](Main-(DIY)), [Main (PCB)](Main-(PCB)), and [Main (Portable)](Main-(Portable)).
 
 ## RheoBoardOTS - DIY
