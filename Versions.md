@@ -2,25 +2,9 @@ License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/
 
 These notes are [`CHANGELOG.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/CHANGELOG.md).
 
-## Version 2 (in progress on `main`)
-
-The panel is now a flat 3D-printed panel in PLA (Bambu Lab printer, normal profile). Files and
+The current DIY hardware is a flat 3D-printed panel in PLA (Bambu Lab printer, normal profile). Files and
 notes are in [`BuildYourOwn/cad/encloser/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser). There are no laser-cut
-parts; the version 1 laser-cut panel is archived in
-[`BuildYourOwn/archive/laser-cut-v1/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/archive/laser-cut-v1). Version 2 is not
-OSHWA-certified yet.
-
-## Version 1
-
-Documentation frozen at the [`v1` tag](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/v1).
-
-Version 1 is the version certified by OSHWA.
-
-2026-10-08: certified as open source hardware by OSHWA, UID
-[US002865](https://certification.oshwa.org/us002865.html). See
-[Certification](Certification).
-
-Version 1 used a laser-cut acrylic panel with zip-tied components.
+parts in that build.
 
 The KiCad board in [`RheoBoard_PCB/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB) is a separate prototype. Its silkscreen name
-"Rheoboard V1" is the board's own label, not this DIY release.
+"Rheoboard V1" is the board's own label.

@@ -1,6 +1,6 @@
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
 
-Build version 2, the flat 3D-printed panel. Version 1 is the archived laser-cut panel.
+The current DIY hardware is the flat 3D-printed panel. There are no laser-cut parts in that build.
 
 Everyday wall power is a 12 V plug. It feeds the pump and valve supplies. Pump and valve current does not go through the ESP32 5 V pin. USB uploads the firmware. After upload, USB may be disconnected. Portable power is the SparkFun Lithium Ion Battery 1500 mAh, IEC62133 certified (PRT-26059): nominal 3.7 V, plugged into the ESP32 Thing Plus JST battery connector (schematic V_BATT, 4.2 V maximum).
 

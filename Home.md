@@ -8,7 +8,7 @@ RheoBoard is open hardware for RheoMap, RheoData, and SlipAtlas. It is a pneumat
 
 Shared code is the [`2P1V_Adafruit`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/2P1V_Adafruit/2P1V_Adafruit.ino) sketch in [`code/firmware`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware) and the RheoData notes in [`code/software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software). The three ways to build are chosen on [Build options](Build-options):
 
-- **RheoBoardOTS - DIY:** version 2, in progress, a flat 3D-printed PLA panel with two air pumps, one valve, an ESP32 with BLE, and a Qwiic MicroPressure sensor. The current build has no laser-cut parts. Version 1, the archived laser-cut panel, is the OSHWA-certified build, UID [US002865](https://certification.oshwa.org/us002865.html), certified 2026-10-08. Version 2 is not certified yet.
+- **RheoBoardOTS - DIY:** a flat 3D-printed PLA panel with two air pumps, one valve, an ESP32 with BLE, and a Qwiic MicroPressure sensor. There are no laser-cut parts in that build.
 - **RheoBoard_v1 - PCB:** a separate KiCad 10 prototype. Everyday wall power is a 12 V plug. It uses the same shared firmware and RheoData notes.
 - **RheoBoardPipette - Portable:** an ESP32 Thing Plus, a Qwiic MicroPressure sensor, and the SparkFun PRT-26059 battery (nominal 3.7 V, JST, schematic V_BATT 4.2 V max). The RheoBoardPipette - Portable 3D-printed parts are not in the repo yet. The packaging picture is a concept; dimensions are not measured.
 
@@ -22,4 +22,4 @@ Hardware designs are CERN-OHL-W-2.0. Firmware is MIT. Documentation is [CC BY-SA
 
 <a href="https://certification.oshwa.org/us002865.html"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/oshwa-certification-mark-US002865-wide.svg" alt="OSHW certification mark US002865" height="48"></a>
 
-Version 1 is certified open source hardware, UID [US002865](https://certification.oshwa.org/us002865.html) (certified 2026-10-08). Version 2, the 3D-printed build, is not certified yet.
+Certified open source hardware, UID [US002865](https://certification.oshwa.org/us002865.html) (certified 2026-10-08). The flat 3D-printed panel is not covered by that certification. See [Certification](Certification).
