@@ -1,9 +1,5 @@
 [Home](Home)
 
-### Before you build
-
-- [Safety](Safety)
-
 ### Building
 
 - [Build options](Build-options)
@@ -11,6 +7,10 @@
 - [Parts to 3D print](Parts-to-3D-print)
 - [Tools you may need](Assembly-tools)
 - [Build guide](Assembly-instructions)
+
+### After building
+
+- [Safety](Safety)
 
 ### Reference
 
