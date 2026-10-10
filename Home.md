@@ -18,4 +18,4 @@ Certified open source hardware, UID [US002865](https://certification.oshwa.org/u
 
 ## Author
 
-Created and maintained by Charlie Vuong (The Hybrid Atelier at UT Arlington).
+Created and maintained by [Charlie Vuong](https://charlie-vuong.com) (The Hybrid Atelier at UT Arlington).
