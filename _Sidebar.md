@@ -48,13 +48,7 @@
 
 ### Pages still to be written
 
-- [Logo](Logo)
-- [Kit vendors](Kit-vendors)
-- [Citation](Citation)
 - [Assembly video](Assembly-video)
-- [Assembly packets](Assembly-packets)
 - [Community](Community)
 - [Troubleshooting](Troubleshooting)
-- [Mods](Mods)
-- [Acknowledgements](Acknowledgements)
-- [Part numbers](Part-numbers)
+- [Acknowledgements and Citation](Acknowledgements-and-Citation)
