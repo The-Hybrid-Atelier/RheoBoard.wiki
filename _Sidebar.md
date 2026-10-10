@@ -4,33 +4,27 @@
 
 - [Build options](Build-options)
 
-<details>
-<summary>DIY</summary>
+#### DIY
 
 - [DIY](DIY)
 - [Parts to buy](Parts-to-buy)
 - [Parts to 3D print](Parts-to-3D-print)
 - [Assembly instructions](Assembly-instructions)
 - [Code](Code)
-</details>
 
-<details>
-<summary>PCB</summary>
+#### PCB
 
 - [PCB](PCB)
 - [BOM](BOM)
 - [PCB KiCad design](PCB-KiCad-design)
 - [Code](Code)
-</details>
 
-<details>
-<summary>Portable</summary>
+#### Portable
 
 - [Portable](Portable)
 - [Portable parts to buy](Portable-parts-to-buy)
 - [Portable parts to 3D print](Portable-parts-to-3D-print)
 - [Code](Code)
-</details>
 
 ### Debug
 
