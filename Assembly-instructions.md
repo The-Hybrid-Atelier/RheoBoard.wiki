@@ -57,6 +57,8 @@ Leave micro-USB and the 12 V adapter disconnected.
 
 ### Connect the tubing
 
+The pump and valve plumbing is switched-port "flip" plumbing.
+
 8. PUMP1 side port (inlet) goes to the valve metal pole. PUMP1 tubing port (outlet) is open to atmosphere.
 9. PUMP2 tubing port (outlet) goes to the valve plastic pole. PUMP2 side port (inlet) is open to atmosphere.
 10. The valve common port is the shared line. The pressure sensor is teed into that line. The chamber/nozzle is the open end of the sensed line. TODO: the tee part, the length of each run, and how the sensing tube, small connector, and FTLLB220-6005 fitting join that line.
