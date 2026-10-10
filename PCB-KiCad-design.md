@@ -1,5 +1,3 @@
-# PCB KiCad design
-
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
 
 Open [`RheoBoard_PCB/RheoBoard_v1/RheoboardV1/1.kicad_pro`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1/RheoboardV1/1.kicad_pro) in KiCad 10.

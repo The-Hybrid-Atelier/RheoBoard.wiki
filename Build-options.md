@@ -1,5 +1,3 @@
-# Build options
-
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
 
 Choose one path. Each section below ends with the first page of that path.

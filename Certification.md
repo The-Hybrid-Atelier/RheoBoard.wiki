@@ -1,5 +1,3 @@
-# Certification
-
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE). This license does not cover the OSHWA certification mark files; see below.
 
 <a href="https://certification.oshwa.org/us002865.html"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/oshwa-certification-mark-US002865-stacked.svg" alt="OSHW certification mark US002865" width="160"></a>

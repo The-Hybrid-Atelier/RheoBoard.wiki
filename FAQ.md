@@ -1,5 +1,3 @@
-# FAQ
-
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
 
 Answers for the DIY path point at the [assembly instructions](Assembly-instructions), which write the steps on that page.

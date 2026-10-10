@@ -1,5 +1,3 @@
-# Wiring
-
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
 
 - [Electronic wiring](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/hardware/electronic-wiring/README.md) — 2 pumps, 1 valve

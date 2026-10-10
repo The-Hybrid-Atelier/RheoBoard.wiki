@@ -1,5 +1,3 @@
-# Assembly instructions
-
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
 
 Build version 2, the flat 3D-printed panel. Open items are marked TODO. Version 1 is the archived laser-cut panel.

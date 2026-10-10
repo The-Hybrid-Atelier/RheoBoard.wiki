@@ -1,5 +1,3 @@
-# PCB bill of materials
-
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
 
 Order the current v1.05 board from the two purchasing files below. The archived v1 workbook is not the v1.05 order file.

@@ -1,5 +1,3 @@
-# Calibration and measurement
-
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
 
 [Step 05 — Calibrate and use](Assembly-instructions#step-05-calibrate-and-use) of the assembly instructions is split into two headings:

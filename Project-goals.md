@@ -1,5 +1,3 @@
-# Project goals
-
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
 
 Sentences below are already in [`README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/README.md) or in the `intended-use` field of [`okh-RheoBoard.yml`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/okh-RheoBoard.yml).

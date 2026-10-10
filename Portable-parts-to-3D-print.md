@@ -1,5 +1,3 @@
-# Portable parts to 3D print
-
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
 
 There is no separate portable enclosure in the repository. Print the current-build files below. Where copy count, orientation, or supports are still open, the cell is TODO.

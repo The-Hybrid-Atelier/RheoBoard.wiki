@@ -1,5 +1,3 @@
-# Parts to buy
-
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
 
 Buy these parts for the DIY panel. Photos are so a builder can recognize the part. Vendor photos stay under their owners' terms. Sources are in [`img/README.md`](img/README.md). A TODO row names a part the build uses whose exact type, size, or quantity is not documented yet.
