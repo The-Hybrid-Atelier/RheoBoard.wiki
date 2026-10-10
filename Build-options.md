@@ -21,7 +21,15 @@ Version 2 uses a flat 3D-printed panel. There are no laser-cut parts. The versio
 
 ## Custom PCB
 
-This is a separate KiCad 10 board: schematic, layout, libraries, Gerbers, assembly BOM, and pick-and-place. Everyday wall power is a 12 V plug. Open `RheoBoard_v1/RheoboardV1/1.kicad_pro` in KiCad 10. The board is a 1.6 mm, two-copper-layer layout. It is a prototype. The same firmware and RheoData notes apply to the DIY build, this PCB, and the portable version.
+This is a separate KiCad 10 board: schematic, layout, libraries, Gerbers, assembly BOM, and pick-and-place. Everyday wall power is a 12 V plug. The board is a 1.6 mm, two-copper-layer layout. It is a prototype. The same firmware and RheoData notes apply to the DIY build, this PCB, and the portable version.
+
+<img src="images/pcb-v1-corrected-placement.png" width="480" alt="JLCPCB corrected top placement for Rheoboard V1">
+
+JLCPCB's corrected top placement for the submitted Rheoboard V1 assembly. Order 8815214A_Y73, SMT job SMT026093063736.
+
+<img src="images/custom-pcb-block-diagram.png" width="576" alt="Custom PCB block diagram with the ESP32 Thing Plus">
+
+Block diagram of that board. 12 V comes in at the top. The ESP32 Thing Plus sits in the center. The pressure sensor and Qwiic devices are on the left. The valve rail is 6 V and the pump rail is 4.5 V.
 
 ## Portable
 
