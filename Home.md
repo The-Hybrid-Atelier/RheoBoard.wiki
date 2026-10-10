@@ -2,7 +2,9 @@
 
 Maintained by [Charlie Vuong](https://charlie-vuong.com) (The Hybrid Atelier at UT Arlington).
 
-<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/images/teaser.jpg" alt="RheoBoard assembled bench prototype" width="384">
+<img src="images/home-versions.png" width="720" alt="(a) DIY version, (b) DIY enclosure concept, (c) PCB v1, (d) Portable">
+
+Panel (d) is a packaging concept. Board, battery, and connector dimensions are not measured.
 
 RheoBoard is open hardware for RheoMap, RheoData, and SlipAtlas. It is a pneumatic retraction-extrusion measurement tool. A REP (retraction-extrusion pulse) is the measurement, and a pressure sensor streams the trace. It is for makers, students, and researchers who can use the Arduino IDE and read a wiring diagram. Soldering is only needed if headers or actuator leads are not already fitted. It is not a medical or safety-critical device.
 
