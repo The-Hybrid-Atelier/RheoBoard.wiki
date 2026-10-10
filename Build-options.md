@@ -1,6 +1,6 @@
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
 
-Choose one path. The RheoBoardOTS - DIY and RheoBoardPipette - Portable sections repeat those pages, including their pictures. The RheoBoard_v1 - PCB section shows the block diagram and the submitted Rheoboard V1 placement. The separate pages stay: [RheoBoardOTS - DIY](RheoBoardOTS-‐-DIY), [RheoBoard_v1 - PCB](RheoBoard_v1-‐-PCB), and [RheoBoardPipette - Portable](RheoBoardPipette-‐-Portable).
+Choose one path. The RheoBoardOTS - DIY and RheoBoardPipette - Portable sections repeat those pages, including their pictures. The RheoBoard_v1 - PCB section shows the block diagram and the submitted Rheoboard V1 placement. The separate pages stay: [Main (DIY)](Main-(DIY)), [Main (PCB)](Main-(PCB)), and [Main (Portable)](Main-(Portable)).
 
 ## RheoBoardOTS - DIY
 
