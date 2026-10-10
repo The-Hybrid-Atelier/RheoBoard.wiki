@@ -1,7 +1,5 @@
 # Tools you may need
 
-License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
-
 This is the tool list for the DIY build.
 
 ## Named in the build guide
@@ -20,3 +18,4 @@ This is the tool list for the DIY build.
 - **Arduino IDE 2.x**, for Step 03.
 - **git**, for the manual library install (`git clone` of ThingPlusBLEOSC).
 
+License: CC BY-SA 4.0 — see [Certification](Certification).

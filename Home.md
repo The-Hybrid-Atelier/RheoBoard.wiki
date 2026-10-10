@@ -18,7 +18,7 @@ Ready to build? Start with [Build options](Build-options).
 
 ## License
 
-Hardware designs are CERN-OHL-W-2.0. Firmware is MIT. Documentation is [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The texts are in [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
+Hardware designs are CERN-OHL-W-2.0. Firmware is MIT. Documentation is [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [Certification](Certification).
 
 <a href="https://certification.oshwa.org/us002865.html"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/oshwa-certification-mark-US002865-wide.svg" alt="OSHW certification mark US002865" height="48"></a>
 

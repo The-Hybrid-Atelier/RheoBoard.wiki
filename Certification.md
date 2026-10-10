@@ -1,5 +1,3 @@
-License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE). This license does not cover the OSHWA certification mark files; see below.
-
 <a href="https://certification.oshwa.org/us002865.html"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/oshwa-certification-mark-US002865-stacked.svg" alt="OSHW certification mark US002865" width="160"></a>
 
 RheoBoard is certified open source hardware by the
@@ -27,3 +25,5 @@ it is not printed on the PCB or the 3D-printed parts. Follow the
 
 The flat 3D-printed panel is not covered by US002865. A derived or modified build is
 not covered by US002865 and should not carry this mark.
+
+License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE). This license does not cover the OSHWA certification mark files; see above.

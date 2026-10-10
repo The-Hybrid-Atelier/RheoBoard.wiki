@@ -1,5 +1,3 @@
-License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
-
 The shared sketch is in [`code/firmware/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware). The entry point is [`code/firmware/2P1V_Adafruit/2P1V_Adafruit.ino`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/2P1V_Adafruit/2P1V_Adafruit.ino). RheoData notes are in [`code/software/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software). This page applies to RheoBoardOTS - DIY, RheoBoard_v1 - PCB, and RheoBoardPipette - Portable.
 
 The sketch is this design's 2 pumps, 1 valve bench firmware for RheoData (SparkFun ESP32 Thing Plus, micro-USB, WRL-15663 + 2× L298N + Qwiic MicroPressure + Qwiic Button + Adafruit ATtiny1616 seesaw breakout). RheoData is the app used with that firmware. BLE: the device advertises as `2P1V_Adafruit`; control via RheoData bridge / OSC (`rheo/rep`, etc.). Connect RheoData to `2P1V_Adafruit` after the [power-on checks](Assembly-instructions#step-04-power-on-test).
@@ -29,3 +27,4 @@ Restart Arduino IDE after the clone.
 
 **You should now see:** `2P1V_Adafruit initialized` in Serial Monitor at 115200.
 
+License: CC BY-SA 4.0 — see [Certification](Certification).

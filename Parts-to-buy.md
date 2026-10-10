@@ -1,5 +1,3 @@
-License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
-
 Buy these parts for the DIY panel. Photos are so a builder can recognize the part. Vendor photos stay under their owners' terms. Sources are in [`img/README.md`](img/README.md).
 
 | Photo | Part | Qty | Source | Datasheet | Notes |
@@ -26,3 +24,5 @@ Sample container: a GL45 lab reagent bottle is recommended. A beaker, cup, or an
 Pumps are rated about 4.5–5 V and the valve about 6 V. Adafruit's about 50% pump duty-cycle recommendation describes intermittent run time, not a 50% PWM ceiling. Firmware may use brief higher-PWM pulses. The pumps should not run continuously.
 
 **Next:** [Parts to 3D print](Parts-to-3D-print).
+
+License: CC BY-SA 4.0 — see [Certification](Certification).

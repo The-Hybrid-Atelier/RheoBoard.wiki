@@ -1,5 +1,3 @@
-License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
-
 [Step 05 — Calibrate and use](Assembly-instructions#step-05-calibrate-and-use) of the assembly instructions is split into two headings:
 
 - [Calibrate](Assembly-instructions#calibrate)
@@ -14,3 +12,5 @@ connects to that GL45 cap. The probe also uses the Adafruit 4661 tube.
 
 `sensing_tube.stl` and
 `connector_small.stl` are not those parts.
+
+License: CC BY-SA 4.0 — see [Certification](Certification).

@@ -1,5 +1,3 @@
-License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
-
 ## Print these
 
 Panel sizes and likely roles are from
@@ -64,3 +62,5 @@ added:
 - `sensing_tube_open.stl` — alternate open tube
 
 **Next:** [Assembly instructions](Assembly-instructions).
+
+License: CC BY-SA 4.0 — see [Certification](Certification).

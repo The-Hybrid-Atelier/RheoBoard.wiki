@@ -1,5 +1,3 @@
-License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
-
 Answers for RheoBoardOTS - DIY point at the [assembly instructions](Assembly-instructions), which write the steps on that page.
 
 ## Do I need soldering, CAD, or a custom PCB?
@@ -37,3 +35,5 @@ See [Step 05 of the assembly instructions](Assembly-instructions#step-05-calibra
 ## What tools are required beyond the build guide?
 
 See [Tools you may need](Assembly-tools).
+
+License: CC BY-SA 4.0 — see [Certification](Certification).

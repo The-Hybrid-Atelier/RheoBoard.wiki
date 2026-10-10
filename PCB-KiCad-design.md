@@ -1,5 +1,3 @@
-License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
-
 Open [`RheoBoard_PCB/RheoBoard_v1/RheoboardV1/1.kicad_pro`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1/RheoboardV1/1.kicad_pro) in KiCad 10.
 
 - `1.kicad_sch` is the root schematic.
@@ -25,3 +23,5 @@ That revision is an untested hardware revision. It is not approved for repeated 
 The custom-board block diagram shows 12 V in, the ESP32 Thing Plus, the Qwiic and I2C devices, a 6 V valve rail, and a 4.5 V pump rail. 12 V comes in at the top. The ESP32 Thing Plus sits in the center. The pressure sensor and Qwiic devices are on the left. This diagram is not a full v1.05 qualification.
 
 **Next:** [Code](Code).
+
+License: CC BY-SA 4.0 — see [Certification](Certification).
