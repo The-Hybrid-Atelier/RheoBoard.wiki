@@ -1,7 +1,6 @@
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE).
 
 Answers for the DIY path point at the [assembly instructions](Assembly-instructions), which write the steps on that page.
-Other questions are headings only.
 
 ## Do I need soldering, CAD, or a custom PCB?
 
@@ -37,21 +36,4 @@ See [Step 05 of the assembly instructions](Assembly-instructions#step-05-calibra
 
 ## What tools are required beyond the build guide?
 
-See [Tools you may need](Assembly-tools). TODO: tools the build needs that are not named in the
-repository yet.
-
-## How do I troubleshoot a build?
-
-TODO
-
-## Who is acknowledged?
-
-TODO
-
-## Where is the community?
-
-TODO
-
-## Where is the assembly video?
-
-TODO
+See [Tools you may need](Assembly-tools).

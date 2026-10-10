@@ -22,7 +22,7 @@ From the [print notes](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main
   wide and `part_05.STEP` is about 195 × 195 × 29 mm. The annotated photo does not label those two files.
 - Placement is the annotated panel photo. <img src="img/panel/panel-annotated.jpg" width="480" alt="3D-printed panel"> The annotated panel file in the repository is `BuildYourOwn/cad/encloser/panel-annotated.pdf`. The readable labels are in Step 01 of the [assembly instructions](Assembly-instructions).
 
-Fasteners are 4 mm zip ties. A count is not stated. TODO: overall assembled size. The files stay in
+Fasteners are 4 mm zip ties. A count is not stated. The files stay in
 [`BuildYourOwn/cad/encloser/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser).
 
 Component sizes, from the bill of materials and the component datasheets:
@@ -77,18 +77,3 @@ The extrude drive ramps from `push/ramp/start` to `push/power` over `push/ramp/t
 
 OSC address descriptions, serial commands, and the phase diagram are in the firmware reference.
 
-## Sensor full-scale range and accuracy
-
-TODO
-
-## Assembled mass
-
-TODO
-
-## Parts cost
-
-TODO
-
-## Tube lengths
-
-TODO

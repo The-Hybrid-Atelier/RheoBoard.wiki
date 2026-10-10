@@ -29,4 +29,3 @@ Restart Arduino IDE after the clone.
 
 **You should now see:** `2P1V_Adafruit initialized` in Serial Monitor at 115200.
 
-Download, pairing, the connected indicator, and how to start and name a REP are still TODO. They will be specified later in `code/software/` and in `code/firmware/`.

@@ -28,10 +28,8 @@
 
 ### Debug
 
-- [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
 - [Maintenance](Maintenance)
-- [Community](Community)
 
 ### Helpful
 
@@ -44,5 +42,3 @@
 
 - [Certification](Certification)
 - [Versions](Versions)
-- [Assembly video](Assembly-video)
-- [Acknowledgements and Citation](Acknowledgements-and-Citation)

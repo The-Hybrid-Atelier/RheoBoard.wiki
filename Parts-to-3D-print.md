@@ -6,7 +6,6 @@ Panel sizes and likely roles are from
 [`BuildYourOwn/cad/encloser/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/README.md).
 Sensing-tube and small-connector facts are from
 [`BuildYourOwn/cad/connector/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/README.md).
-Where that README leaves copy count, orientation, or supports open, the cell below is TODO.
 
 ### Panel
 
@@ -16,17 +15,16 @@ directly. There are no STL or slicer project files for these parts yet. Files ar
 
 <img src="img/panel/panel-annotated.jpg" width="480" alt="3D-printed panel">
 
-| File | Approx. size (mm) | Likely role | Copies |
-|---|---|---|---|
-| [`part/part_01_holes_4mm.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_01_holes_4mm.STEP) | 170 × 170 × 4 | Base panel, with 4 mm holes | TODO |
-| [`part/part_2.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_2.STEP) | 42.5 × 45 × 81 | Pump holder | TODO |
-| [`part/part_03.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_03.STEP) | 45 × 12 × 15 | Small bracket, likely for the valve | TODO |
-| [`part/part_04.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_04.STEP) | about 195 wide | TODO | TODO |
-| [`part/part_05.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_05.STEP) | 195 × 195 × 29 | TODO | TODO |
+| File | Approx. size (mm) | Likely role |
+|---|---|---|
+| [`part/part_01_holes_4mm.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_01_holes_4mm.STEP) | 170 × 170 × 4 | Base panel, with 4 mm holes |
+| [`part/part_2.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_2.STEP) | 42.5 × 45 × 81 | Pump holder |
+| [`part/part_03.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_03.STEP) | 45 × 12 × 15 | Small bracket, likely for the valve |
+| [`part/part_04.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_04.STEP) | about 195 wide | — |
+| [`part/part_05.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_05.STEP) | 195 × 195 × 29 | — |
 
-TODO: confirm each part's role and the number of copies. The annotated photo does not label
-`part_04.STEP` or `part_05.STEP`. TODO: print orientation, supports, and any non-default settings
-per part.
+The annotated photo does not label
+`part_04.STEP` or `part_05.STEP`.
 
 [`Concept_v2.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/Concept_v2.STEP)
 is the full assembly, including the purchased components. The editable CAD project that produced
@@ -34,8 +32,7 @@ these STEP files is not in this repository yet.
 
 ### Sensing tube and small connector
 
-Import at 100% scale. STL dimensions are in millimetres. TODO: material, print settings, and
-number of copies.
+Import at 100% scale. STL dimensions are in millimetres.
 
 | File | Approx. size | What it is |
 |---|---|---|
@@ -50,7 +47,7 @@ build instructions specify otherwise.
 
 ### Probe (print files not in the repo yet)
 
-Exactly two models are still to be added, both TODO because the files are not in this repository: one GL45 two-port cap, and one tube that connects to that GL45 cap. The probe also uses the [Adafruit 4661](https://www.adafruit.com/product/4661) tube.
+Exactly two models are still to be added, because the files are not in this repository: one GL45 two-port cap, and one tube that connects to that GL45 cap. The probe also uses the [Adafruit 4661](https://www.adafruit.com/product/4661) tube.
 
 <img src="img/silicone-tube-4661/silicone-tube-4661.jpg" width="384" alt="Adafruit 4661 silicone tubing">
 

@@ -20,4 +20,3 @@ This is the tool list for the DIY build.
 - **Arduino IDE 2.x**, for Step 03.
 - **git**, for the manual library install (`git clone` of ThingPlusBLEOSC).
 
-TODO: tools the build needs that are not named in the repository yet.
