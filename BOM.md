@@ -8,4 +8,4 @@
 
 <img src="images/pcb-v1-corrected-placement.png" width="480" alt="JLCPCB corrected top placement for Rheoboard V1">
 
-**Next:** [PCB KiCad design](PCB-KiCad-design).
+**Next:** [PCB Design](PCB-Design).

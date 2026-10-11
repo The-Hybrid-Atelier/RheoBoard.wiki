@@ -16,7 +16,7 @@
 
 - [RheoBoard_v1](RheoBoard_v1)
 - [BOM](BOM)
-- [PCB KiCad design](PCB-KiCad-design)
+- [PCB Design](PCB-Design)
 
 #### RheoBoardPipette - Portable
 
