@@ -20,23 +20,11 @@ RheoBoard uses two pumps and a switching valve to draw a sample into a tube and 
 
 ## Pump drive
 
-The pull pump holds 54% for its whole 315 ms run.
-
-The push pump starts lower and rises. While it is on, the drive u at time t after it turns on follows
-
-```math
-u(t) =
-\begin{cases}
-u_0 + (u_{\max} - u_0) \cdot \frac{t}{T_r} & \text{when } t < T_r \\
-u_{\max} & \text{when } t \geq T_r
-\end{cases}
-```
-
-u0 is 40%, umax is 100%, and Tr is 300 ms. After the ramp, the push holds 100% until its 345 ms run ends. A command of u percent is sent as the duty cycle ⌊255u/100⌋.
+Both pumps run at full drive. The pull pump holds 100% for 250 ms. The push pump then holds 100% for 250 ms.
 
 ## Firmware
 
-In the shared firmware, a REP runs `BASELINE → RETRACT → EXTRUDE → RELAX` in a fixed 1500 ms window. That timing is in [`code/firmware/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md).
+A REP is the Programmable Air command `d`, sent by [SlipThing](https://github.com/The-Hybrid-Atelier/RheoX/tree/main/thingplus/SlipThing). Programmable Air waits 250 ms, runs the pull pump at 100% for 250 ms, then the push pump at 100% for 250 ms, and then turns both pumps off. SlipThing records for 1200 ms and then stops.
 
 **Next:** [Build options](Build-options).
 
