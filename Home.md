@@ -4,13 +4,10 @@
 
 RheoBoard is open hardware for RheoMap, RheoData, and SlipAtlas. It is a pneumatic retraction-extrusion measurement tool. A REP (retraction-extrusion pulse) is the measurement, and a pressure sensor streams the trace. It is for makers, students, and researchers who can use the Arduino IDE and read a wiring diagram. Soldering is only needed if headers or actuator leads are not already fitted. It is not a medical or safety-critical device.
 
-## What is REP?
-
-A REP (retraction-extrusion pulse) is the measurement RheoBoard runs. The board draws a sample into a tube and pushes it back out while a pressure sensor records the trace. [What is REP?](What-is-REP) explains the routine and the firmware sequence. The CHI 2025 source is on [Citation and Acknowledgements](Citation-and-Acknowledgements).
-
 # Start here
 
-Ready to build? Start with [Build options](Build-options).
+- [What is REP?](What-is-REP)
+- [Build options](Build-options)
 
 ## License
 
