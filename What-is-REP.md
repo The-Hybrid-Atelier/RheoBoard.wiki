@@ -45,7 +45,7 @@ The first picture is the setup. The diagram on the left is the sensing method: t
 
 The chart is the pressure trace: retraction to peak vacuum, extrusion to peak pressure, then stabilization.
 
-<img src="images/rep-pressure-trace.jpg" width="720" alt="Pressure versus time from 0 to 1500 ms. Retraction, extrusion, and stabilization are shaded. Peak vacuum and peak pressure are marked. Red dots are pressure-and-time features. Blue bars are period features. The figure is labeled schematic, not measured.">
+<img src="images/rep-phase-chart.jpg" width="720" alt="Pressure versus time from 0 to 1500 ms. Retraction, extrusion, and stabilization are shaded. Peak vacuum and peak pressure are marked. Red dots are pressure-and-time features. Blue bars are period features. The figure is labeled schematic, not measured.">
 
 *Pressure trace. Peak vacuum in retraction, peak pressure in extrusion, then stabilization. Schematic, not measured.*
 
