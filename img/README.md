@@ -27,6 +27,11 @@ to the product page for authoritative specs.
 | `gl45-bottle/gl45-bottle.jpg` | Example GL45 lab reagent bottle, DURAN 250 mL with a GL45 cap | Downloaded from [https://commons.wikimedia.org/wiki/File:DURAN%C2%AE_laboratory_bottle_250ml.jpg](https://commons.wikimedia.org/wiki/File:DURAN%C2%AE_laboratory_bottle_250ml.jpg) by Lucasbosch, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). An example only. Any GL45 bottle is fine. |
 | `panel/panel-annotated.pdf` | Annotated photo of the flat 3D-printed panel | Copied from `BuildYourOwn/cad/encloser/panel-annotated.pdf`. Not fetched. |
 | `panel/panel-annotated.jpg` | Same annotated panel photo, as a JPEG | Exported from that one-page PDF (embedded photo, 480×510) so the picture can be shown on a page. Not a new photograph. |
+| `cad/base_panel.jpg` | Shaded view of the base panel | Rendered from `BuildYourOwn/cad/encloser/part/base_panel.STEP`. Not a photograph. |
+| `cad/pump_holder.jpg` | Shaded view of the pump holder | Rendered from `BuildYourOwn/cad/encloser/part/pump_holder.STEP`. Not a photograph. |
+| `cad/valve_bracket.jpg` | Shaded view of the valve bracket | Rendered from `BuildYourOwn/cad/encloser/part/valve_bracket.STEP`. Not a photograph. |
+| `cad/sensing_tube.jpg` | Shaded view of the sensing tube | Rendered from `BuildYourOwn/cad/connector/sensing_tube.stl`. Not a photograph. |
+| `cad/connector_small.jpg` | Shaded view of the small connector | Rendered from `BuildYourOwn/cad/connector/connector_small.stl`. Not a photograph. |
 | `panel/encloser_pic1.jpg` | CAD view stored beside the panel print files | Copied from `BuildYourOwn/cad/encloser/encloser_pic1.jpg` and resaved as JPEG. That source file is PNG data with a `.jpg` name. Not fetched. |
 | `panel/encloser_pic2.jpg` | CAD view stored beside the panel print files | Copied from `BuildYourOwn/cad/encloser/encloser_pic2.jpg` and resaved as JPEG. That source file is PNG data with a `.jpg` name. Not fetched. |
 | `panel/encloser_pic3.jpg` | CAD view stored beside the panel print files | Copied from `BuildYourOwn/cad/encloser/encloser_pic3.jpg` and resaved as JPEG. That source file is PNG data with a `.jpg` name. Not fetched. |
