@@ -32,7 +32,7 @@ to the product page for authoritative specs.
 | `cad/valve_bracket.jpg` | Shaded view of the valve bracket | Rendered from `BuildYourOwn/cad/encloser/part/valve_bracket.STEP`. Not a photograph. |
 | `cad/sensing_tube.jpg` | Shaded view of the sensing tube | Rendered from `BuildYourOwn/cad/connector/sensing_tube.stl`. Not a photograph. |
 | `cad/connector_small.jpg` | Shaded view of the small connector | Rendered from `BuildYourOwn/cad/connector/connector_small.stl`. Not a photograph. |
-| `panel/assembly-open-closed.jpg` | Drawing of the assembly with the lid off and the lid on | Copied from `BuildYourOwn/cad/encloser/assembly-open-closed.jpg`. Supplied drawing. Not a photograph. |
+| `panel/assembly-open.jpg` | Drawing of the assembly with the lid off | Copied from `BuildYourOwn/cad/encloser/assembly-open.jpg`. Supplied drawing, cropped to the box. Not a photograph. |
 | `panel/encloser_pic1.jpg` | CAD view stored beside the panel print files | Copied from `BuildYourOwn/cad/encloser/encloser_pic1.jpg` and resaved as JPEG. That source file is PNG data with a `.jpg` name. Not fetched. |
 | `panel/encloser_pic2.jpg` | CAD view stored beside the panel print files | Copied from `BuildYourOwn/cad/encloser/encloser_pic2.jpg` and resaved as JPEG. That source file is PNG data with a `.jpg` name. Not fetched. |
 | `panel/encloser_pic3.jpg` | CAD view stored beside the panel print files | Copied from `BuildYourOwn/cad/encloser/encloser_pic3.jpg` and resaved as JPEG. That source file is PNG data with a `.jpg` name. Not fetched. |
