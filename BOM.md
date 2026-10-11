@@ -11,6 +11,4 @@ Order the current v1.05 board from these files.
 
 <img src="images/pcb-v1-corrected-placement.png" width="480" alt="JLCPCB corrected top placement for Rheoboard V1">
 
-Order 8815214A_Y73, SMT job SMT026093063736. This picture is that submitted board. A new v1.05 order needs a new placement preview.
-
 **Next:** [PCB KiCad design](PCB-KiCad-design).
