@@ -13,8 +13,6 @@ Shared code is the [`2P1V_Adafruit`](https://github.com/The-Hybrid-Atelier/RheoB
   - ESP32 Thing Plus
   - Qwiic MicroPressure sensor
   - SparkFun PRT-26059 battery: nominal 3.7 V, JST, schematic V_BATT 4.2 V max
-  - 3D-printed parts are not in the repo yet
-  - Packaging picture is a concept; dimensions are not measured
 
 ## [RheoBoardOTS - DIY](Main-(DIY))
 
