@@ -16,12 +16,12 @@ Both footprint libraries name the gate-driver footprint `DBV0006A_N.kicad_mod`. 
 
 The v1.05 project file is [`RheoBoard_PCB/RheoBoard_v1.05/RheoboardV1/RheoBoard_v1.05.kicad_pro`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoboardV1/RheoBoard_v1.05.kicad_pro). Its main schematic is `RheoBoard_v1.05.kicad_sch` and its board is `RheoBoard_v1.05.kicad_pcb`. The other schematic files beside them are retained standalone block references or stubs, not the project hierarchy.
 
-That revision is an untested hardware revision. It is not approved for repeated production. The saved v1.05 board file is 1.6 mm thick, with copper on F.Cu and B.Cu. The saved comparison records the same outline, 109 × 126.4 mm, and two copper layers. U7 PCA9685 drives the pumps and the valves. U4 TCA9534 is removed. J19 is the five-pin button header. The redundant J18 service header has been removed. J3 remains the four-pin local debug header, and J9 remains the Qwiic master port. The repository DIY sketch is not verified compatible with this actuator interface.
+The saved v1.05 board file is 1.6 mm thick, with copper on F.Cu and B.Cu. The saved comparison records the same outline, 109 × 126.4 mm, and two copper layers. U7 PCA9685 drives the pumps and the valves. U4 TCA9534 is removed. J19 is the five-pin button header. The redundant J18 service header has been removed. J3 remains the four-pin local debug header, and J9 remains the Qwiic master port.
 
 ## Block diagram
 
 <img src="images/custom-pcb-block-diagram.png" width="576" alt="Custom PCB block diagram with the ESP32 Thing Plus">
 
-The custom-board block diagram shows 12 V in, the ESP32 Thing Plus, the Qwiic and I2C devices, a 6 V valve rail, and a 4.5 V pump rail. 12 V comes in at the top. The ESP32 Thing Plus sits in the center. The pressure sensor and Qwiic devices are on the left. This diagram is not a full v1.05 qualification.
+The custom-board block diagram shows 12 V in, the ESP32 Thing Plus, the Qwiic and I2C devices, a 6 V valve rail, and a 4.5 V pump rail. 12 V comes in at the top. The ESP32 Thing Plus sits in the center. The pressure sensor and Qwiic devices are on the left.
 
 **Next:** [Code](Code).
