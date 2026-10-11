@@ -1,20 +1,8 @@
-## v0.05
-
-| File | Use |
-|---|---|
-| [RheoBoard_Altium_Reimport.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v0.05-altium/RheoBoard_Altium_Reimport.kicad_pro) | KiCad re-import of the Altium design. No separate parts workbook. |
-
-## v1
-
-| File | Use |
-|---|---|
-| [BOM_RheoboardV1_JLCSMT.xlsx](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Archive_v1_outputs/BOM/BOM_RheoboardV1_JLCSMT.xlsx) | Parts list. |
-
-## v1.05
-
-| File | Use |
-|---|---|
-| [BOM_RheoBoard_v1.05.xlsx](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/BOM/BOM_RheoBoard_v1.05.xlsx) | Parts list. |
+| Version | File | Use |
+|---|---|---|
+| v0.05 | [RheoBoard_Altium_Reimport.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v0.05-altium/RheoBoard_Altium_Reimport.kicad_pro) | KiCad re-import of the Altium design. No separate parts workbook. |
+| v1 | [BOM_RheoboardV1_JLCSMT.xlsx](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Archive_v1_outputs/BOM/BOM_RheoboardV1_JLCSMT.xlsx) | Stable version. |
+| v1.05 | [BOM_RheoBoard_v1.05.xlsx](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/BOM/BOM_RheoBoard_v1.05.xlsx) | Newest version. |
 
 ## Submitted v1 placement
 
