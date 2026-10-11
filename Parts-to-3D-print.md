@@ -1,6 +1,6 @@
 ## Print these
 
-Panel sizes and likely roles are listed below. Sensing-tube and small-connector facts are listed below. The files are in `BuildYourOwn/cad/`.
+Panel sizes and likely roles are listed below. The sensing tube is listed below. The files are in `BuildYourOwn/cad/`.
 
 ### Panel
 
@@ -25,22 +25,20 @@ The annotated photo does not label
 is the full assembly, including the purchased components. The editable CAD project that produced
 these STEP files is not in this repository yet.
 
-### Sensing tube and small connector
+### Sensing tube
 
-Import at 100% scale. STL dimensions are in millimetres.
+Use the tube for sensing. Import at 100% scale. STL dimensions are in millimetres.
 
 | File | Approx. size | What it is |
 |---|---|---|
-| [`sensing_tube.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.stl) | 12 mm diameter × 113.2 mm tall | Full hanging sensing tube with an internal flow passage and a male luer-lock. Editable source: [`sensing_tube.scad`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.scad). The luer is intended to mate with a Value Plastics FTLLB220-6005 female luer-thread panel-mount fitting. |
-| [`connector_small.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/connector_small.stl) | 6.35 × 7.33 × 15.54 mm | Compact threaded-to-barbed connector used in the sensing tube assembly. Mesh export; an editable source is not in that folder yet. |
+| [`sensing_tube.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.stl) | 12 mm diameter × 113.2 mm tall | Hanging sensing tube with an internal flow passage and a male luer-lock. Editable source: [`sensing_tube.scad`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.scad). The luer is intended to mate with a Value Plastics FTLLB220-6005 female luer-thread panel-mount fitting. |
+| [`connector_small.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/connector_small.stl) | 6.35 × 7.33 × 15.54 mm | Small connector used with the sensing tube. |
 
-Use these two files for the sensing-tube assembly. Check the thread, luer, tubing, and airflow before use.
-
-`sensing_tube.stl` and `connector_small.stl` are not the probe.
+Check the thread, luer, tubing, and airflow before use.
 
 ### Probe
 
-TODO
+TODO: 3D-printed probe for GL45, including the GL45 bottle.
 
 ## Notice
 
