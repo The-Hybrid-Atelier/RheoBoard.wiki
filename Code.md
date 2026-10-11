@@ -18,3 +18,5 @@ Restart Arduino IDE after the clone.
 The `esp32` boards package is from Espressif. Additional Boards Manager URL: `https://espressif.github.io/arduino-esp32/package_esp32_index.json`.
 
 Open `2P1V_Adafruit.ino`. Select **SparkFun ESP32 Thing Plus** and the micro-USB port. Upload. Serial Monitor at 115200 should show `2P1V_Adafruit initialized`. After upload, USB may be disconnected.
+
+The REP command is on [Firmware](Firmware).

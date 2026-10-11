@@ -37,6 +37,7 @@
 - [Safety](Safety)
 - [Calibration and measurement](Calibration-and-measurement)
 - [Tools you may need](Assembly-tools)
+- [Firmware](Firmware)
 - [Specifications](Specifications)
 
 ### About
