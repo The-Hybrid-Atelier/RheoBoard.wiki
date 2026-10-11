@@ -18,16 +18,6 @@ RheoBoard uses two pumps and a switching valve to draw a sample into a tube and 
 
 *Sensing method on the left. Bench with the probe, actuator, and sensor on the right.*
 
-## Pump drive
-
-Both pumps run at full drive. While a pump is on, for the 250 ms it runs,
-
-```math
-u(t) = 100
-```
-
-The pull pump runs first. The push pump runs next, for its own 250 ms. A command of u percent is sent as the duty cycle ⌊255u/100⌋.
-
 ## Firmware
 
 A REP is the Programmable Air command `d`. Programmable Air waits 250 ms, runs the pull pump at 100% for 250 ms, then the push pump at 100% for 250 ms, and then turns both pumps off. The recording lasts 1200 ms and then stops.
