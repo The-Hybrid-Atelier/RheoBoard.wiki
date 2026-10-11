@@ -17,7 +17,9 @@ Buy these parts for the DIY panel. Photos are so a builder can recognize the par
 | <img src="img/ftllb220-6005/ftllb220-6005.jpg" width="384" alt="Value Plastics FTLLB220-6005 female luer panel-mount fitting"> | Value Plastics FTLLB220-6005 female luer-thread panel-mount fitting | 1 | [Nordson MEDICAL](https://fluid-components.nordsonmedical.com/shop/fluid-components/Luer%20Fitting/FTLLB220-6005) | — | The sensing tube's luer is intended to mate with it. The photo is the manufacturer's drawing of that fitting. |
 | — | Hookup wire | — | — | — | Discrete point-to-point wires carry the seesaw-to-L298N signals. |
 
-Sample container: a GL45 lab reagent bottle is recommended. A beaker, cup, or any other fluid container is also fine. Between samples, rinse the tube with water.
+<img src="img/gl45-bottle/gl45-bottle.jpg" width="240" alt="Example GL45 lab reagent bottle: a clear DURAN 250 mL bottle with a GL45 screw cap.">
+
+Sample container: a GL45 lab reagent bottle is recommended. The photo is one example, a DURAN 250 mL bottle with a GL45 cap, by Lucasbosch, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DURAN%C2%AE_laboratory_bottle_250ml.jpg). A beaker, cup, or any other fluid container is also fine. Between samples, rinse the tube with water.
 
 Before substituting a part, confirm its electrical, pneumatic, mechanical, and firmware compatibility against the notes in `BuildYourOwn/hardware/`, `BuildYourOwn/cad/`, and `code/firmware/README.md`.
 
