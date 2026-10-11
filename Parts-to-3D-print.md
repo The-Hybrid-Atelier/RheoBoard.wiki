@@ -6,17 +6,17 @@ Panel sizes and likely roles are listed below. Sensing-tube and small-connector 
 
 Print the flat panel in PLA on a 3D printer. A slicer opens the STEP files
 directly. There are no STL or slicer project files for these parts yet. Files are in
-[`BuildYourOwn/cad/encloser/part/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser/part).
+[`part`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser/part).
 
 <img src="img/panel/panel-annotated.jpg" width="480" alt="3D-printed panel">
 
 | File | Approx. size (mm) | Likely role |
 |---|---|---|
-| [`part/part_01_holes_4mm.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_01_holes_4mm.STEP) | 170 × 170 × 4 | Base panel, with 4 mm holes |
-| [`part/part_2.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_2.STEP) | 42.5 × 45 × 81 | Pump holder |
-| [`part/part_03.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_03.STEP) | 45 × 12 × 15 | Small bracket, likely for the valve |
-| [`part/part_04.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_04.STEP) | about 195 wide | — |
-| [`part/part_05.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_05.STEP) | 195 × 195 × 29 | — |
+| [`part_01_holes_4mm.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_01_holes_4mm.STEP) | 170 × 170 × 4 | Base panel, with 4 mm holes |
+| [`part_2.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_2.STEP) | 42.5 × 45 × 81 | Pump holder |
+| [`part_03.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_03.STEP) | 45 × 12 × 15 | Small bracket, likely for the valve |
+| [`part_04.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_04.STEP) | about 195 wide | — |
+| [`part_05.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_05.STEP) | 195 × 195 × 29 | — |
 
 The annotated photo does not label
 `part_04.STEP` or `part_05.STEP`.

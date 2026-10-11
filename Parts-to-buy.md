@@ -1,4 +1,4 @@
-Buy these parts for the DIY panel. Photos are so a builder can recognize the part. Vendor photos stay under their owners' terms. Sources are in [`img/README.md`](img/README.md).
+Buy these parts for the DIY panel. Photos are so a builder can recognize the part. Vendor photos stay under their owners' terms. Sources are in [`README.md`](img/README.md).
 
 ## Electronics
 

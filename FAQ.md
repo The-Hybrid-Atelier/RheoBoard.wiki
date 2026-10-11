@@ -6,7 +6,7 @@ See the [assembly instructions](Assembly-instructions). Basic soldering is not r
 
 ## Where are the parts, design files, and software?
 
-RheoBoardOTS - DIY parts are on [Parts to buy](Parts-to-buy) and [Parts to 3D print](Parts-to-3D-print). Firmware is in [`code/firmware/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware). RheoData notes are in [`code/software/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software).
+RheoBoardOTS - DIY parts are on [Parts to buy](Parts-to-buy) and [Parts to 3D print](Parts-to-3D-print). Firmware is in [`firmware`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware). RheoData notes are in [`software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software).
 
 ## What tools does the build guide name?
 
@@ -26,7 +26,7 @@ See [Step 04 of the assembly instructions](Assembly-instructions#step-04-power-o
 
 ## Which sketch is uploaded?
 
-See [Step 03 of the assembly instructions](Assembly-instructions#step-03-install-firmware). The sketch is in [`code/firmware/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware). RheoData notes are in [`code/software/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software).
+See [Step 03 of the assembly instructions](Assembly-instructions#step-03-install-firmware). The sketch is in [`firmware`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware). RheoData notes are in [`software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software).
 
 ## How do I calibrate and measure?
 

@@ -1,4 +1,4 @@
-Shared code is the [`2P1V_Adafruit`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/2P1V_Adafruit/2P1V_Adafruit.ino) sketch in [`code/firmware`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware) and the RheoData notes in [`code/software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software).
+Shared code is the [`2P1V_Adafruit`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/2P1V_Adafruit/2P1V_Adafruit.ino) sketch in [`firmware`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware) and the RheoData notes in [`software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software).
 
 ## [RheoBoardOTS - DIY](RheoBoardOTS)
 

@@ -14,7 +14,7 @@ The current version is version 1. This is the same version certified by OSHWA as
 ## Mark files
 
 The mark SVGs are in the repository under
-[`docs/img/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/docs/img). The two
+[`img`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/docs/img). The two
 mark files are OSHWA's templates from https://certification.oshwa.org with the UID filled in, the
 same output as the SVG buttons on the directory page. The license label comes from the
 [OSHWA facts generator](https://oshwa.github.io/certification-mark-generator/facts).

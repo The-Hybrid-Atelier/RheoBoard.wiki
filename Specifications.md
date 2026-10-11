@@ -21,7 +21,7 @@ From [Parts to 3D print](Parts-to-3D-print):
 - Placement is the annotated panel photo. <img src="img/panel/panel-annotated.jpg" width="480" alt="3D-printed panel"> The annotated panel file in the repository is `BuildYourOwn/cad/encloser/panel-annotated.pdf`. The readable labels are in Step 01 of the [assembly instructions](Assembly-instructions).
 
 Fasteners are 4 mm zip ties. A count is not stated. The files stay in
-[`BuildYourOwn/cad/encloser/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser).
+[`encloser`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser).
 
 Component sizes, from the bill of materials and the component datasheets:
 
