@@ -18,9 +18,11 @@ RheoBoard uses two pumps and a switching valve to draw a sample into a tube and 
 
 *Sensing method on the left. Bench with the probe, actuator, and sensor on the right.*
 
-## Extrude drive
+## Pump drive
 
-While the extrude pump is on, the drive u at time t after the pump turns on follows
+The pull pump holds 54% for its whole 315 ms run.
+
+The push pump starts lower and rises. While it is on, the drive u at time t after it turns on follows
 
 ```math
 u(t) =
@@ -30,7 +32,7 @@ u_{\max} & \text{when } t \geq T_r
 \end{cases}
 ```
 
-The defaults are u0 = 40%, umax = 100%, and Tr = 300 ms. A command of u percent is sent as the duty cycle ⌊255u/100⌋.
+u0 is 40%, umax is 100%, and Tr is 300 ms. After the ramp, the push holds 100% until its 345 ms run ends. A command of u percent is sent as the duty cycle ⌊255u/100⌋.
 
 ## Firmware
 
