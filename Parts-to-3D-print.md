@@ -17,8 +17,7 @@ directly. There are no STL or slicer project files for these parts yet. Files ar
 | [`part_03.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_03.STEP) | 45 × 12 × 15 | Small bracket, likely for the valve |
 
 [`Concept_v2.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/Concept_v2.STEP)
-is the full assembly, including the purchased components. The editable CAD project that produced
-these STEP files is not in this repository yet.
+is the full assembly, including the purchased components.
 
 ### Sensing tube
 
