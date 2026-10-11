@@ -2,7 +2,7 @@
 
 <img src="images/home-versions.png" width="720" alt="RheoBoard versions">
 
-RheoBoard is an open, low-cost rheology device. It reads how a soft or viscous sample responds when the sample is pulled into a tube and pushed back out. A digital pressure sensor on that air line sends the trace to a computer over Bluetooth or USB. Three builds share this measurement: a do-it-yourself panel of off-the-shelf parts, a printed circuit board, and a battery-powered portable version. It is for teaching and research laboratories, not a medical or safety-critical device.
+RheoBoard is an open, low-cost rheology device. It reads how a soft or viscous sample responds when the sample is pulled into a tube and pushed back out. A digital pressure sensor on that air line sends the trace to a computer over Bluetooth or USB. Three builds share this measurement: RheoBoardOTS - DIY, RheoBoard_v1 - PCB, and RheoBoardPipette - Portable. It is for teaching and research laboratories, not a medical or safety-critical device.
 
 # Start here
 
