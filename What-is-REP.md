@@ -4,17 +4,15 @@ The board draws a sample into a tube, then pushes it back out. One pump pulls. T
 
 ## Reading the trace
 
-Retraction draws the sample into the tube. Extrusion pushes it back out. The trace is the air pressure recorded through both moves.
+Retraction draws the sample into the tube. Extrusion pushes it back out. The trace is the air pressure through both moves.
 
-A pass takes about a second. The vacuum pump runs at full flow, about 2 L/min, and the pressure is sampled for 250 ms. The other pump then pushes at the same flow for 250 ms. Pressure is read 20 times a second.
+One pass takes about a second. The vacuum pump pulls at about 2 L/min for 250 ms. The other pump then pushes at the same flow for 250 ms.
 
-The line starts on a baseline, the pressure at rest. On a 10-bit reading that band is 490 to 510, which is atmospheric pressure. A pulse is the stretch of the trace that leaves the baseline and returns to it.
+Pressure falls until the drop is deep enough to draw the sample in. That low point is the retraction minimum. The pressure then rises as the sample moves farther into the tube. When the sample is pushed back out, the trace drops twice: a short drop as it leaves the tube, then a sharper drop back to rest. A pulse is that departure from rest and the return.
 
-During retraction the pressure falls until the drop is deep enough to draw the sample into the tube. That low point is the retraction minimum. The pressure rises as the sample moves farther in. During extrusion the trace drops twice: a short drop while the sample leaves the tube, and a sharper drop as the pressure returns to the baseline.
+Twelve numbers describe each pulse: the pressure range and the duration of the baseline, the retraction, the extrusion, and the return to rest. The chart on this page marks those points and the time bars.
 
-Each pulse keeps twelve features: the pressure range and the duration of the baseline, the retraction, the extrusion, and equilibrium. Equilibrium is the line back at rest. The chart on this page marks those pressure points and the period bars.
-
-On this board the record is longer: a fixed 1500 ms window of baseline, retract, extrude, and relax. The phase times are in the firmware note below. The trace is compared with p0, the mean pressure of the baseline. The peak vacuum, Δpr, is the minimum of (p − p0) during retract. The peak extrusion pressure, Δpe, is the maximum of (p − p0) during extrude. τ is the time constant of a single-exponential fit to the relax.
+This board records the moves in a fixed 1500 ms window: baseline, retract, extrude, and relax. The phase times are in the firmware note below. p0 is the average pressure during the baseline. Δpr is the lowest point below p0 while retracting. Δpe is the highest point above p0 while extruding. τ is how fast the pressure settles after the push.
 
 While the extrude pump is on, the drive u at time t after the pump turns on follows
 
