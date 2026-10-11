@@ -144,7 +144,7 @@ RheoBoard uses runtime BLE parameters rather than a one-shot calibration. Parame
 
 **You need:** a sample in a GL45 lab reagent bottle (recommended). A beaker, cup, or any other fluid container is also fine. The two probe files from Step 01 are still missing. The probe also uses the Adafruit 4661 tube. The chamber/nozzle is held at one fixture position. Tools: a phone, tablet, or computer running RheoData, and a computer with Serial Monitor for the serial controls in [`code/firmware/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md).
 
-Defaults, held in RAM for this power cycle: pull power 54%, pull time 315 ms, push power 100%, push time 345 ms, push ramp start 40%, push ramp time 300 ms, baseline time 420 ms, interval 500 ms, sample period 10 ms. The whole REP window is 1500 ms: baseline, retract, extrude, relax. The Qwiic button is 1-click = REP, 2-click = latched vacuum, hold = momentary pressure.
+Defaults, held in RAM for this power cycle: pull power 54%, pull time 315 ms, push power 100%, push time 345 ms, push ramp start 40%, push ramp time 300 ms, baseline time 420 ms, interval 500 ms, sample period 10 ms. The whole REP window is 1200 ms: baseline, retract, extrude, relax. The Qwiic button is 1-click = REP, 2-click = latched vacuum, hold = momentary pressure.
 
 ### Calibrate
 

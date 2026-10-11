@@ -57,7 +57,7 @@ I2C addresses:
 
 Qwiic button, from the firmware reference: 1-click = REP, 2-click = latched vacuum, hold = momentary pressure.
 
-A REP runs `BASELINE → RETRACT → EXTRUDE → RELAX` in a fixed 1500 ms window (`REP_TIME`).
+A REP runs `BASELINE → RETRACT → EXTRUDE → RELAX` in a fixed 1200 ms window (`REP_TIME`).
 
 | OSC address | Default |
 |---|---|
