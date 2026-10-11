@@ -10,10 +10,10 @@ Basic soldering is not required if the boards already have headers and the actua
 
 ## Before you start
 
-- **Parts:** the purchased-parts list is [Parts to buy](Parts-to-buy). Printed parts are [Parts to 3D print](Parts-to-3D-print). Check both before ordering or substituting parts. `BuildYourOwn/hardware/README.md` points at those pages.
+- **Parts:** the purchased-parts list is [Parts to buy](Parts-to-buy). Printed parts are [Parts to 3D print](Parts-to-3D-print). Check both before ordering or substituting parts.
 - **Design files:** [`encloser`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser) (3D-printed panel), [`connector`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/connector) (sensing tube and small connector), [`electronic-wiring`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/hardware/electronic-wiring) (electronics), and [`tube-wiring`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/hardware/tube-wiring) (tubing).
-- **Firmware and software:** [`firmware`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware) and [`software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software). Both apply to RheoBoardOTS - DIY, RheoBoard_v1 - PCB, and RheoBoardPipette - Portable.
-- **Tools** (the one tools list is [Assembly tools](Assembly-tools); open gaps stay in [`assembly-tools.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/docs/assembly-tools.md)):
+- **Firmware and software:** [`firmware`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware) and [`software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software).
+- **Tools** (the one tools list is [Assembly tools](Assembly-tools)):
   - 3D printer (Bambu Lab, PLA, normal profile); Bambu Studio for the STEP files; a slicer or mesh viewer for the STL files
   - Flush cutters; wire strippers, small screwdriver, and multimeter; soldering iron and solder only if headers or wire leads are not already fitted
   - Computer with a data-capable micro-USB cable; Arduino IDE 2.x; git
@@ -21,11 +21,9 @@ Basic soldering is not required if the boards already have headers and the actua
 
 ## Power
 
-Everyday wall power for RheoBoardOTS - DIY and for RheoBoard_v1 - PCB is a 12 V plug. On RheoBoardOTS - DIY that plug is the Cysljoyful AC/DC adapter, model ALT-1202, on [Parts to buy](Parts-to-buy). It feeds the pump and valve supplies. Pump and valve current does not go through the ESP32 5 V pin. PWM on the L298N ENA and ENB pins limits the effective voltage to the pumps (about 4.5 V rated) and the valve (about 6 V rated).
+Everyday wall power for RheoBoardOTS - DIY is a 12 V plug. On RheoBoardOTS - DIY that plug is the Cysljoyful AC/DC adapter, model ALT-1202, on [Parts to buy](Parts-to-buy). It feeds the pump and valve supplies. Pump and valve current does not go through the ESP32 5 V pin. PWM on the L298N ENA and ENB pins limits the effective voltage to the pumps (about 4.5 V rated) and the valve (about 6 V rated).
 
 USB uploads firmware to the SparkFun ESP32 Thing Plus ([Step 03](#step-03-install-firmware)). After upload, USB may be disconnected.
-
-Portable power is a [SparkFun Lithium Ion Battery 1500 mAh, IEC62133 certified (SKU PRT-26059)](https://www.sparkfun.com/lithium-ion-battery-1500mah-iec62133-certified.html): nominal 3.7 V, 1500 mAh, terminated with a 2-pin JST-PH connector (2 mm pin spacing), with built-in protection, and it plugs into the ESP32 Thing Plus JST battery connector ([schematic](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/hardware/references/datasheets/ESP32_Thing_Plus_Schematic.pdf) V_BATT, 4.2 V maximum).
 
 1. [Assemble the platform](#step-01-assemble-the-platform)
 2. [Connect electronics and tubing](#step-02-connect-electronics-and-tubing)
@@ -37,23 +35,23 @@ Portable power is a [SparkFun Lithium Ion Battery 1500 mAh, IEC62133 certified (
 
 <img src="img/panel/panel-annotated.jpg" width="480" alt="Annotated photo of the 3D-printed panel">
 
-The same photo is [`panel-annotated.pdf`](img/panel/panel-annotated.pdf), copied from [`panel-annotated.pdf`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/panel-annotated.pdf). That folder name stays `BuildYourOwn/cad/encloser/`. `encloser_pic1.jpg`, `encloser_pic2.jpg`, and `encloser_pic3.jpg` in [`panel`](img/panel) are CAD views copied from beside the print files.
+The same photo is [`panel-annotated.pdf`](img/panel/panel-annotated.pdf). `encloser_pic1.jpg`, `encloser_pic2.jpg`, and `encloser_pic3.jpg` in [`panel`](img/panel) are CAD views.
 
-**You need:** PLA; the two air pumps, the valve, the pressure sensor, the ESP32 Thing Plus, the Qwiic Button, and the two L298N drivers; a Value Plastics FTLLB220-6005 fitting; Adafruit 4661 silicone tubing (1 m, 3 mm ID, 5 mm OD, air only) for the sensing-tube test fit; 4 mm zip ties. A zip-tie count is not stated. Tools: a 3D printer, Bambu Studio, and a slicer or mesh viewer for the STL files.
+**You need:** PLA; the two air pumps, the valve, the pressure sensor, the ESP32 Thing Plus, the Qwiic Button, and the two L298N drivers; a Value Plastics FTLLB220-6005 fitting; Adafruit 4661 silicone tubing (1 m, 3 mm ID, 5 mm OD, air only) for the sensing-tube test fit; 4 mm zip ties. Tools: a 3D printer, Bambu Studio, and a slicer or mesh viewer for the STL files.
 
 ### Print
 
 1. Print [`base_panel.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/base_panel.STEP), [`pump_holder.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/pump_holder.STEP), and [`valve_bracket.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/valve_bracket.STEP) from [`part`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser/part) in PLA on a Bambu Lab printer, normal profile. Bambu Studio opens STEP files directly.
 2. Print the sensing tube [`sensing_tube.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.stl) and the small connector [`connector_small.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/connector_small.stl) from [`connector`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/connector). Import them at 100% scale. Dimensions are in millimetres. Use the tube for sensing.
 3. Test-print check: verify the thread, luer, tubing, airflow, and leak-tight fit with the real hardware. The sensing tube's luer is intended to mate with the FTLLB220-6005 fitting. Confirm the fit with the actual fitting.
-4. Exactly two models are still to be added, because the files are not in the repository: one GL45 two-port cap, and one tube that connects to that GL45 cap. The probe uses those parts with the Adafruit 4661 tube. [`sensing_tube.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.stl) and [`connector_small.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/connector_small.stl) are not those parts.
+4. Exactly two models are still to be added: one GL45 two-port cap, and one tube that connects to that GL45 cap. The probe uses those parts with the Adafruit 4661 tube. [`sensing_tube.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.stl) and [`connector_small.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/connector_small.stl) are not those parts.
 
-File names, sizes, and likely roles are listed under "Print these" on [Parts to 3D print](Parts-to-3D-print). Copy counts, orientation, and supports that are still open stay in [`parts-to-3d-print.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/docs/parts-to-3d-print.md).
+File names, sizes, and likely roles are listed under "Print these" on [Parts to 3D print](Parts-to-3D-print).
 
 ### Mount
 
-5. Place the labeled parts on the panel to match the annotated panel photo. "3-D-printed panel" points at the flat panel. "Air pump" appears twice, once on each pump along the top. "Pressure sensor" is the board between the pumps. "ESP32 Thing Plus" is on the left. "Qwiic Button" is on the right. "Valve" is in the center. "L298N drivers" are the two boards along the bottom. The callout does not say which L298N is which. Hole positions are not labeled. Which L298N is which stays open in [`panel-layout.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/docs/panel-layout.md).
-6. Fasten with 4 mm zip ties. The files stay in [`encloser`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser).
+5. Place the labeled parts on the panel to match the annotated panel photo. "3-D-printed panel" points at the flat panel. "Air pump" appears twice, once on each pump along the top. "Pressure sensor" is the board between the pumps. "ESP32 Thing Plus" is on the left. "Qwiic Button" is on the right. "Valve" is in the center. "L298N drivers" are the two boards along the bottom. The callout does not say which L298N is which. Hole positions are not labeled.
+6. Fasten with 4 mm zip ties.
 7. Confirm cable and tube clearance.
 
 **You should now have:** the sensing-tube thread, luer, tubing, airflow, and leak-tight fit checked, and cable and tube clearance confirmed after the parts are placed as in the photo.
@@ -98,7 +96,7 @@ Reversing the pump motor wires does not flip airflow. The ZR370-02PM draws air i
 
 ## Step 03: Install firmware
 
-The sketch is in [`firmware`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware). The steps are below. The [Firmware](Firmware) page names this same install. The entry point is [`2P1V_Adafruit.ino`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/2P1V_Adafruit/2P1V_Adafruit.ino). RheoData notes are in [`software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software). Those two folders are shared by RheoBoardOTS - DIY, RheoBoard_v1 - PCB, and RheoBoardPipette - Portable.
+The sketch is in [`firmware`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware). The steps are below. The entry point is [`2P1V_Adafruit.ino`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/2P1V_Adafruit/2P1V_Adafruit.ino). RheoData notes are in [`software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software).
 
 **You need:** a data-capable micro-USB cable, a computer, Arduino IDE 2.x, and git.
 
@@ -115,7 +113,7 @@ Restart Arduino IDE after the clone.
 
 4. Open `2P1V_Adafruit.ino`. Select board **SparkFun ESP32 Thing Plus** and the micro-USB port.
 5. Upload. Open Serial Monitor at 115200 and confirm `2P1V_Adafruit initialized`.
-6. After upload, USB may be disconnected. Portable power is the PRT-26059 battery on the ESP32 JST connector.
+6. After upload, USB may be disconnected.
 
 **You should now see:** `2P1V_Adafruit initialized` in Serial Monitor at 115200.
 
@@ -142,7 +140,7 @@ Restart Arduino IDE after the clone.
 
 RheoBoard uses runtime BLE parameters rather than a one-shot calibration. Parameter definitions and defaults are maintained in [`README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md).
 
-**You need:** a sample in a GL45 lab reagent bottle (recommended). A beaker, cup, or any other fluid container is also fine. The two probe files from Step 01 are still missing. The probe also uses the Adafruit 4661 tube. The chamber/nozzle is held at one fixture position. Tools: a phone, tablet, or computer running RheoData, and a computer with Serial Monitor for the serial controls in [`README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md).
+**You need:** a sample in a GL45 lab reagent bottle (recommended). A beaker, cup, or any other fluid container is also fine. The probe also uses the Adafruit 4661 tube. The chamber/nozzle is held at one fixture position. Tools: a phone, tablet, or computer running RheoData, and a computer with Serial Monitor for the serial controls in [`README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md).
 
 Defaults, held in RAM for this power cycle: pull power 54%, pull time 315 ms, push power 100%, push time 345 ms, push ramp start 40%, push ramp time 300 ms, baseline time 420 ms, interval 500 ms, sample period 10 ms. The whole REP window is 1200 ms: baseline, retract, extrude, relax. The Qwiic button is 1-click = REP, 2-click = latched vacuum, hold = momentary pressure.
 
@@ -160,6 +158,6 @@ Defaults, held in RAM for this power cycle: pull power 54%, pull time 315 ms, pu
 
 **You should now see:** three repeatable traces from a triad, then the sample's pressure trace in RheoData.
 
-Between samples, rinse the tube with water. [Maintenance](Maintenance) records that ([`maintenance.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/docs/maintenance.md)).
+Between samples, rinse the tube with water. [Maintenance](Maintenance) records that.
 
 **Next:** [Firmware](Firmware).
