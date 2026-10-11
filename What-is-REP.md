@@ -24,7 +24,7 @@ Both pumps run at full drive. The pull pump holds 100% for 250 ms. The push pump
 
 ## Firmware
 
-A REP is the Programmable Air command `d`, sent by [SlipThing](https://github.com/The-Hybrid-Atelier/RheoX/tree/main/thingplus/SlipThing). Programmable Air waits 250 ms, runs the pull pump at 100% for 250 ms, then the push pump at 100% for 250 ms, and then turns both pumps off. SlipThing records for 1200 ms and then stops.
+A REP is the Programmable Air command `d`. Programmable Air waits 250 ms, runs the pull pump at 100% for 250 ms, then the push pump at 100% for 250 ms, and then turns both pumps off. The recording lasts 1200 ms and then stops.
 
 **Next:** [Build options](Build-options).
 
