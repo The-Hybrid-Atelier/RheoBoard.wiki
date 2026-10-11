@@ -14,9 +14,13 @@ A **REP (retraction–extrusion pulse)** measures how a material responds to a b
 
 RheoBoard uses two pumps and a switching valve to draw a sample into a tube and push it back out. A sensor on the air line records the pressure throughout the cycle. The diagram and bench setup below show how these parts work together.
 
-<img src="images/rep-sensing-and-bench.jpg" width="720" alt="Sensing method on the left and the bench photo on the right. The diagram shows a pneumatic actuator, retraction and extrusion, an air pressure sensor, and PV = nRT. The photo shows the airtube probe, a 1–2 second sensing routine, cyclic sensing, an off-the-shelf pneumatic actuator, and an air pressure sensor.">
+<img src="images/rep-sensing-method.jpg" width="720" alt="Sensing method. A pneumatic actuator retracts and extrudes. An air pressure sensor is on the line. The diagram marks PV = nRT.">
 
-*Sensing method on the left. Bench with the probe, actuator, and sensor on the right.*
+*Sensing method.*
+
+<img src="images/rep-bench.jpg" width="720" alt="Bench with the probe, actuator, and sensor. The airtube probe retracts and extrudes a sample. A 1–2 second routine captures air pressure.">
+
+*Bench with the probe, actuator, and sensor.*
 
 ## Firmware
 
