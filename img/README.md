@@ -39,9 +39,9 @@ to the product page for authoritative specs.
 | `teaser/teaser.jpg` | Assembled bench prototype used as the project hero image | Copied from `BuildYourOwn/images/teaser.jpg`. User-provided project photo. |
 | `panel/diy-annotated.jpg` | Annotated photo of the RheoBoardOTS - DIY panel, with callouts | Rendered from the one-page PDF supplied for the wiki RheoBoardOTS page. The photo and the callout labels are in that PDF. Not a new photograph. |
 | `portable/portable-concept.jpg` | Packaging concept titled "Compact stack + cable routing" | Copied from the supplied concept image. Packaging concept only. The picture says board, battery, and connector dimensions must be measured. |
-| `portable/rectangular_tray.png` | CAD view of `rectangular_tray.stp` | Rendered from `BuildYourOwn/cad/portable_holder/rectangular_tray.stp`. Not a photograph. |
-| `portable/notched_tray.png` | CAD view of `notched_tray.stp` | Rendered from `BuildYourOwn/cad/portable_holder/notched_tray.stp`. Not a photograph. |
-| `portable/square_tray.png` | CAD view of `square_tray.stp` | Rendered from `BuildYourOwn/cad/portable_holder/square_tray.stp`. Not a photograph. |
+| `portable/thing_plus_tray.png` | CAD view of `thing_plus_tray.stp` | Rendered from `BuildYourOwn/cad/portable_holder/thing_plus_tray.stp`. Tray for the SparkFun ESP32 Thing Plus (micro-USB). Not a photograph. |
+| `portable/micropressure_tray.png` | CAD view of `micropressure_tray.stp` | Rendered from `BuildYourOwn/cad/portable_holder/micropressure_tray.stp`. Tray for the SparkFun Qwiic MicroPressure sensor. Not a photograph. |
+| `portable/battery_tray.png` | CAD view of `battery_tray.stp` | Rendered from `BuildYourOwn/cad/portable_holder/battery_tray.stp`. Tray for the SparkFun Lithium Ion Battery 1500 mAh (PRT-26059). Not a photograph. |
 | `home-versions.png` | Four-panel Home figure | Composite of existing pictures, not a new illustration. (a) `panel/diy-annotated.jpg`. (b) `panel/encloser_pic2.jpg`, the open gray box. It is not the current flat-panel print. (c) Submitted Rheoboard V1 placement `RheoBoard_PCB/RheoBoard_v1.05/Archive_v1_outputs/8815214A_Y73_SMT026093063736_top.png`, with the black order-number banner cropped off. Not a v1.05 qualification. (d) Pipette-only crop from the supplied reference figure, because `portable/portable-concept.jpg` is the wide multi-view sheet. |
 
 ## Notes
