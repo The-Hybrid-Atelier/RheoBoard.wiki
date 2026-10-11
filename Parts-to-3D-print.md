@@ -49,14 +49,4 @@ Exactly two models are still to be added, because the files are not in this repo
 
 [`sensing_tube.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.stl) and [`connector_small.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/connector_small.stl) are not those parts.
 
-## Meshes without an editable source
-
-`sensing_tube.scad` is the preferred format for changing the sensing
-tube. These files are mesh exports only. Treat them as supplementary until a parametric source is
-added:
-
-- `connector_small.stl` — current small connector (also in "Print these" above)
-- `connector_big.stl` — alternate larger connector
-- `sensing_tube_open.stl` — alternate open tube
-
 **Next:** [Assembly instructions](Assembly-instructions).
