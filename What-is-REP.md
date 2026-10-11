@@ -20,7 +20,13 @@ RheoBoard uses two pumps and a switching valve to draw a sample into a tube and 
 
 ## Pump drive
 
-Both pumps run at full drive. The pull pump holds 100% for 250 ms. The push pump then holds 100% for 250 ms.
+Both pumps run at full drive. While a pump is on, for the 250 ms it runs,
+
+```math
+u(t) = 100
+```
+
+The pull pump runs first. The push pump runs next, for its own 250 ms. A command of u percent is sent as the duty cycle ⌊255u/100⌋.
 
 ## Firmware
 
