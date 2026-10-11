@@ -15,11 +15,6 @@ directly. There are no STL or slicer project files for these parts yet. Files ar
 | [`part_01_holes_4mm.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_01_holes_4mm.STEP) | 170 × 170 × 4 | Base panel, with 4 mm holes |
 | [`part_2.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_2.STEP) | 42.5 × 45 × 81 | Pump holder |
 | [`part_03.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_03.STEP) | 45 × 12 × 15 | Small bracket, likely for the valve |
-| [`part_04.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_04.STEP) | about 195 wide | — |
-| [`part_05.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/part_05.STEP) | 195 × 195 × 29 | — |
-
-The annotated photo does not label
-`part_04.STEP` or `part_05.STEP`.
 
 [`Concept_v2.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/Concept_v2.STEP)
 is the full assembly, including the purchased components. The editable CAD project that produced
