@@ -14,9 +14,9 @@ The air in the line follows \(PV = nRT\). \(P\) is the pressure the sensor reads
 
 A REP measures how a material responds to a brief pull and push. The pressure trace follows three phases: retraction, extrusion, and stabilization.
 
-<img src="images/rep-combined.png" width="720" alt="Pressure versus time. Retraction, extrusion, and stabilization are shaded. Peak vacuum and peak pressure are marked. Red dots are pressure-and-time features. Blue bars are period features. Schematic, not measured.">
+<img src="images/rep-how-a-rep-looks.jpg" width="720" alt="Pressure versus time from 0 to 1200 ms. Retraction, extrusion, and stabilization are shaded. Peak vacuum and peak pressure are marked. Red dots are pressure-and-time features. Blue bars are period features. Schematic, not measured.">
 
-*Pressure trace. Peak vacuum in retraction, peak pressure in extrusion, then stabilization. Schematic, not measured.*
+*Pressure trace from 0 to 1200 ms. Peak vacuum in retraction, peak pressure in extrusion, then stabilization. Schematic, not measured.*
 
 ## Setup
 
