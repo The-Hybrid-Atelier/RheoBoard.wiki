@@ -1,4 +1,4 @@
-The current DIY hardware is the flat 3D-printed panel. There are no laser-cut parts in that build.
+The current DIY hardware is the flat 3D-printed panel.
 
 RheoBoardOTS - DIY uses two air pumps, one valve, an ESP32 with BLE, and a Qwiic MicroPressure sensor. On command, it runs a REP (retraction-extrusion pulse) and streams the pressure trace.
 

@@ -6,9 +6,9 @@ RheoBoard is open hardware for RheoMap, RheoData, and SlipAtlas. It is a pneumat
 
 ## What is REP?
 
-A REP (retraction-extrusion pulse) is the measurement RheoBoard runs. The board draws a sample into a tube and pushes it back out while a pressure sensor records the trace. [What is REP?](What-is-REP) explains the routine, the CHI 2025 source, and the firmware sequence.
+A REP (retraction-extrusion pulse) is the measurement RheoBoard runs. The board draws a sample into a tube and pushes it back out while a pressure sensor records the trace. [What is REP?](What-is-REP) explains the routine and the firmware sequence. The CHI 2025 source is on [Citation and Acknowledgements](Citation-and-Acknowledgements).
 
-## Kicking off a RheoBoard build
+# Start here
 
 Ready to build? Start with [Build options](Build-options).
 
@@ -18,7 +18,7 @@ Hardware designs are CERN-OHL-W-2.0. Firmware is MIT. Documentation is [CC BY-SA
 
 <a href="https://certification.oshwa.org/us002865.html"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/oshwa-certification-mark-US002865-wide.svg" alt="OSHW certification mark US002865" height="48"></a>
 
-Certified open source hardware, UID [US002865](https://certification.oshwa.org/us002865.html). The flat 3D-printed panel is not covered by that certification.
+The current version is version 1. This is the same version certified by OSHWA as [US002865](https://certification.oshwa.org/us002865.html). See [Certification](Certification).
 
 ## Author
 

@@ -1,9 +1,6 @@
 ## Print these
 
-Panel sizes and likely roles are from
-[`BuildYourOwn/cad/encloser/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/README.md).
-Sensing-tube and small-connector facts are from
-[`BuildYourOwn/cad/connector/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/README.md).
+Panel sizes and likely roles are listed below. Sensing-tube and small-connector facts are listed below. The files are in `BuildYourOwn/cad/`.
 
 ### Panel
 
@@ -39,7 +36,8 @@ Import at 100% scale. STL dimensions are in millimetres.
 
 Test-print both parts and verify the thread, luer, tubing, airflow, and leak-tight fit with the
 real hardware before use. Use these two files for the current sensing-system assembly unless the
-build instructions specify otherwise.
+build instructions specify otherwise. These models are prototypes. Do not treat a printed part as
+pressure-rated, food-safe, or medical-grade without independent material and process validation.
 
 `sensing_tube.stl` and `connector_small.stl` are not the probe.
 
@@ -53,7 +51,7 @@ Exactly two models are still to be added, because the files are not in this repo
 
 ## Meshes without an editable source
 
-From the connector README: `sensing_tube.scad` is the preferred format for changing the sensing
+`sensing_tube.scad` is the preferred format for changing the sensing
 tube. These files are mesh exports only. Treat them as supplementary until a parametric source is
 added:
 

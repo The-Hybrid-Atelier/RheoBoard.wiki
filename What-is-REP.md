@@ -2,7 +2,17 @@ A REP (retraction-extrusion pulse) is the measurement RheoBoard runs.
 
 The board draws a sample into a tube, then pushes it back out. One pump pulls. The valve switches. The other pump pushes. A pressure sensor on the air line records the trace. The shape of that trace is a short record of how the material flows.
 
-Hoang Vuong and Cesar Torres describe this routine in [RheoMap: Mapping Inks, Gels, Pastes, and Slurries within a Rheological Embedding Space using Retraction-Extrusion Pressure Sensor Vectors](https://doi.org/10.1145/3706598.3713835) (CHI 2025, Yokohama). In that work, each pulse is kept as a sensor vector so materials can be compared, watched as they change, and told apart by concentration. RheoBoard is open hardware for running the pulse and streaming the pressure trace.
+<img src="images/rep-sensing-method.jpg" width="720" alt="Sensing method: pneumatic actuator, F retraction and F extrusion, air pressure sensor, PV = nRT, a fluid segment, and a beaker with retraction, extrusion, and a pneumatic controller">
+
+*Sensing method.*
+
+<img src="images/rep-pressure-trace.jpg" width="720" alt="Pressure versus time in milliseconds, with retraction, extrusion, and stabilization, out to 1500 ms">
+
+*Pressure trace over the REP window.*
+
+<img src="images/rep-bench.jpg" width="720" alt="Bench with the airtube probe that retracts and extrudes the sample, a 1–2 second sensing routine that captures air pressure, cyclic sensing, an off-the-shelf pneumatic actuator, and an air pressure sensor">
+
+*Bench with the probe, actuator, and sensor.*
 
 In the shared firmware, a REP runs `BASELINE → RETRACT → EXTRUDE → RELAX` in a fixed 1500 ms window. That timing is in [`code/firmware/README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md).
 

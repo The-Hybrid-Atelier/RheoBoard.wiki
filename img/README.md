@@ -1,7 +1,7 @@
 # Images
 
-Project photos and reference photos for the parts in the
-[parts list](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/hardware/README.md).
+Project photos and reference photos for the parts on the
+[Parts to buy](Parts-to-buy) page.
 One folder per part. Component images come from manufacturer/vendor photography, a freely licensed
 source, or a file already in this project, and are for builder identification only.
 
@@ -27,10 +27,13 @@ to the product page for authoritative specs.
 | `panel/encloser_pic2.jpg` | CAD view stored beside the panel print files | Copied from `BuildYourOwn/cad/encloser/encloser_pic2.jpg` and resaved as JPEG. That source file is PNG data with a `.jpg` name. Not fetched. |
 | `panel/encloser_pic3.jpg` | CAD view stored beside the panel print files | Copied from `BuildYourOwn/cad/encloser/encloser_pic3.jpg` and resaved as JPEG. That source file is PNG data with a `.jpg` name. Not fetched. |
 | `teaser/teaser.jpg` | Assembled bench prototype used as the project hero image | Copied from `BuildYourOwn/images/teaser.jpg`. User-provided project photo. |
+| `panel/diy-annotated.jpg` | Annotated photo of the RheoBoardOTS - DIY panel, with callouts | Rendered from the one-page PDF supplied for the wiki Main (DIY) page. The photo and the callout labels are in that PDF. Not a new photograph. |
+| `portable/portable-concept.jpg` | Packaging concept titled "Compact stack + cable routing" | Copied from the supplied concept image. Packaging concept only. The picture says board, battery, and connector dimensions must be measured. |
+| `home-versions.png` | Four-panel Home figure | Composite of existing pictures, not a new illustration. (a) `panel/diy-annotated.jpg`. (b) `panel/encloser_pic2.jpg`, the open gray box. It is not the current flat-panel print. (c) Submitted Rheoboard V1 placement `RheoBoard_PCB/RheoBoard_v1.05/Archive_v1_outputs/8815214A_Y73_SMT026093063736_top.png`, with the black order-number banner cropped off. Not a v1.05 qualification. (d) Pipette-only crop from the supplied reference figure, because `portable/portable-concept.jpg` is the wide multi-view sheet. |
 
 ## Notes
 
 - Originals in `BuildYourOwn/images/` and `BuildYourOwn/cad/encloser/` are left in place.
-- If a part is substituted, replace the photo here and update the parts list accordingly.
+- If a part is substituted, replace the photo here and update the Parts to buy page.
 - No photo is stored here for the GL45 bottle, the GL45 two-port cap, or the tube that connects to
   that cap. Those print files are not in the repository, and no project photo of them was on hand.

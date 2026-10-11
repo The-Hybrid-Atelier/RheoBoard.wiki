@@ -1,8 +1,8 @@
-Figures on this page are already written in the [bill of materials](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/hardware/README.md), the [build guide](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/README.md), the [print notes](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/README.md), and the [firmware reference](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md).
+Figures on this page are already written on [Parts to buy](Parts-to-buy), the [assembly instructions](Assembly-instructions), [Parts to 3D print](Parts-to-3D-print), and the [firmware reference](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md).
 
 ## System
 
-From the build guide:
+From the assembly instructions:
 
 This simple rheometer is a pneumatic retraction-extrusion system with 2 air pumps + 1 valve on a flat 3D-printed panel, driven by an ESP32 over BLE and sensed by a Qwiic MicroPressure sensor.
 
@@ -12,7 +12,7 @@ Basic soldering is not required if the boards already have headers and the actua
 
 ## Panel
 
-From the [print notes](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/README.md):
+From [Parts to 3D print](Parts-to-3D-print):
 
 - Material: PLA, printed on a Bambu Lab printer with the normal profile
 - Parts: base panel about 170 × 170 × 4 mm with 4 mm holes, pump holders about 42.5 × 45 × 81 mm,
@@ -34,9 +34,9 @@ Component sizes, from the bill of materials and the component datasheets:
 
 ## Bill of materials
 
-Quantities, sources, and datasheets are in the [parts list](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/hardware/README.md). That file is the one parts list (parts to buy and parts to 3D print).
+Quantities, sources, and datasheets are on [Parts to buy](Parts-to-buy). Printed parts are on [Parts to 3D print](Parts-to-3D-print).
 
-From the bill of materials notes: pumps are rated ~4.5–5 V and the valve ~6 V. Adafruit's ~50% pump duty-cycle recommendation describes intermittent run time, not a 50% PWM ceiling; firmware may use brief higher-PWM pulses, but the pumps should not run continuously.
+From Parts to buy: pumps are rated ~4.5–5 V and the valve ~6 V. Adafruit's ~50% pump duty-cycle recommendation describes intermittent run time, not a 50% PWM ceiling; firmware may use brief higher-PWM pulses, but the pumps should not run continuously.
 
 ## Firmware
 

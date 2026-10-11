@@ -3,6 +3,8 @@
 RheoBoard is certified open source hardware by the
 [Open Source Hardware Association](https://www.oshwa.org/) (OSHWA).
 
+The current version is version 1. This is the same version certified by OSHWA as [US002865](https://certification.oshwa.org/us002865.html).
+
 - UID: **US002865**
 - Directory listing: https://certification.oshwa.org/us002865.html
 - Licenses on file: CERN-OHL-W-2.0 (hardware), MIT (software), CC-BY-SA-4.0 (documentation)
@@ -22,7 +24,6 @@ Agreement, not under this repository's licenses. Do not modify the mark. The mar
 it is not printed on the PCB or the 3D-printed parts. Follow the
 [usage guidelines](https://github.com/oshwa/certification-mark) when using it.
 
-The flat 3D-printed panel is not covered by US002865. A derived or modified build is
-not covered by US002865 and should not carry this mark.
+A derived or modified build is not covered by US002865 and should not carry this mark.
 
 License: CC BY-SA 4.0 — see [`LICENSE`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/LICENSE). This license does not cover the OSHWA certification mark files; see above.

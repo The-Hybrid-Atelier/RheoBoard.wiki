@@ -23,4 +23,8 @@ Sample container: a GL45 lab reagent bottle is recommended. A beaker, cup, or an
 
 Pumps are rated about 4.5–5 V and the valve about 6 V. Adafruit's about 50% pump duty-cycle recommendation describes intermittent run time, not a 50% PWM ceiling. Firmware may use brief higher-PWM pulses. The pumps should not run continuously.
 
+Vendored datasheets are in `BuildYourOwn/hardware/references/datasheets/`. `ZR370-02PM_dimensions.png` in `BuildYourOwn/hardware/references/` is a user-confirmed drawing of the Adafruit 4699 pump body. The Honeywell MPR series PDF was saved from https://cdn.sparkfun.com/assets/2/e/8/0/9/honeywell-mpr-datasheet.pdf. SparkFun hardware repositories for the ESP32 Thing Plus, the MicroPressure sensor, and the Qwiic Button are https://github.com/sparkfun/ESP32_Thing_Plus, https://github.com/sparkfun/MicroPressure_Sensor, and https://github.com/sparkfun/Qwiic_Button.
+
+Before substituting a part, confirm its electrical, pneumatic, mechanical, and firmware compatibility against the notes in `BuildYourOwn/hardware/`, `BuildYourOwn/cad/`, and `code/firmware/README.md`.
+
 **Next:** [Parts to 3D print](Parts-to-3D-print).
