@@ -4,7 +4,7 @@ Panel sizes and likely roles are listed below. Sensing-tube and small-connector 
 
 ### Panel
 
-Print the flat panel in PLA on a Bambu Lab printer with the normal profile. Bambu Studio opens the STEP files
+Print the flat panel in PLA on a 3D printer. A slicer opens the STEP files
 directly. There are no STL or slicer project files for these parts yet. Files are in
 [`BuildYourOwn/cad/encloser/part/`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser/part).
 
@@ -34,10 +34,7 @@ Import at 100% scale. STL dimensions are in millimetres.
 | [`sensing_tube.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.stl) | 12 mm diameter × 113.2 mm tall | Full hanging sensing tube with an internal flow passage and a male luer-lock. Editable source: [`sensing_tube.scad`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.scad). The luer is intended to mate with a Value Plastics FTLLB220-6005 female luer-thread panel-mount fitting. |
 | [`connector_small.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/connector_small.stl) | 6.35 × 7.33 × 15.54 mm | Compact threaded-to-barbed connector used in the sensing tube assembly. Mesh export; an editable source is not in that folder yet. |
 
-Test-print both parts and verify the thread, luer, tubing, airflow, and leak-tight fit with the
-real hardware before use. Use these two files for the current sensing-system assembly unless the
-build instructions specify otherwise. These models are prototypes. Do not treat a printed part as
-pressure-rated, food-safe, or medical-grade without independent material and process validation.
+Use these two files for the sensing-tube assembly. Check the thread, luer, tubing, and airflow before use.
 
 `sensing_tube.stl` and `connector_small.stl` are not the probe.
 
@@ -48,5 +45,10 @@ Exactly two models are still to be added, because the files are not in this repo
 <img src="img/silicone-tube-4661/silicone-tube-4661.jpg" width="384" alt="Adafruit 4661 silicone tubing">
 
 [`sensing_tube.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.stl) and [`connector_small.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/connector_small.stl) are not those parts.
+
+## Notice
+
+- Printed parts are not medical-grade.
+- They are not pressure-rated or food-safe.
 
 **Next:** [Assembly instructions](Assembly-instructions).
