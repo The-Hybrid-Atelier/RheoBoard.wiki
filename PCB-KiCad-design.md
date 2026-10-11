@@ -12,4 +12,4 @@ Everyday wall power is a 12 V plug.
 
 <img src="images/custom-pcb-block-diagram.png" width="576" alt="Custom PCB block diagram with the ESP32 Thing Plus">
 
-**Next:** [Code](Code).
+**Next:** [Firmware](Firmware).

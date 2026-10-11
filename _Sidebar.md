@@ -11,21 +11,23 @@
 - [Parts to buy](Parts-to-buy)
 - [Parts to 3D print](Parts-to-3D-print)
 - [Assembly instructions](Assembly-instructions)
-- [Code](Code)
 
 #### RheoBoard_v1 - PCB
 
 - [RheoBoard_v1](RheoBoard_v1)
 - [BOM](BOM)
 - [PCB KiCad design](PCB-KiCad-design)
-- [Code](Code)
 
 #### RheoBoardPipette - Portable
 
 - [RheoBoardPipette](RheoBoardPipette)
 - [Portable parts to buy](Portable-parts-to-buy)
 - [Portable parts to 3D print](Portable-parts-to-3D-print)
-- [Code](Code)
+
+### Code
+
+- [Firmware](Firmware)
+- [Software](Software)
 
 ### Debug
 
@@ -37,7 +39,6 @@
 - [Safety](Safety)
 - [Calibration and measurement](Calibration-and-measurement)
 - [Tools you may need](Assembly-tools)
-- [Firmware](Firmware)
 - [Specifications](Specifications)
 
 ### About

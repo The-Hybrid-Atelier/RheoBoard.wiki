@@ -1,0 +1,1 @@
+RheoData notes for RheoBoardOTS - DIY, RheoBoard_v1 - PCB, and RheoBoardPipette - Portable are in [`software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software). The software guide is still to do.

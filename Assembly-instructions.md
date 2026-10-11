@@ -98,7 +98,7 @@ Reversing the pump motor wires does not flip airflow. The ZR370-02PM draws air i
 
 ## Step 03: Install firmware
 
-The sketch is in [`firmware`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware). The steps are below. The [Code](Code) page names this same install and the ESP32 Dev Module option. The entry point is [`2P1V_Adafruit.ino`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/2P1V_Adafruit/2P1V_Adafruit.ino). RheoData notes are in [`software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software). Those two folders are shared by RheoBoardOTS - DIY, RheoBoard_v1 - PCB, and RheoBoardPipette - Portable.
+The sketch is in [`firmware`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware). The steps are below. The [Firmware](Firmware) page names this same install. The entry point is [`2P1V_Adafruit.ino`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/2P1V_Adafruit/2P1V_Adafruit.ino). RheoData notes are in [`software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software). Those two folders are shared by RheoBoardOTS - DIY, RheoBoard_v1 - PCB, and RheoBoardPipette - Portable.
 
 **You need:** a data-capable micro-USB cable, a computer, Arduino IDE 2.x, and git.
 
@@ -162,4 +162,4 @@ Defaults, held in RAM for this power cycle: pull power 54%, pull time 315 ms, pu
 
 Between samples, rinse the tube with water. [Maintenance](Maintenance) records that ([`maintenance.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/docs/maintenance.md)).
 
-**Next:** [Code](Code).
+**Next:** [Firmware](Firmware).

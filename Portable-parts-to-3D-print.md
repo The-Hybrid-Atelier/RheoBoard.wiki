@@ -2,4 +2,4 @@ The portable 3D-printed parts are not in the repository yet. The packaging conce
 
 Print files already in the repository are the DIY print, on [Parts to 3D print](Parts-to-3D-print).
 
-**Next:** [Code](Code).
+**Next:** [Firmware](Firmware).
