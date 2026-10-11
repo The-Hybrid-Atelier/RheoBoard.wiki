@@ -1,4 +1,4 @@
-This is the custom PCB for the RheoBoard_v1 build: a prototype, 1.6 mm thick, with two copper layers. The board carries the power supply, two pumps, two valves, an MPRLS pressure sensor, and Qwiic connectors, and an ESP32 Thing Plus is the controller.
+This is the custom PCB for the RheoBoard_v1 build: a prototype, 1.6 mm thick, with two copper layers. The board carries the power supply, two pumps, two valves, an MPRLS pressure sensor, and Qwiic connectors. The ESP32 Thing Plus is the master controller, and it connects over Qwiic.
 
 ## Which project to open
 
@@ -23,7 +23,7 @@ Block diagram. This is the system drawing, separate from the schematic.
 - The pressure sensor and Qwiic devices are on the left.
 - The valve rail is marked 6 V.
 - The pump rail is marked 4.5 V.
-- The drawing shows the TCA9534 with the valves.
+- The drawing shows the TCA9534 with the valves and the PCA9685 with the pumps.
 - On the v1.05 board, the PCA9685 drives those valves.
 
 ## Schematic
@@ -36,11 +36,20 @@ The v1 project has no child sheets. These five files are the standalone block dr
 
 `1_Power.kicad_sch`. The three bucks are labeled BUCK 12V - 4V5, BUCK 12V - 6V, and BUCK 12V - 3V3.
 
-### MCU
+### I2C controllers
 
-<img src="images/v1-sch-mcu.png" width="900" alt="RheoBoard v1 MCU sheet with U4 and U7">
+<img src="images/v1-sch-mcu.png" width="900" alt="RheoBoard v1 I2C controllers with U4 and U7">
 
-`2_MCU.kicad_sch`. U4 is the TCA9534 and U7 is the PCA9685.
+`2_MCU.kicad_sch`. U4, the TCA9534, and U7, the PCA9685, are the I2C controllers on that sheet.
+
+Qwiic devices share the I2C connection with the sensor.
+
+The v1 board fits both U4 and U7. The v1.05 board leaves U4 off. On that board, U7, the PCA9685, drives the pumps and the valves.
+
+| Board | U4 | U7 |
+|---|---|---|
+| v1 | TCA9534APWR | PCA9685 |
+| v1.05 | Left off | PCA9685 |
 
 ### Peripheral
 
@@ -59,20 +68,6 @@ The v1 project has no child sheets. These five files are the standalone block dr
 <img src="images/v1-sch-switch.png" width="900" alt="RheoBoard v1 valve and pump input switches">
 
 `5_Switch TCA9534.kicad_sch`. The valve and pump inputs.
-
-## Blocks
-
-- U5 is the MPRLS pressure sensor.
-- Two pumps and two valves are the loads.
-- Qwiic devices share the I2C connection with the sensor.
-- U4, the TCA9534, is with the valves. U7, the PCA9685, is with the pumps.
-
-The v1 board fits both of those parts. The v1.05 board leaves U4 off. On that board, U7, the PCA9685, drives the pumps and the valves.
-
-| Board | U4 | U7 |
-|---|---|---|
-| v1 | TCA9534APWR | PCA9685 |
-| v1.05 | Left off | PCA9685 |
 
 ## Power
 
@@ -111,7 +106,7 @@ The other `.kicad_sch` files in each `RheoboardV1` folder are not hierarchical s
 | File | What it is |
 |---|---|
 | `1_Power` | Standalone block drawing |
-| `2_MCU` | Standalone block drawing |
+| `2_MCU` | I2C-controller drawing (TCA9534 and PCA9685) |
 | `3_PERIPHERAL` | Standalone block drawing |
 | `4_MPRLS0025PA00001A` | Standalone block drawing |
 | `5_Switch TCA9534` | Standalone block drawing |
