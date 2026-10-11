@@ -16,7 +16,7 @@ directly. There are no STL or slicer project files for these parts yet. Files ar
 | <img src="img/cad/pump_holder.jpg" width="160" alt="Pump holder"> | [`pump_holder.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/pump_holder.STEP) | 42.5 × 45 × 81 | Pump holder |
 | <img src="img/cad/valve_bracket.jpg" width="160" alt="Valve bracket"> | [`valve_bracket.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/valve_bracket.STEP) | 45 × 12 × 15 | Small bracket, likely for the valve |
 
-<img src="img/panel/encloser_pic2.jpg" width="280" alt="CAD view of the full assembly">
+<img src="img/panel/assembly-open-closed.jpg" width="640" alt="Assembly with the lid off and the lid on">
 
 [`Concept_v2.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/Concept_v2.STEP)
 is the full assembly, including the purchased components.
