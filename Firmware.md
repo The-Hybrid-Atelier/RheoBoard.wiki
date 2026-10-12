@@ -22,7 +22,7 @@ Install the `esp32` package by Espressif Systems from Boards Manager.
 
 The sketchbook location is in that same Settings or Preferences window. On macOS, the usual location, if you have not moved the sketchbook, is `~/Documents/Arduino`. Clone into the `libraries` folder there, or into the `libraries` folder Preferences shows. Quit Arduino IDE and open it again after the clone.
 
-Select **SparkFun ESP32 Thing Plus** and the micro-USB port. Upload. Open Serial Monitor at 115200. The startup line is:
+Connect the micro-USB cable. Select **SparkFun ESP32 Thing Plus** and the port for that cable. Upload. Open Serial Monitor at 115200. The startup line is:
 
 ```text
 2P1V_Adafruit initialized. Send rheo/api for supported commands.
@@ -42,7 +42,9 @@ The default interval is 500 ms (`REP_INTERVAL_MS`). In a triad, that value is th
 
 ## After the first measurement
 
-These commands run the pumps or the valve. On the DIY panel, the 12 V L298N hookup does not regulate the outputs to the 4.5 V pump rating or the 6 V valve rating. That arrangement is not confirmed.
+These commands run the pumps or the valve.
+
+The 12 V adapter feeds both L298N motor inputs directly, with no extra converters. The pumps are rated about 4.5 V and the valve about 6 V. This direct drive has been operated, including short REPs and continuous pumping. Whether that stays inside those ratings is still an open engineering question.
 
 The serial parser treats a newline or a carriage return as the end of a command. In Serial Monitor, set the line ending to Newline, Carriage return, or Both NL & CR.
 

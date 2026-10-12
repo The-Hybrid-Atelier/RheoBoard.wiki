@@ -22,7 +22,7 @@ See [Step 02 of the assembly instructions](Assembly-instructions#step-02-connect
 
 ## How does the power-on test proceed?
 
-See [Step 04 of the assembly instructions](Assembly-instructions#step-04-power-on-test).
+See [Step 04 of the assembly instructions](Assembly-instructions#step-04-check-startup-and-power).
 
 ## Which sketch is uploaded?
 
@@ -30,7 +30,7 @@ See [Step 03 of the assembly instructions](Assembly-instructions#step-03-install
 
 ## How do I calibrate and measure?
 
-See [Step 05 of the assembly instructions](Assembly-instructions#step-05-set-up-and-run-your-first-measurement). That step is the first measurement. A defined pass/fail calibration is not in this guide yet.
+See [Step 05 of the assembly instructions](Assembly-instructions#step-05-read-pressure). That step is one pressure reading in Serial Monitor. It is not a calibration. A defined pass/fail calibration is not in this guide yet.
 
 ## What tools are required beyond the build guide?
 

@@ -17,19 +17,19 @@ These are warning labels for this build. The sentence is how to read the mark.
 
 <img src="images/safety/shock.png" width="72" alt="Shock. The 12 V adapter plugs into the wall.">
 
-The pumps and the valve run from a mains-powered 12 V DC adapter. The battery powers the ESP32 only. A damaged mains cord, or a loose connection at the wall, can shock you.
+The pumps and the valve run from a mains-powered 12 V DC adapter. On the DIY panel, USB powers the ESP32, and these assembly steps leave the battery disconnected. On the portable build, the battery powers the ESP32 only. A damaged mains cord, or a loose connection at the wall, can shock you.
 
 Use a regulated, center-positive 12 V adapter with a barrel plug 5.5 mm outside and 2.5 mm inside.
 
-- On the DIY panel, use at least 2 A. The adapter on [Parts to buy](Parts-to-buy) is the Cysljoyful ALT-1202, 12 V at 2 A. It feeds both L298N motor-power inputs and shares ground with the ESP32.
+- On the DIY panel, use at least 2 A. The adapter on [Parts to buy](Parts-to-buy) is the Cysljoyful ALT-1202, 12 V at 2 A. It feeds both L298N motor-power inputs and shares ground with the ESP32. It does not power the ESP32.
 - On the PCB, that plug fits the board's 12 V jack. The input fuse is 2 A. Start with a 12 V, 2 A adapter. A larger adapter does not increase the current the board is allowed to draw. The board makes about 4.5 V for the pumps and about 6 V for the valve.
 
 Leave micro-USB, the battery, and the 12 V adapter disconnected while you connect electronics or tubing. Keep 12 V on the adapter input. Do not feed 12 V into the ESP32.
 
-- On the DIY panel, leave the adapter unplugged through the checks in [Step 04](Assembly-instructions#step-04-power-on-test). Power the ESP32 from micro-USB for upload and for that first test. With the firmware at safe idle, apply 12 V. Unplug it if a pump or the valve moves while it should be idle, or if you see excess current or heat.
+- On the DIY panel, leave the adapter unplugged from the wall while you wire, while you check continuity, and during upload and the controller-only startup in [Step 04](Assembly-instructions#step-04-check-startup-and-power). Power the ESP32 from micro-USB for those steps. The powered check then applies 12 V. The 12 V adapter feeds both L298N motor inputs directly, with no extra converters. The pumps are rated about 4.5 V and the valve about 6 V. This direct drive has been operated, including short REPs and continuous pumping. Whether that stays inside those ratings is still an open engineering question. Unplug the adapter from the wall if a pump or the valve moves while it should be idle, or if you see excess current or heat.
 - On the PCB, apply 12 V the first time with the controller and the loads disconnected. Stop if the supply current-limits, a rail voltage is unexpected, or anything heats up. That check is in [ASSEMBLY_AND_BRINGUP.md](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/ASSEMBLY_AND_BRINGUP.md).
 
-To stop the pumps and the valve, unplug the 12 V adapter. On the DIY panel, a double-click latches the vacuum pump in the sketch, so closing the app leaves it running. Double-click again to release it. On the PCB, a dropped controller link leaves the last command running, and the buttons do not cut 12 V.
+To stop the pumps and the valve, unplug the 12 V adapter from the wall. On the DIY panel, a double-click latches the vacuum pump in the sketch, so closing the app leaves it running. Double-click again to release it. On the PCB, a dropped controller link leaves the last command running, and the buttons do not cut 12 V.
 
 ## ESP32 5 V pin
 
@@ -65,6 +65,6 @@ These builds produce pressure and vacuum. Keep tubing, the nozzle, and open pump
 
 <img src="images/safety/rest.png" width="72" alt="Rest. Give each pump at least as much time off as time on.">
 
-The pumps are rated about 4.5–5 V. The valve is rated about 6 V. Drive them through the L298N on the DIY panel, or from the board rails on the PCB. Do not connect either one straight across the 12 V adapter.
+The pumps are rated about 4.5 V. The valve is rated about 6 V. Drive them through the L298N on the DIY panel, or from the board rails on the PCB. On the DIY panel, 12 V goes to the L298N motor inputs, as stated above. Do not connect a pump or the valve straight across the 12 V adapter.
 
 Adafruit's about 50% duty-cycle note means time on and time off. Give each pump at least as much rest as run time. A REP may use a short higher-PWM pulse. A latched vacuum, or the serial commands `PUMP1` and `PUMP2`, holds a pump on until you stop it or unplug 12 V.
