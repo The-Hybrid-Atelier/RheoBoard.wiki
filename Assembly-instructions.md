@@ -1,37 +1,10 @@
-The current DIY hardware is the flat 3D-printed panel.
+This page is the RheoBoardOTS - DIY assembly guide for the flat 3D-printed panel. Two air pumps and one valve run a REP (retraction-extrusion pulse). An ESP32 drives them. A Qwiic MicroPressure sensor streams the pressure trace.
 
-## Overview
+Solder only when a board has no headers, or an actuator lead is not fitted. Use Arduino IDE 2.x.
 
-This page is the RheoBoardOTS - DIY assembly guide. This simple rheometer is a pneumatic retraction-extrusion system with 2 air pumps + 1 valve on a 3D-printed panel, driven by an ESP32 over BLE and sensed by a Qwiic MicroPressure sensor. The sensing routine runs a REP (retraction-extrusion pulse) on command and streams a pressure trace.
+<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/images/teaser.jpg" alt="Assembled RheoBoardOTS bench prototype" width="480">
 
-Basic soldering is not required if the boards already have headers and the actuator leads are prepared. You need Arduino IDE familiarity and the ability to read a wiring diagram. No CAD or custom PCB work.
-
-<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/images/teaser.jpg" alt="This simple rheometer — assembled bench prototype" width="480">
-
-## Before you start
-
-- **Parts:** the purchased-parts list is [Parts to buy](Parts-to-buy). Printed parts are [Parts to 3D print](Parts-to-3D-print). Check both before ordering or substituting parts.
-- **Design files:** [`encloser`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser) (3D-printed panel), [`connector`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/connector) (sensing tube and small connector), [`electronic-wiring`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/hardware/electronic-wiring) (electronics), and [`tube-wiring`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/hardware/tube-wiring) (tubing).
-- **Firmware and software:** [`firmware`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware) and [`software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software).
-- **Tools** (the one tools list is [Assembly tools](Assembly-tools)):
-  - 3D printer (Bambu Lab, PLA, normal profile); Bambu Studio for the STEP files; a slicer or mesh viewer for the STL files
-  - Flush cutters; wire strippers, small screwdriver, and multimeter; soldering iron and solder only if headers or wire leads are not already fitted
-  - Computer with a data-capable micro-USB cable; Arduino IDE 2.x; git
-  - Phone, tablet, or computer running **RheoData** for BLE control
-
-## Power
-
-Read [Safety](Safety) before you apply power.
-
-Everyday wall power for the pumps and the valve is the Cysljoyful AC/DC adapter, model ALT-1202, on [Parts to buy](Parts-to-buy). Its output is 12 V DC, 2 A. Connect the positive conductor to the motor-power input on L298N #1 and the motor-power input on L298N #2. Tie the adapter negative, both L298N grounds, and ESP32 ground together. Pump and valve current does not go through the ESP32 5 V pin.
-
-The air pumps (Adafruit 4699, ZR370-02PM) are rated about 4.5 V. The valve (Adafruit 4663) is rated 6 V. Those figures are the part ratings. This DIY hookup does not regulate the pump outputs to 4.5 V or the valve output to 6 V. Each L298N `+5 V` pin is that module's local regulator output. Motor power is the module's 12 V input.
-
-Pump drive is PWM duty on L298N #1. Seesaw pin 0 drives `ENA` for the vacuum pump (PUMP1). Seesaw pin 1 drives `ENB` for the pressure pump (PUMP2). The sketch accepts 0% to 100%, and it allows 100% drive.
-
-The valve is fully on or fully off. Seesaw pin 5 drives L298N #2 `ENB`.
-
-These steps power the ESP32 from micro-USB. They do not connect a battery. The 12 V adapter does not power the ESP32. Leave the USB cable connected after upload so you can use the board.
+## Contents
 
 1. [Assemble the platform](#step-01-assemble-the-platform)
 2. [Connect electronics and tubing](#step-02-connect-electronics-and-tubing)
@@ -39,194 +12,375 @@ These steps power the ESP32 from micro-USB. They do not connect a battery. The 1
 4. [Power-on test](#step-04-power-on-test)
 5. [Set up and run your first measurement](#step-05-set-up-and-run-your-first-measurement)
 
+## Before you start
+
+- Purchased parts are on [Parts to buy](Parts-to-buy). Printed parts are on [Parts to 3D print](Parts-to-3D-print).
+- Design files: [`encloser`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser), [`connector`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/connector), [`electronic-wiring`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/hardware/electronic-wiring), and [`tube-wiring`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/hardware/tube-wiring).
+- Tools are on [Assembly tools](Assembly-tools).
+- Read [Safety](Safety) before you connect the adapter or USB.
+
+## Power
+
+The pumps and the valve use the 12 V adapter. The ESP32 uses USB.
+
+The adapter on [Parts to buy](Parts-to-buy) is the Cysljoyful ALT-1202. Its output is 12 V DC at 2 A. Its positive conductor goes to the motor-power screw on L298N #1 and the motor-power screw on L298N #2. The adapter does not power the ESP32.
+
+These steps do not connect a battery. Leave the USB cable connected when you use the ESP32.
+
+The adapter negative, both L298N GND terminals, and the ESP32 GND pin are connected together. That connection is the common ground. Pump and valve current stays off the ESP32.
+
+The pumps (Adafruit 4699, ZR370-02PM) are rated about 4.5 V. The valve (Adafruit 4663) is rated 6 V. This hookup does not regulate the L298N outputs to those ratings. Each L298N `+5 V` terminal is that module's regulator output. The `5V-EN` jumper is a separate cap. Motor power is the 12 V screw.
+
+The valve output is on or off. The steps that run the pumps are not ready. See [Step 04](#step-04-power-on-test).
+
 ## Step 01: Assemble the platform
 
-<img src="img/panel/panel-annotated.jpg" width="480" alt="Annotated photo of the 3D-printed panel">
+**You need:**
 
-The same photo is [`panel-annotated.pdf`](img/panel/panel-annotated.pdf). `encloser_pic1.jpg`, `encloser_pic2.jpg`, and `encloser_pic3.jpg` in [`panel`](img/panel) are CAD views.
+- PLA, a 3D printer, and a slicer that opens STEP files
+- A slicer or mesh viewer for the STL files
+- [`base_panel.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/base_panel.STEP)
+- [`pump_holder.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/pump_holder.STEP)
+- [`valve_bracket.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/valve_bracket.STEP)
+- [`sensing_tube.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.stl)
+- [`connector_small.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/connector_small.stl)
+- PUMP1 and PUMP2 (Adafruit 4699), the valve (Adafruit 4663), the Qwiic MicroPressure sensor, the ESP32 Thing Plus, the Qwiic Button, the Adafruit ATtiny1616 seesaw breakout (PID 5690), and two L298N modules
+- Value Plastics FTLLB220-6005 fitting
+- Adafruit 4661 silicone tubing (1 m, 3 mm ID, 5 mm OD, for air only), for the sensing-tube fit
+- Purchasing stays on [Parts to buy](Parts-to-buy)
 
-**You need:** PLA; the vacuum pump (PUMP1) and the pressure pump (PUMP2); the valve; the pressure sensor; the ESP32 Thing Plus; the Qwiic Button; the Adafruit ATtiny1616 seesaw breakout (PID 5690); L298N #1 (pump driver) and L298N #2 (valve driver); a Value Plastics FTLLB220-6005 fitting; Adafruit 4661 silicone tubing (1 m, 3 mm ID, 5 mm OD, air only) for the sensing-tube test fit; 4 mm zip ties. Tools: a 3D printer, Bambu Studio, and a slicer or mesh viewer for the STL files.
+**Actions:**
 
-### Print
+1. Print [`base_panel.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/base_panel.STEP), [`pump_holder.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/pump_holder.STEP), and [`valve_bracket.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/valve_bracket.STEP) in PLA. The panel folder names a Bambu Lab printer and that printer's normal profile as the setup used for these files. Use that profile on a Bambu Lab printer. Another printer needs its own settings, and those settings are not in this guide. Print orientation, supports, and how many copies of each file are not in this guide yet.
+2. Print [`sensing_tube.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.stl) and [`connector_small.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/connector_small.stl). Import them at 100% scale. Dimensions are in millimetres. Use the tube for sensing. The sensing-tube material is not stated.
+3. Seat the sensing-tube thread. Seat the luer on the FTLLB220-6005 fitting. Seat the tubing on that fitting. This checks that the parts sit together. A pressure leak test is not in this guide yet.
 
-1. Print [`base_panel.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/base_panel.STEP), [`pump_holder.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/pump_holder.STEP), and [`valve_bracket.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/valve_bracket.STEP) from [`part`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser/part) in PLA on a Bambu Lab printer, normal profile. Bambu Studio opens STEP files directly.
-2. Print the sensing tube [`sensing_tube.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.stl) and the small connector [`connector_small.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/connector_small.stl) from [`connector`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/connector). Import them at 100% scale. Dimensions are in millimetres. Use the tube for sensing.
-3. Test-print check: seat the sensing-tube thread, seat the luer on the FTLLB220-6005 fitting, and seat the tubing on that fitting. Use the actual fitting. The sensing tube's luer is intended to mate with that fitting. Listen at the fitting. The tubing should stay seated, and there should be no audible leak. This guide has no pressure-hold number for this check.
-4. Exactly two models are still to be added: one GL45 two-port cap, and one tube that connects to that GL45 cap. The probe uses those parts with the Adafruit 4661 tube. [`sensing_tube.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.stl) and [`connector_small.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/connector_small.stl) are not those parts.
+The first mechanical assembly can continue without a GL45 cap. A sample measurement that uses the GL45 probe needs a two-port cap and a tube to that cap. Those files are not in the repository yet. `sensing_tube.stl` and `connector_small.stl` are not those parts.
 
-File names, sizes, and likely roles are listed under "Print these" on [Parts to 3D print](Parts-to-3D-print).
+4. Place the parts on the panel. PUMP1 is the vacuum pump: its side port is the inlet, and its tubing port is the outlet, open to atmosphere. PUMP2 is the pressure pump. L298N #1 drives PUMP1 and PUMP2. L298N #2 drives the valve. The seesaw breakout is the Adafruit ATtiny1616 board. Step 02 wires it.
 
-### Mount
+<img src="img/panel/panel-annotated.jpg" width="480" alt="Photo of the 3D-printed panel with pumps, valve, sensor, ESP32, button, and two L298N boards">
 
-5. Place the parts on the panel to match the annotated photo. That photo labels both pumps "Air pump" and both driver boards "L298N drivers". It does not mark which pump is PUMP1 or which board is L298N #1. It does not show the seesaw breakout. Hole positions are not labeled.
-6. Name the parts as you fasten them:
-   - PUMP1 is the vacuum pump. Its side port is the inlet. Its tubing port is the outlet, and that outlet stays open to atmosphere.
-   - PUMP2 is the pressure pump.
-   - L298N #1 is the pump driver. It drives PUMP1 and PUMP2.
-   - L298N #2 is the valve driver.
-   - Fasten the Adafruit ATtiny1616 seesaw breakout on the panel with the other boards. Step 02 wires it. The photo has no callout for it.
-7. Fasten with 4 mm zip ties.
-8. Confirm cable and tube clearance.
+This photo does not identify PUMP1 versus PUMP2 or L298N #1 versus L298N #2, and it does not show the seesaw breakout. Mounting positions for those parts are not labeled yet. A fastener for the panel's 4 mm holes is not named yet.
 
-**You should now have:** the sensing-tube thread and luer seated on the FTLLB220-6005 fitting, the tubing seated on that fitting, no audible leak at the fitting, the seesaw breakout fastened on the panel with PUMP1, PUMP2, L298N #1, and L298N #2, and cable and tube clearance confirmed.
+5. Leave a clear path for the cables and the tubing.
 
-**Next:** Step 02 on this page.
+**Check before continuing:**
+
+- [ ] `base_panel.STEP`, `pump_holder.STEP`, and `valve_bracket.STEP` are printed in PLA
+- [ ] `sensing_tube.stl` and `connector_small.stl` are printed
+- [ ] The sensing-tube thread is seated
+- [ ] The luer is seated on the FTLLB220-6005 fitting
+- [ ] The tubing is seated on that fitting
+- [ ] You can point to PUMP1, PUMP2, L298N #1, L298N #2, and the seesaw breakout
+- [ ] Cables and tubing have an open path on the panel
 
 ## Step 02: Connect electronics and tubing
 
-<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/hardware/electronic-wiring/wiring-diagram.png" alt="Electrical wiring diagram" width="576">
+**You need:**
 
-Full-size electrical diagram: [`wiring-diagram.png`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/hardware/electronic-wiring/wiring-diagram.png) ([raw image](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/hardware/electronic-wiring/wiring-diagram.png)).
+- 3 Qwiic cables
+- Hookup wire
+- The 12 V adapter, unplugged
+- Adafruit 4661 tubing
+- A tee
+- The sensing tube, small connector, and FTLLB220-6005 fitting from Step 01
+- Flush cutters, wire strippers, a small screwdriver, and a multimeter
+- A soldering iron and solder only if a header or a wire lead is not fitted
 
-<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/hardware/tube-wiring/tube-connection.png" alt="Pneumatic tube diagram" width="512">
+Keep USB disconnected, the battery disconnected, and the 12 V adapter unplugged while you wire.
 
-Full-size tube diagram: [`tube-connection.png`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/hardware/tube-wiring/tube-connection.png) ([raw image](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/hardware/tube-wiring/tube-connection.png)).
+<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/hardware/electronic-wiring/wiring-diagram.png" alt="Electrical wiring diagram for the ESP32, seesaw, two L298N modules, pumps, and valve" width="576">
 
-**You need:** 3 Qwiic cables; point-to-point hookup wire for the seesaw-to-driver signals (the wiring notes do not state wire type or gauge); the 12 V adapter, left unplugged; [Adafruit 4661](https://www.adafruit.com/product/4661) silicone tubing (1 m, 3 mm ID, 5 mm OD, for air only); a tee so the sensor can join the valve common line (the tube notes do not name the tee); the printed sensing tube, small connector, and FTLLB220-6005 fitting from Step 01. Tools: flush cutters, wire strippers, a small screwdriver, and a multimeter. A soldering iron and solder only if headers or wire leads are not already fitted.
+[Open the full-size diagram](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/hardware/electronic-wiring/wiring-diagram.png)
 
-### Wire the electronics
+### 1. Connect the Qwiic boards
 
-Connect the Qwiic boards. Keep USB, the battery, and the 12 V adapter disconnected while wiring. Use three Qwiic cables to connect the ESP32 Thing Plus, Qwiic Button (`0x6F`), MicroPressure sensor (`0x18`), and ATtiny1616 seesaw (`0x49`) in one chain. Order of the three peripheral boards does not matter. Qwiic supplies the seesaw 3.3 V and common ground. Seesaw `Vin` header is not connected. Seesaw `GND` header is that same ground.
+Four boards share one chain: the ESP32 Thing Plus, the Qwiic Button, the MicroPressure sensor, and the ATtiny1616 seesaw. Three Qwiic cables join them. Qwiic supplies 3.3 V and ground to the seesaw.
 
-Control signals:
+1. Connect the four boards with three Qwiic cables.
+2. Leave the seesaw `Vin` header unconnected.
+
+| Board | I2C address |
+|---|---|
+| SparkFun ESP32 Thing Plus | Qwiic host |
+| SparkFun Qwiic Button | `0x6F` |
+| SparkFun Qwiic MicroPressure | `0x18` |
+| Adafruit ATtiny1616 seesaw | `0x49` |
+
+The order of the button, the sensor, and the seesaw does not matter.
+
+### 2. Set the driver jumpers
+
+Set the jumper caps before you connect the signal wires.
+
+1. Set each cap to this table.
+
+| Jumper | L298N #1 | L298N #2 |
+|---|---|---|
+| `5V-EN` | Installed | Installed |
+| ENA jumper cap | Removed | Removed |
+| ENB jumper cap | Removed | Removed |
+
+The `5V-EN` cap is the jumper. The `+5 V` terminal is the module's regulator output. They are not the same point.
+
+### 3. Connect the control and load wires
+
+Seesaw pins 0 and 1 are pump enable signals. Seesaw pin 5 is the valve enable signal.
+
+1. Connect each row.
 
 | From the seesaw board | To the driver | Controls |
 |---|---|---|
-| Pin 0 | L298N #1 ENA | Vacuum pump |
-| Pin 1 | L298N #1 ENB | Pressure pump |
+| Pin 0 | L298N #1 ENA | Vacuum pump (PUMP1) |
+| Pin 1 | L298N #1 ENB | Pressure pump (PUMP2) |
 | Pin 5 | L298N #2 ENB | Valve |
 
-Leave seesaw pin 4 unconnected. The earlier direct-GPIO 10 kΩ pull-downs are not used.
+2. Leave seesaw pin 4 unconnected.
+3. Connect the logic and load wires.
 
-L298N #1 is the pump driver. Keep the `5V-EN` jumper ON. Remove the ENA and ENB jumper caps. IN1 and IN3 go to this module's `+5 V` (its local regulator output). IN2 and IN4 go to GND.
-
-| Terminal | Connect to |
+| From | To |
 |---|---|
-| `5V-EN` jumper | ON |
-| ENA jumper cap | Removed |
-| ENB jumper cap | Removed |
-| ENA | Seesaw pin 0 |
-| IN1 | This module's `+5 V` |
-| IN2 | GND |
-| OUT1 and OUT2 | PUMP1 (vacuum pump) |
-| ENB | Seesaw pin 1 |
-| IN3 | This module's `+5 V` |
-| IN4 | GND |
-| OUT3 and OUT4 | PUMP2 (pressure pump) |
+| L298N #1 IN1 | This module's `+5 V` terminal |
+| L298N #1 IN2 | This module's GND |
+| L298N #1 OUT1 and OUT2 | PUMP1 leads |
+| L298N #1 IN3 | This module's `+5 V` terminal |
+| L298N #1 IN4 | This module's GND |
+| L298N #1 OUT3 and OUT4 | PUMP2 leads |
+| L298N #2 ENA, IN1, IN2, OUT1, and OUT2 | Not connected |
+| L298N #2 IN3 | This module's `+5 V` terminal |
+| L298N #2 IN4 | This module's GND |
+| L298N #2 OUT3 and OUT4 | Valve leads |
 
-L298N #2 is the valve driver. Keep the `5V-EN` jumper ON. Remove the ENA and ENB jumper caps. Motor A is unused. Keep this module's `+5 V` on this module. Do not tie the two modules' `+5 V` outputs together. Do not feed an external 5 V supply into a `+5 V` pin while that module's `5V-EN` jumper is ON.
+Wire type and gauge are not specified yet. Keep each module's `+5 V` terminal on that module. Do not tie the two `+5 V` terminals together. Do not connect another 5 V supply to a `+5 V` terminal while that module's `5V-EN` jumper is installed.
 
-| Terminal | Connect to |
+### 4. Connect the power wiring
+
+The adapter plug is center-positive, 5.5 mm outside and 2.5 mm inside. A jack or pigtail that mates this plug to the L298N screws is not specified yet.
+
+1. Leave USB disconnected, the battery disconnected, and the 12 V adapter unplugged.
+2. Connect the positive wire to both motor-power screws. Connect the negative wire to the common ground.
+
+| From | To |
 |---|---|
-| `5V-EN` jumper | ON |
-| ENA jumper cap | Removed |
-| ENB jumper cap | Removed |
-| ENA, IN1, IN2, OUT1, and OUT2 (Motor A) | Not connected |
-| ENB | Seesaw pin 5 |
-| IN3 | This module's `+5 V` |
-| IN4 | GND |
-| OUT3 and OUT4 | Valve |
+| Adapter positive (center contact) | L298N #1 motor-power screw and L298N #2 motor-power screw |
+| Adapter negative (barrel sleeve) | L298N #1 GND, L298N #2 GND, and the ESP32 GND pin |
 
-12 V adapter and common ground. The adapter stays unplugged. The plug on [Parts to buy](Parts-to-buy) is center-positive, 5.5 mm outside and 2.5 mm inside. The wiring notes do not name a jack or pigtail that mates this plug to the L298N terminals. Land the positive conductor on both motor-power inputs, and land the negative conductor on the common ground.
+### 5. Check the wiring
 
-| Conductor | Connect to |
+Measure resistance with the circuit unpowered. [Remove power before a resistance measurement](https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-measure-resistance). This guide does not give an ohm value.
+
+1. Disconnect USB, the battery, and the 12 V adapter. Unplug the adapter from the wall.
+2. Set the meter to continuity or resistance.
+3. Probe each row.
+
+| Points | Result |
 |---|---|
-| Adapter positive (center contact) | L298N #1 motor-power input and L298N #2 motor-power input |
-| Adapter negative (barrel sleeve) | L298N #1 GND, L298N #2 GND, and ESP32 GND |
+| Adapter positive conductor and the L298N #1 motor-power screw | Continuity |
+| Adapter positive conductor and the L298N #2 motor-power screw | Continuity |
+| Adapter negative conductor and the L298N #1 GND screw | Continuity |
+| Adapter negative conductor and the L298N #2 GND screw | Continuity |
+| Adapter negative conductor and the ESP32 GND pin | Continuity |
+| Adapter positive conductor and the ESP32 GND pin | No continuity |
+| Adapter positive conductor and either L298N GND screw | No continuity |
 
-Continuity check, before any power. Set the multimeter to resistance mode. Keep the adapter unplugged from the wall. This guide does not give an ohm value. The wiring diagram routes +12 V only to the two L298N motor inputs.
+A resistance check to the ESP32 VUSB pin is not specified yet. The wiring diagram does not identify that pin.
 
-| Where | What to do | Result |
+### 6. Connect the tubing
+
+The valve selects the pole. Port names are in [Tube ports](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/hardware/tube-wiring/README.md).
+
+<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/hardware/tube-wiring/tube-connection.png" alt="Pneumatic tube diagram. The firmware sequence is baseline, retract, extrude, then relax." width="512">
+
+[Open the full-size diagram](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/hardware/tube-wiring/tube-connection.png)
+
+The firmware sequence is baseline, retract, extrude, then relax. The diagram footer says "No baseline."
+
+| Valve | Seesaw pin 5 | Common connects to |
 |---|---|---|
-| Adapter positive conductor and L298N #1 motor-power input | Probe those two points | Continuity |
-| Adapter positive conductor and L298N #2 motor-power input | Probe those two points | Continuity |
-| Adapter negative, L298N #1 GND, L298N #2 GND, and ESP32 GND | Probe those grounds in pairs | Continuity between them |
-| Adapter positive conductor and the ESP32 5 V pin | Probe those two points | No continuity |
-| Adapter positive conductor and the ESP32 USB power line | Probe those two points | No continuity |
+| Off | Low | Metal pole (PUMP1, vacuum) |
+| On | High | Plastic pole (PUMP2, pressure) |
 
-### Connect the tubing
+1. Connect the four pump-port rows. The valve common, the sensor, and the chamber or nozzle are not specified yet.
 
-Connect the pneumatic tubing as in [`README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/hardware/tube-wiring/README.md) and the table below. The pump and valve plumbing is switched-port "flip" plumbing.
-
-With the valve off, seesaw pin 5 is LOW and the common port connects to the metal pole (PUMP1, vacuum). With the valve on, seesaw pin 5 is HIGH and the common port connects to the plastic pole (PUMP2, pressure).
-
-| Port | Destination |
+| From | To |
 |---|---|
 | PUMP1 side port (inlet) | Valve metal pole |
 | PUMP1 tubing port (outlet) | Open to atmosphere |
 | PUMP2 tubing port (outlet) | Valve plastic pole |
 | PUMP2 side port (inlet) | Open to atmosphere |
-| Valve common | Shared line. Tee the pressure sensor into this line. The chamber or nozzle is the open end of the sensed line. |
+| Valve common | A tee. The tee part is not specified yet. |
+| MicroPressure sensor port | That tee |
+| Chamber or nozzle | The remaining branch of that tee. This end is not specified yet. |
 
-Reversing the pump motor wires does not flip airflow. The ZR370-02PM draws air in the side port and pushes it out the tubing port.
+Reversing the motor wires does not flip airflow. The ZR370-02PM draws air in the side port and pushes it out the tubing port. The length of each tube run is not stated.
 
-The sensing tube's luer is intended to mate with the FTLLB220-6005 fitting. The tube notes do not yet say how that fitting, the small connector, and the sensing tube join the shared line, or which tee to use.
+**Check before continuing:**
 
-**You should now have:** three Qwiic cables joining the four boards, seesaw pin 4 unconnected, both `5V-EN` jumpers ON, the ENA and ENB jumper caps removed, L298N #2 Motor A unconnected, the two `+5 V` outputs not tied together, continuity from the adapter positive conductor to both motor-power inputs, continuity across the common grounds, no continuity from that positive conductor to the ESP32 5 V pin or the USB power line, and the tubing on the ports in the table above. Micro-USB, the battery, and the 12 V adapter are still disconnected.
-
-**Next:** Step 03 on this page.
+- [ ] Three Qwiic cables join the four boards
+- [ ] Seesaw pin 4 has no wire
+- [ ] Seesaw `Vin` has no wire
+- [ ] Both `5V-EN` jumpers are installed
+- [ ] The ENA and ENB jumper caps are removed on both modules
+- [ ] L298N #2 ENA, IN1, IN2, OUT1, and OUT2 have no wires
+- [ ] The two `+5 V` terminals are not tied together
+- [ ] USB, the battery, and the 12 V adapter are disconnected
+- [ ] The meter shows continuity from the adapter positive conductor to both motor-power screws
+- [ ] The meter shows continuity from the adapter negative conductor to both L298N GND screws and the ESP32 GND pin
+- [ ] The meter shows no continuity from the adapter positive conductor to the ESP32 GND pin or to either L298N GND screw
+- [ ] PUMP1's side port goes to the valve metal pole, and its tubing port is open
+- [ ] PUMP2's tubing port goes to the valve plastic pole, and its side port is open
 
 ## Step 03: Install firmware
 
-The sketch is in [`firmware`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware). The steps are below. The entry point is [`2P1V_Adafruit.ino`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/2P1V_Adafruit/2P1V_Adafruit.ino). RheoData notes are in [`software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software).
+The sketch folder is [`2P1V_Adafruit`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware/2P1V_Adafruit). Button, triad, and tuning commands are on [Firmware](Firmware).
 
-**You need:** a data-capable micro-USB cable, a computer, Arduino IDE 2.x, and git.
+**You need:**
 
-1. In Arduino IDE, install the `esp32` boards package by Espressif Systems. Additional Boards Manager URL: `https://espressif.github.io/arduino-esp32/package_esp32_index.json`.
-2. Install these libraries from Library Manager: SparkFun Qwiic Button, SparkFun MicroPressure, Adafruit seesaw Library, and OSC by Adrian Freed.
-3. Install ThingPlusBLEOSC by hand:
+- A data-capable micro-USB cable
+- A computer
+- Arduino IDE 2.x
+- git
+
+**Actions:**
+
+1. Leave the battery disconnected and the 12 V adapter unplugged.
+2. Download the repository.
+
+```bash
+git clone https://github.com/The-Hybrid-Atelier/RheoBoard.git
+```
+
+3. Open the folder `RheoBoard/code/firmware/2P1V_Adafruit/`. It holds `2P1V_Adafruit.ino`, `PneumaticSystem.h`, `PneumaticSystem.cpp`, `RheoSystem.h`, and `RheoSystem.cpp`. In Arduino IDE, open `2P1V_Adafruit.ino`. Leave the folder name as `2P1V_Adafruit`.
+4. Open Settings (macOS) or Preferences (Windows and Linux). Paste this URL into Additional boards manager URLs.
+
+```text
+https://espressif.github.io/arduino-esp32/package_esp32_index.json
+```
+
+5. Open Boards Manager. Install the `esp32` package by Espressif Systems.
+6. Install these libraries from Library Manager.
+
+| Library | Where |
+|---|---|
+| SparkFun Qwiic Button | Library Manager |
+| SparkFun MicroPressure | Library Manager |
+| Adafruit seesaw Library | Library Manager |
+| OSC by Adrian Freed | Library Manager |
+
+7. Clone ThingPlusBLEOSC into the `libraries` folder of your sketchbook. The sketchbook location is in that same Settings or Preferences window. On macOS, the usual location, if you have not moved the sketchbook, is `~/Documents/Arduino`.
 
 ```bash
 cd ~/Documents/Arduino/libraries
 git clone https://github.com/cearto/ThingPlusBLEOSC.git
 ```
 
-Restart Arduino IDE after the clone.
+If Settings or Preferences shows a different sketchbook location, clone into the `libraries` folder there.
 
-4. Open `2P1V_Adafruit.ino`. Select board **SparkFun ESP32 Thing Plus** and the micro-USB port.
-5. Upload. Open Serial Monitor at 115200. You should see `Qwiic button ready (1-click=REP, 2-click=suck, hold=blow).` and `2P1V_Adafruit initialized. Send rheo/api for supported commands.` On that ready line, suck is latched vacuum and blow is momentary pressure. If the button line says `Qwiic button not found`, recheck that board before you use the button. If you see `not found on Qwiic bus` or `HAL init failed`, stop and recheck the Qwiic chain. Do not apply 12 V.
-6. Leave the micro-USB cable connected. These steps do not connect a battery. The 12 V adapter stays unplugged until Step 04.
+8. Quit Arduino IDE and open it again.
+9. Select the board **SparkFun ESP32 Thing Plus**. Select the port for the micro-USB cable.
+10. Connect USB. Upload.
+11. Open Serial Monitor. Set the baud rate to **115200**.
+12. Find this line.
 
-**You should now see:** `2P1V_Adafruit initialized. Send rheo/api for supported commands.` in Serial Monitor at 115200, with the micro-USB cable still connected and the 12 V adapter still unplugged.
+```text
+2P1V_Adafruit initialized. Send rheo/api for supported commands.
+```
 
-**Next:** Step 04 on this page.
+When the Qwiic Button is found, the monitor also prints:
+
+```text
+Qwiic button ready (1-click=REP, 2-click=suck, hold=blow).
+```
+
+| Message | Next action |
+|---|---|
+| `Qwiic button not found (required for documented button controls; continuing without it).` | Recheck the Qwiic Button. The sketch continues. Disconnect USB, the battery, and the 12 V adapter before you change a wire. |
+| `PneumaticSystem: ATtiny1616 seesaw board not found on Qwiic bus.` | Stop. Disconnect USB, the battery, and the 12 V adapter. Recheck the seesaw board on the Qwiic chain. |
+| `PneumaticSystem: MPRLS pressure sensor not found on Qwiic bus.` | Stop. Disconnect USB, the battery, and the 12 V adapter. Recheck the MicroPressure sensor on the Qwiic chain. |
+| `PneumaticSystem: HAL init failed (seesaw board and/or MPRLS not found).` | Stop. The sketch does not continue. Disconnect USB, the battery, and the 12 V adapter, then recheck the Qwiic chain. |
+
+13. Leave USB connected. Leave the battery disconnected. Leave the 12 V adapter unplugged.
+
+**Check before continuing:**
+
+- [ ] The open folder is named `2P1V_Adafruit` and contains the `.ino`, `.h`, and `.cpp` files
+- [ ] The board is SparkFun ESP32 Thing Plus
+- [ ] Serial Monitor baud is 115200
+- [ ] The monitor shows `2P1V_Adafruit initialized. Send rheo/api for supported commands.`
+- [ ] The monitor does not show `PneumaticSystem: HAL init failed (seesaw board and/or MPRLS not found).`
+- [ ] USB is connected, the battery is disconnected, and the 12 V adapter is unplugged
 
 ## Step 04: Power-on test
 
-**You need:** the 12 V adapter, the micro-USB cable, Serial Monitor, and a multimeter.
+**You need:**
 
-1. Place the unit on a stable surface. Inspect the tubing and leave slack in the tubing and in both power cables.
-2. Leave the 12 V adapter unplugged. Repeat the resistance-mode check from Step 02. Expect continuity from the adapter positive conductor to both motor-power inputs, continuity across the common grounds, and no continuity from that positive conductor to the ESP32 5 V pin or the USB power line.
-3. Power the ESP32 from micro-USB. Leave that cable connected. Do not feed 12 V into the ESP32.
-4. Open Serial Monitor at 115200. Confirm `Qwiic button ready (1-click=REP, 2-click=suck, hold=blow).` and `2P1V_Adafruit initialized. Send rheo/api for supported commands.` There should be no `not found on Qwiic bus` line and no `HAL init failed` line.
-5. With the firmware at safe idle, plug in the 12 V adapter. The pumps and the valve should stay still. If either moves, or if a pump or a driver is hot to the touch, unplug the adapter. This guide does not give a current or temperature number for that check.
-6. The sketch does not print pressure while it is idle. In Serial Monitor, type `REP` and send it. The pumps then run for that REP. During the REP the monitor prints `#PH,<ms>,BASELINE` while the pumps are still off, then later phase lines, and `#S,<ms>,<Pa>` lines. The last number on a `#S` line is pressure in pascals, to one decimal place. This guide does not give a numeric ambient pass/fail for those readings.
+- The micro-USB cable, connected
+- Serial Monitor at 115200 baud
+- The 12 V adapter, unplugged
 
-**You should now see:** the Qwiic button, MPRLS, and seesaw board found (the ready line and the initialized line, with no `not found on Qwiic bus` line and no `HAL init failed` line), the pumps and the valve still when 12 V is first applied, then `#S,<ms>,<Pa>` lines after you send `REP`.
+**Actions:**
 
-**Next:** Step 05 on this page.
+1. Set the panel on a stable surface. Leave slack in the tubing and in the USB cable and the adapter cable.
+2. Leave the battery disconnected. Leave the 12 V adapter unplugged. Leave USB connected.
+3. Open Serial Monitor at **115200** if it is closed.
+4. Find `2P1V_Adafruit initialized. Send rheo/api for supported commands.` If that line is missing, use the message table in Step 03. Disconnect USB, the battery, and the 12 V adapter before you change a wire.
+
+At startup the sketch turns both pumps off and sets the valve output low. With the adapter unplugged, the pumps have no motor power.
+
+### Powered pump and valve test
+
+This 12 V hookup does not regulate the outputs to the 4.5 V pump rating or the 6 V valve rating. The supply and drive arrangement is not confirmed. Do not plug in the 12 V adapter. Do not send `REP`. Sending `REP` runs the pumps. The powered pump and valve procedure is not ready.
+
+If a pump or the valve moves while it should be idle, unplug the 12 V adapter. A heat check method is not in this guide.
+
+When that arrangement is confirmed, set the Serial Monitor line ending to Newline, Carriage return, or Both NL & CR. The sketch treats a newline or a carriage return as the end of a command.
+
+```text
+REP
+```
+
+During a REP the monitor prints `#S,<ms>,<Pa>`. The last value is pressure in pascals. Those lines show data output. They do not show that the sensor is calibrated. They do not show that the tubing is assembled correctly. The sketch does not print pressure while it is idle.
+
+**Check before continuing:**
+
+- [ ] USB is connected
+- [ ] The battery is disconnected
+- [ ] The 12 V adapter is unplugged
+- [ ] Serial Monitor baud is 115200
+- [ ] The monitor shows `2P1V_Adafruit initialized. Send rheo/api for supported commands.`
+- [ ] The monitor does not show `PneumaticSystem: HAL init failed (seesaw board and/or MPRLS not found).`
+- [ ] `REP` was not sent
 
 ## Step 05: Set up and run your first measurement
 
-<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/images/teaser.jpg" alt="Assembled RheoBoard bench prototype" width="384">
+Serial `REP` is the first test. Defaults and the other commands are on [Firmware](Firmware#after-the-first-measurement).
 
-The sketch uses runtime settings. They are held in RAM for this power cycle and reset when power is removed. This guide does not define a calibration procedure. Parameter definitions and defaults are in [`README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md).
+**You need:**
 
-**You need:** a sample in a GL45 lab reagent bottle (recommended). A beaker, cup, or any other fluid container is also fine. The probe also uses the Adafruit 4661 tube. The chamber/nozzle is held at one fixture position. Tools: a phone, tablet, or computer running RheoData, and a computer with Serial Monitor for the serial controls in [`README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md).
+- Serial Monitor from Step 04
+- A sample container from [Parts to buy](Parts-to-buy), after the powered test is confirmed
 
-Defaults, held in RAM for this power cycle: pull power 54%, pull time 315 ms, push power 100%, push time 345 ms, push ramp start 40%, push ramp time 300 ms, baseline time 420 ms, interval 500 ms, sample period 10 ms. The whole REP window is 1200 ms: baseline, retract, extrude, relax. The Qwiic button is 1-click = REP, 2-click = latched vacuum, hold = momentary pressure.
+**Actions:**
 
-1. Position the chamber/nozzle repeatably at the sample.
-2. Open RheoData and connect to the advertised name `2P1V_Adafruit`. The [Software](Software) page does not yet have a download link or a success screenshot. Expected result: the name `2P1V_Adafruit` appears, and a REP trace shows after you run one.
-3. Run several REPs with no sample. One REP is serial `REP`, Qwiic button 1-click, or BLE `rheo/rep`. Three REPs in a row are BLE `rheo/rep/triad` (500 ms apart at the default interval). You should see three traces of the same shape in RheoData. A defined pass/fail calibration is not in this guide yet.
-4. Measure the sample and confirm its pressure trace appears in RheoData. Pressure samples on the serial line are `#S,<ms>,<Pa>` while a REP is recording. The same samples go out over BLE as `/rheo/sense/air`, in pascals, while that recording is running. The sketch does not print pressure while idle.
-5. Use [`README.md`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md) for BLE, button, serial, and debug controls.
-6. These runtime settings are held in RAM for this power cycle and reset when power is removed. When you read or set a REP parameter over BLE, Serial Monitor prints the address and the current value, for example `/rheo/rep/pull/power=54`. Write those lines down. The sketch does not save them. `/db/save` only signals the end of a REP recording.
+1. Leave the 12 V adapter unplugged until the supply arrangement in Step 04 is confirmed.
+2. Write down any setting line the monitor prints, such as `/rheo/rep/pull/power=54`. Those values reset when power is removed. `/db/save` is sent when a REP recording ends. It does not save settings.
+3. After the arrangement is confirmed, run REPs with no sample. Then run a REP with the sample. Use the line ending from Step 04. Sending `REP` runs the pumps.
 
-Use the same fixture position for later comparable measurements.
+```text
+REP
+```
 
-**You should now see:** the name `2P1V_Adafruit` in RheoData, three traces of the same shape from REPs with no sample, then the sample's pressure trace. The settings you used are written down. They reset when power is removed.
+4. Read `#S,<ms>,<Pa>` while the REP runs. The last value is pascals. The lines do not prove calibration, and they do not prove that the tubing is assembled correctly.
+5. Use Serial Monitor for this test. The [Software](Software) page does not yet include a RheoData download or the screen steps, so this guide does not save a trace.
+6. A fixture position for the chamber or nozzle is not specified yet. The GL45 probe files named in Step 01 are still not in the repository.
 
-Between samples, rinse the tube with water. [Maintenance](Maintenance) records that.
+**Check before continuing:**
 
-**Next:** [Firmware](Firmware).
+- [ ] USB is connected, the battery is disconnected, and the 12 V adapter is unplugged
+- [ ] Any setting line you changed is written down
+- [ ] `REP` was not sent while the supply arrangement is unconfirmed
+
+Between samples, rinse the tube with water. See [Maintenance](Maintenance).
+
+**Next:** [Maintenance](Maintenance).
