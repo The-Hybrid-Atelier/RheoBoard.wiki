@@ -30,7 +30,7 @@ See [Step 03 of the assembly instructions](Assembly-instructions#step-03-install
 
 ## How do I calibrate and measure?
 
-See [Step 05 of the assembly instructions](Assembly-instructions#step-05-calibrate-and-use). Calibrate is [one section](Assembly-instructions#calibrate); measuring is the [next](Assembly-instructions#measure).
+See [Step 05 of the assembly instructions](Assembly-instructions#step-05-set-up-and-run-your-first-measurement). That step is the first measurement. A defined pass/fail calibration is not in this guide yet.
 
 ## What tools are required beyond the build guide?
 
