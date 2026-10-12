@@ -35,6 +35,10 @@ Printed parts come from [Parts to 3D print](Parts-to-3D-print), including two co
 
 <!-- VISUAL: panel-layout -->
 
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/step01-component-overview.jpg" alt="Component layout on the printed panel: two pumps, pressure sensor, ESP32 Thing Plus, Qwiic Button, valve, and two L298N drivers. The seesaw board is not shown." width="720">
+
+*Component layout overview. The seesaw board is not shown.*
+
 **Actions:**
 
 1. Use one pump as PUMP1, the vacuum pump, and the other pump as PUMP2, the pressure pump. L298N #1 drives both pumps. L298N #2 drives the valve.
