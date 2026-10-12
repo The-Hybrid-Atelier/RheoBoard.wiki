@@ -1,4 +1,4 @@
-This page mounts the parts, connects the electronics and the tubing, and checks the RheoBoardOTS - DIY panel. Start with prepared parts from [Parts to buy](Parts-to-buy) and [Parts to 3D print](Parts-to-3D-print). It ends when the hardware is assembled, the firmware has started, and USB Serial Monitor shows a first pressure reading.
+This page mounts the parts, connects the electronics and the tubing, and checks the RheoBoardOTS - DIY panel. It ends when the hardware is assembled, the firmware has started, and USB Serial Monitor shows a first pressure reading.
 
 Two air pumps and one valve run a REP ([What is REP?](What-is-REP)). An ESP32 drives them, and a Qwiic MicroPressure sensor reads the pressure. Solder only when a board has no headers, or an actuator lead is not fitted.
 
@@ -31,7 +31,7 @@ Leave the adapter unplugged from the wall until [Step 05](#step-05-check-power-a
 
 ## Step 01: Mount the components
 
-Printed parts come from [Parts to 3D print](Parts-to-3D-print), including two copies of `pump_holder.STEP`. Purchased parts come from [Parts to buy](Parts-to-buy).
+Use two copies of `pump_holder.STEP`.
 
 <!-- VISUAL: panel-layout -->
 
@@ -59,7 +59,7 @@ Printed parts come from [Parts to 3D print](Parts-to-3D-print), including two co
 
 Keep USB disconnected, the battery disconnected, and the adapter unplugged from the wall while you wire and while you check continuity.
 
-<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/hardware/electronic-wiring/wiring-diagram.png" alt="Electrical wiring diagram for the ESP32, seesaw, two L298N modules, pumps, and valve" width="576">
+<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/hardware/electronic-wiring/wiring-diagram.png" alt="Electrical wiring diagram for the ESP32, seesaw, two L298N modules, pumps, and valve" width="720">
 
 [Open the full-size diagram](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/hardware/electronic-wiring/wiring-diagram.png)
 
@@ -67,18 +67,18 @@ Keep USB disconnected, the battery disconnected, and the adapter unplugged from 
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/step02-qwiic-chain.png" alt="Qwiic chain joining the ESP32 Thing Plus, Qwiic Button, MicroPressure sensor, and ATtiny1616 seesaw with three Qwiic cables. Seesaw Vin stays open." width="720">
 
-*One example of the Qwiic chain. The order of the button, the sensor, and the seesaw can vary. Leave seesaw Vin open.*
+*Qwiic chain.*
 
-Four boards share one chain: the ESP32 Thing Plus, the Qwiic Button, the MicroPressure sensor, and the ATtiny1616 seesaw. Three Qwiic cables join them. Qwiic supplies 3.3 V and ground to the seesaw. Addresses are on [Firmware](Firmware#i2c-addresses).
+Qwiic supplies 3.3 V and ground to the seesaw. Addresses are on [Firmware](Firmware#i2c-addresses).
 
-1. Connect the four boards with three Qwiic cables. The order of the button, the sensor, and the seesaw does not matter.
+1. Connect the ESP32 Thing Plus, the Qwiic Button, the MicroPressure sensor, and the ATtiny1616 seesaw with three Qwiic cables. The order of the button, the sensor, and the seesaw does not matter.
 2. Leave the seesaw `Vin` pin open.
 
 ### 2. Set the driver jumpers
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/step02-driver-jumpers.png" alt="Both L298N modules with the 5V-EN cap installed and the ENA and ENB caps removed." width="720">
 
-*Jumper settings for both drivers. This illustration does not show where the jumpers sit on the board.*
+*This illustration does not show where the jumpers sit on the board.*
 
 Set the jumper caps before you connect the signal wires.
 
@@ -119,36 +119,42 @@ The installed `5V-EN` cap is the jumper. The `+5 V` terminal is that module's re
 | L298N #2 IN4 | This module's GND |
 | L298N #2 OUT3 and OUT4 | Valve leads |
 
+<a id="connect-the-power-wiring"></a>
+
 ### 4. Connect the power wiring
 
 <!-- VISUAL: adapter-connection -->
 
-The [adapter](Parts-to-buy) plug is center-positive. The center contact is positive. The outer sleeve is negative. The physical joint between the barrel plug and the screws in this table is not named yet.
+The [adapter](Parts-to-buy) plug is center-positive. The center contact is positive. The outer sleeve is negative.
 
-1. Connect each row.
+The wall-adapter barrel plug goes into the female jack on the SparkFun DC Barrel Jack Adapter - Female ([PRT-10288](Parts-to-buy)). The PRT-10288 screw terminals connect to a breadboard. The breadboard connects to the L298N motor-power and GND screws. The ALT-1202 plug is documented as 5.5 mm outside and 2.5 mm inside. The PRT-10288 jack is 5.5×2.1 mm. Whether that plug fits that jack is unconfirmed.
+
+1. Connect each row. The center contact is positive and goes to both L298N motor-power inputs. The outer sleeve is negative and goes into the common ground: both L298N GND screws and the ESP32 GND pin.
 
 | From | To |
 |---|---|
-| Wires from the barrel-plug center contact (positive) | L298N #1 motor-power screw and L298N #2 motor-power screw |
-| Wires from the barrel-plug outer sleeve (negative) | L298N #1 GND, L298N #2 GND, and the ESP32 GND pin |
+| PRT-10288 positive screw terminal, via a breadboard | L298N #1 motor-power screw and L298N #2 motor-power screw |
+| PRT-10288 negative screw terminal, via a breadboard | L298N #1 GND, L298N #2 GND, and the ESP32 GND pin |
 
 The outer-sleeve connection is the common ground.
 
+<a id="check-continuity"></a>
+
 ### 5. Check continuity
 
-With the adapter unplugged from the wall (mains off), USB disconnected, and the battery disconnected, set the meter to continuity. Leave the wires from the barrel plug on the screws. [Remove power before this measurement](https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-measure-resistance).
+With the adapter unplugged from the wall, USB disconnected, and the battery disconnected, set the meter to continuity. Leave the power wiring connected. One probe can touch a PRT-10288 screw terminal. The other probe touches an L298N screw, or the ESP32 GND pin when the pair lists that pin. [Remove power before this measurement](https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-measure-resistance).
 
-Expect continuity on each listed pair. No ohm value is given. A beep on a listed pair is continuity for that pair. A beep is not proof of a short, and it is not proof of the whole circuit. Do not probe from the barrel-plug center contact to a GND screw or to the ESP32 GND pin. The L298N circuitry can affect that reading. This check covers only these pairs.
+Expect continuity on each listed pair. No ohm value is given. A beep on a listed pair is continuity for that pair. A beep is not proof of a short, and it is not proof of the whole circuit. Do not probe from the PRT-10288 positive screw terminal to a GND screw or to the ESP32 GND pin. The L298N circuitry can affect that reading. This check covers only these pairs.
 
 1. For each row, touch one probe to each point.
 
 | One probe | Other probe |
 |---|---|
-| Barrel-plug center contact | L298N #1 motor-power screw |
-| Barrel-plug center contact | L298N #2 motor-power screw |
-| Barrel-plug outer sleeve | L298N #1 GND screw |
-| Barrel-plug outer sleeve | L298N #2 GND screw |
-| Barrel-plug outer sleeve | ESP32 GND pin |
+| PRT-10288 positive screw terminal | L298N #1 motor-power screw |
+| PRT-10288 positive screw terminal | L298N #2 motor-power screw |
+| PRT-10288 negative screw terminal | L298N #1 GND screw |
+| PRT-10288 negative screw terminal | L298N #2 GND screw |
+| PRT-10288 negative screw terminal | ESP32 GND pin |
 
 **Check before continuing:**
 
@@ -157,7 +163,7 @@ Expect continuity on each listed pair. No ohm value is given. A beep on a listed
 - [ ] Seesaw pin 4 is open, and L298N #2 ENA, IN1, IN2, OUT1, and OUT2 are open
 - [ ] The two modules' `+5 V` terminals are not connected to each other
 - [ ] USB is disconnected, the battery is disconnected, and the adapter is unplugged from the wall
-- [ ] The meter showed continuity from the barrel-plug center contact to each motor-power screw, and from the barrel-plug outer sleeve to each L298N GND screw and the ESP32 GND pin
+- [ ] The meter showed continuity on each listed pair
 
 <a id="6-connect-the-tubing"></a>
 <a id="step-03-connect-tubing"></a>
@@ -170,7 +176,7 @@ Port names are in [Tube ports](https://github.com/The-Hybrid-Atelier/RheoBoard/b
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/step03-tubing.png" alt="Air tubing: PUMP1 side port to the valve metal pole, PUMP2 tubing port to the valve plastic pole, and valve common through a tee to the MicroPressure sensor and the sensing tube." width="720">
 
-*Tube connections. Lines show which ports join, not where the parts sit.*
+*Lines show which ports join, not where the parts sit.*
 
 | Valve | Seesaw pin 5 | Common connects to |
 |---|---|---|
@@ -205,7 +211,7 @@ Port names are in [Tube ports](https://github.com/The-Hybrid-Atelier/RheoBoard/b
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/step04-firmware.png" alt="Firmware workflow: open the 2P1V_Adafruit sketch, install the board package and libraries, select SparkFun ESP32 Thing Plus, upload, and confirm the startup line at 115200 baud." width="720">
 
-*Install and startup workflow. The Firmware page has the complete installation steps.*
+*Install and startup workflow.*
 
 Install the sketch under [Install](Firmware#install) on the Firmware page. Leave the battery disconnected. Leave the 12 V adapter unplugged from the wall.
 
@@ -227,19 +233,18 @@ When the [RheoBoardOTS - DIY startup check](Firmware#diy-startup-check) passes, 
 
 Start here after the Firmware startup check has passed. USB is connected. The battery stays disconnected. The adapter is unplugged from the wall until you plug it in below.
 
+The 12 V adapter feeds both L298N motor inputs directly, with no extra converters. The pumps are rated about 4.5 V and the valve about 6 V. This direct drive has been operated, including short REPs and continuous pumping. Whether that stays inside those ratings is still an open engineering question.
+
 **Actions:**
 
 1. Set the panel on a stable surface. Leave slack in the tubing, the USB cable, and the adapter cable.
-2. Read this before you plug the adapter into the wall.
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/step05-power-check.png" alt="Power check after startup: read the ratings note, plug in the adapter with no command sent, continue if nothing moves, and unplug the adapter if a pump or the valve moves." width="720">
 
-*Idle check. Read the ratings note before the adapter is plugged into the wall. If a pump or the valve moves, unplug the adapter and stop.*
+*Idle check with no command sent.*
 
-The 12 V adapter feeds both L298N motor inputs directly, with no extra converters. The pumps are rated about 4.5 V and the valve about 6 V. This direct drive has been operated, including short REPs and continuous pumping. Whether that stays inside those ratings is still an open engineering question.
-
-3. Plug the adapter into the wall. Its DC wiring stays on both L298N motor-power inputs. Leave USB connected. Leave the battery disconnected.
-4. Watch the pumps and the valve with no command sent. They should stay still. If a pump or the valve moves, unplug the adapter from the wall and stop.
+2. Plug the adapter into the wall. Its DC wiring stays on both L298N motor-power inputs. Leave USB connected. Leave the battery disconnected.
+3. Watch the pumps and the valve with no command sent. They should stay still. If a pump or the valve moves, unplug the adapter from the wall and stop.
 
 **Check before continuing:**
 
@@ -253,7 +258,7 @@ The 12 V adapter feeds both L298N motor inputs directly, with no extra converter
 
 ## Step 06: Read pressure
 
-This test uses the sketch defaults on [Firmware](Firmware#defaults).
+This test uses the sketch defaults on [Firmware](Firmware#defaults). The sensing tube has no required condition for this first reading.
 
 **You need:**
 
@@ -271,18 +276,30 @@ This test uses the sketch defaults on [Firmware](Firmware#defaults).
 REP
 ```
 
-3. Read the monitor while the REP runs. The sketch prints a line that begins with `#REP_START,` and then a pressure reading. During the REP it prints `#S,<ms>,<Pa>`. The last field is pressure in pascals. That field is a number. It is not `nan`, and it is not empty. The sketch also prints `#PH,<ms>,<phase>` as the phase changes. When the REP ends, it prints `#REP_END`. The sketch does not print `#S` lines while it is idle.
+3. Read the monitor while the REP runs.
+
+| Output | Meaning |
+|---|---|
+| `#REP_START` | The REP has started. The line continues with a pressure reading in pascals. |
+| `#S,<ms>,<Pa>` | A pressure sample during the REP. `<ms>` is milliseconds since the REP started. `<Pa>` is pressure in pascals. That field must be a number, not `nan` and not empty. |
+| `#PH,<ms>,<phase>` | The phase changed. `<ms>` is milliseconds since the REP started. `<phase>` is the phase name. |
+| `#REP_END` | The REP has ended. |
+
+The sketch does not print `#S` lines while it is idle.
+
 4. After `#REP_END`, unplug the adapter from the wall, then disconnect USB.
 
 Treat this as a first pressure reading. It is not a calibration, and it is not a validated material measurement.
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/step06-pressure-output.png" alt="Serial output format after REP: #REP_START, #S lines with milliseconds and pascals, #PH phase lines, and #REP_END. The fields are symbolic, not a captured log." width="720">
 
-*Output format for the first reading. The fields are symbolic. This is not a Serial Monitor capture and not a measurement result.*
+*Format guide. The fields are symbolic. This is not a Serial Monitor capture and not a measurement result.*
+
+If `#REP_START` is missing, an `#S` pressure field is `nan` or empty, or `#REP_END` does not appear, unplug the adapter from the wall, then disconnect USB, before any physical check. Then use the [RheoBoardOTS - DIY startup check](Firmware#diy-startup-check).
 
 **Check:**
 
-- [ ] The monitor showed `#REP_START`, `#S,<ms>,<Pa>` lines during the REP, and `#REP_END`
+- [ ] The monitor showed `#REP_START`, `#S,<ms>,<Pa>` lines during the REP, `#PH,<ms>,<phase>` as the phase changed, and `#REP_END`
 - [ ] The last field of each `#S` line was a number, not `nan` and not empty
 - [ ] After the reading, the adapter is unplugged from the wall and USB is disconnected
 - [ ] The battery is disconnected

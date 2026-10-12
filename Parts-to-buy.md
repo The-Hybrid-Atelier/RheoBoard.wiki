@@ -11,6 +11,7 @@ Buy these parts for the DIY panel. Photos are so a builder can recognize the par
 | <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/qwiic-cable/qwiic-cable.jpg" width="384" alt="SparkFun Flexible Qwiic Cable, 50 mm"> | Qwiic cables | 3 | [SparkFun Flexible Qwiic Cable, 50 mm (PRT-17260)](https://www.sparkfun.com/flexible-qwiic-cable-50mm.html) | — | Four Qwiic boards daisy-chained on one I2C bus. The photo is that cable. |
 | <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/micro-usb-cable/micro-usb-cable.jpg" width="384" alt="SparkFun USB Micro-B cable, 6 foot"> | micro-USB cable | 1 | [SparkFun USB Micro-B Cable, 6 foot (CAB-10215)](https://www.sparkfun.com/usb-micro-b-cable-6-foot.html) | — | Flash `2P1V_Adafruit.ino`; also powers the ESP32 during upload and bench use. The photo is that cable. |
 | <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/power-adapter-alt-1202/power-adapter-alt-1202.jpg" width="384" alt="Cysljoyful AC/DC adapter, model ALT-1202"> | Cysljoyful AC/DC adapter, model ALT-1202 | 1 | [Amazon](https://www.amazon.com/Supply-Universal-Adapter-100-240-Transformer/dp/B0D269PYK9) | — | The power cable is one Cysljoyful AC/DC adapter, model ALT-1202, output 12 V DC 2 A, input 100–240 V AC 50–60 Hz, with a center-positive barrel plug 5.5 mm outside and 2.5 mm inside (https://www.amazon.com/Supply-Universal-Adapter-100-240-Transformer/dp/B0D269PYK9): the everyday 12 V wall adapter that feeds the pump and valve supplies (DIY via the L298N motor-power inputs, PCB via the board 12 V input), sharing ground with the ESP32. Pump and valve current does not go through the ESP32 5 V pin. |
+| — | SparkFun DC Barrel Jack Adapter - Female (PRT-10288) | 1 | [SparkFun](https://www.sparkfun.com/dc-barrel-jack-adapter-female.html) | — | Required for this DIY route. One end is a 5.5×2.1 mm center-positive female barrel jack. The other end is screw terminals (max 10 A per SparkFun). The wall-adapter barrel plug goes into that jack. The screw terminals connect to a breadboard, and the breadboard connects to the L298N motor-power and GND screws. The ALT-1202 plug in the row above is 5.5 mm outside and 2.5 mm inside. Whether that plug fits this jack is unconfirmed. |
 
 ## Sensing
 
@@ -28,6 +29,7 @@ Buy these parts for the DIY panel. Photos are so a builder can recognize the par
 |---|---|---|
 | Tee | 1 | Joins the valve common, the sensor branch, and the sensing-tube branch. Model pending. |
 | Hookup wire | pending | Type and gauge pending. |
+| Breadboard | 1 | Required for the connection from the PRT-10288 screw terminals to the L298N motor-power and GND screws. Product pending. |
 | Zip ties | pending | Fastener for the pump holders, the valve bracket, and the boards on the base panel. The base panel has 4 mm holes. Product and count pending. |
 
 ## Optional
