@@ -65,7 +65,9 @@ Keep USB disconnected, the battery disconnected, and the adapter unplugged from 
 
 ### 1. Connect the Qwiic boards
 
-<!-- VISUAL: qwiic-chain -->
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/step02-qwiic-chain.png" alt="Qwiic chain joining the ESP32 Thing Plus, Qwiic Button, MicroPressure sensor, and ATtiny1616 seesaw with three Qwiic cables. Seesaw Vin stays open." width="720">
+
+*One example of the Qwiic chain. The order of the button, the sensor, and the seesaw can vary. Leave seesaw Vin open.*
 
 Four boards share one chain: the ESP32 Thing Plus, the Qwiic Button, the MicroPressure sensor, and the ATtiny1616 seesaw. Three Qwiic cables join them. Qwiic supplies 3.3 V and ground to the seesaw. Addresses are on [Firmware](Firmware#i2c-addresses).
 
@@ -74,7 +76,9 @@ Four boards share one chain: the ESP32 Thing Plus, the Qwiic Button, the MicroPr
 
 ### 2. Set the driver jumpers
 
-<!-- VISUAL: l298n-jumpers -->
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/step02-driver-jumpers.png" alt="Both L298N modules with the 5V-EN cap installed and the ENA and ENB caps removed." width="720">
+
+*Jumper settings for both drivers. This illustration does not show where the jumpers sit on the board.*
 
 Set the jumper caps before you connect the signal wires.
 
@@ -164,7 +168,9 @@ Leave USB disconnected, the battery disconnected, and the adapter unplugged from
 
 Port names are in [Tube ports](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/hardware/tube-wiring/README.md). The ZR370-02PM draws air in the side port and pushes it out the tubing port. Reversing the motor wires does not flip that airflow.
 
-<!-- VISUAL: pneumatic-diagram -->
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/step03-tubing.png" alt="Air tubing: PUMP1 side port to the valve metal pole, PUMP2 tubing port to the valve plastic pole, and valve common through a tee to the MicroPressure sensor and the sensing tube." width="720">
+
+*Tube connections. Lines show which ports join, not where the parts sit.*
 
 | Valve | Seesaw pin 5 | Common connects to |
 |---|---|---|
@@ -197,6 +203,10 @@ Port names are in [Tube ports](https://github.com/The-Hybrid-Atelier/RheoBoard/b
 
 ## Step 04: Install firmware
 
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/step04-firmware.png" alt="Firmware workflow: open the 2P1V_Adafruit sketch, install the board package and libraries, select SparkFun ESP32 Thing Plus, upload, and confirm the startup line at 115200 baud." width="720">
+
+*Install and startup workflow. The Firmware page has the complete installation steps.*
+
 Install the sketch under [Install](Firmware#install) on the Firmware page. Leave the battery disconnected. Leave the 12 V adapter unplugged from the wall.
 
 When the [RheoBoardOTS - DIY startup check](Firmware#diy-startup-check) passes, return to [Step 05: Check power and idle behavior](#step-05-check-power-and-idle-behavior). Leave USB connected. Leave the adapter unplugged from the wall.
@@ -221,6 +231,10 @@ Start here after the Firmware startup check has passed. USB is connected. The ba
 
 1. Set the panel on a stable surface. Leave slack in the tubing, the USB cable, and the adapter cable.
 2. Read this before you plug the adapter into the wall.
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/step05-power-check.png" alt="Power check after startup: read the ratings note, plug in the adapter with no command sent, continue if nothing moves, and unplug the adapter if a pump or the valve moves." width="720">
+
+*Idle check. Read the ratings note before the adapter is plugged into the wall. If a pump or the valve moves, unplug the adapter and stop.*
 
 The 12 V adapter feeds both L298N motor inputs directly, with no extra converters. The pumps are rated about 4.5 V and the valve about 6 V. This direct drive has been operated, including short REPs and continuous pumping. Whether that stays inside those ratings is still an open engineering question.
 
@@ -262,7 +276,9 @@ REP
 
 Treat this as a first pressure reading. It is not a calibration, and it is not a validated material measurement.
 
-<!-- VISUAL: serial-monitor-reading -->
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/step06-pressure-output.png" alt="Serial output format after REP: #REP_START, #S lines with milliseconds and pascals, #PH phase lines, and #REP_END. The fields are symbolic, not a captured log." width="720">
+
+*Output format for the first reading. The fields are symbolic. This is not a Serial Monitor capture and not a measurement result.*
 
 **Check:**
 
