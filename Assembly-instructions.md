@@ -231,11 +231,11 @@ When the [RheoBoardOTS - DIY startup check](Firmware#diy-startup-check) passes, 
 
 ## Step 05: Check power and idle behavior
 
-Start here after the Firmware startup check has passed. USB is connected. The battery stays disconnected. The adapter stays unplugged from the wall until the plug-to-jack fit below is confirmed and you plug it in.
+Start here after the Firmware startup check has passed. USB is connected. The battery stays disconnected. The adapter is unplugged from the wall.
 
 The 12 V adapter feeds both L298N motor inputs directly, with no extra converters. The pumps are rated about 4.5 V and the valve about 6 V. This direct drive has been operated, including short REPs and continuous pumping. Whether that stays inside those ratings is still an open engineering question.
 
-The ALT-1202 plug is documented as 5.5 mm outside and 2.5 mm inside, and the PRT-10288 jack is 5.5×2.1 mm. Whether that plug fits that jack is unconfirmed. Confirm this plug-to-jack fit before proceeding to power-on.
+Keep the adapter unplugged until the plug-to-jack compatibility described in [Step 02](#connect-the-power-wiring) has been confirmed.
 
 **Actions:**
 
@@ -245,7 +245,7 @@ The ALT-1202 plug is documented as 5.5 mm outside and 2.5 mm inside, and the PRT
 
 *Idle check with no command sent.*
 
-2. Plug the adapter into the wall only after the ALT-1202 plug-to-PRT-10288 jack fit is confirmed. Its DC wiring stays on both L298N motor-power inputs. Leave USB connected. Leave the battery disconnected.
+2. Plug the adapter into the wall. Its DC wiring stays on both L298N motor-power inputs. Leave USB connected. Leave the battery disconnected.
 3. Watch the pumps and the valve with no command sent. They should stay still. If a pump or the valve moves, unplug the adapter from the wall and stop.
 
 **Check before continuing:**
