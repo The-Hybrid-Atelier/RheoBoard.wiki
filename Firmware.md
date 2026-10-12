@@ -1,16 +1,26 @@
-The shared sketch is [`2P1V_Adafruit.ino`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/2P1V_Adafruit/2P1V_Adafruit.ino) in [`2P1V_Adafruit`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware/2P1V_Adafruit). Use Arduino IDE 2.x and the board **SparkFun ESP32 Thing Plus**. This page applies to RheoBoardOTS - DIY, RheoBoard_v1 - PCB, and RheoBoardPipette - Portable. DIY install steps are [Step 03 of the assembly instructions](Assembly-instructions#step-03-install-firmware). The pin map is in [Firmware controls](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md). RheoData notes are in [`software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software).
+The shared sketch is [`2P1V_Adafruit.ino`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/2P1V_Adafruit/2P1V_Adafruit.ino) in [`2P1V_Adafruit`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware/2P1V_Adafruit). Use Arduino IDE 2.x and the board **SparkFun ESP32 Thing Plus**. This page applies to RheoBoardOTS - DIY, RheoBoard_v1 - PCB, and RheoBoardPipette - Portable. The pin map is in [Firmware controls](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md). RheoData is on [Software](Software).
+
+RheoBoardOTS - DIY builders reach this page from [Assembly Step 03](Assembly-instructions#step-03-install-firmware). PCB and portable builds use the install steps below and do not continue into the DIY adapter steps.
+
+<a id="install"></a>
 
 ## Install
 
-Open the whole `2P1V_Adafruit` folder. The folder name has to match `2P1V_Adafruit.ino`. Keep the `.ino`, `.h`, and `.cpp` files in that folder.
+1. Download the repository.
 
-In Settings (macOS) or Preferences (Windows and Linux), paste this URL into Additional boards manager URLs:
+```bash
+git clone https://github.com/The-Hybrid-Atelier/RheoBoard.git
+```
+
+2. Open `RheoBoard/code/firmware/2P1V_Adafruit/`. It holds `2P1V_Adafruit.ino`, `PneumaticSystem.h`, `PneumaticSystem.cpp`, `RheoSystem.h`, and `RheoSystem.cpp`. In Arduino IDE, open `2P1V_Adafruit.ino`. Leave the folder name as `2P1V_Adafruit`. The folder name has to match `2P1V_Adafruit.ino`.
+3. Open Settings (macOS) or Preferences (Windows and Linux). Paste this URL into Additional boards manager URLs.
 
 ```text
 https://espressif.github.io/arduino-esp32/package_esp32_index.json
 ```
 
-Install the `esp32` package by Espressif Systems from Boards Manager.
+4. Open Boards Manager. Install the `esp32` package by Espressif Systems.
+5. Install these libraries from Library Manager.
 
 | Library | Where |
 |---|---|
@@ -18,17 +28,88 @@ Install the `esp32` package by Espressif Systems from Boards Manager.
 | SparkFun MicroPressure | Library Manager |
 | Adafruit seesaw Library | Library Manager |
 | OSC by Adrian Freed | Library Manager |
-| ThingPlusBLEOSC | Sketchbook `libraries` folder. Clone `https://github.com/cearto/ThingPlusBLEOSC.git`. |
 
-The sketchbook location is in that same Settings or Preferences window. On macOS, the usual location, if you have not moved the sketchbook, is `~/Documents/Arduino`. Clone into the `libraries` folder there, or into the `libraries` folder Preferences shows. Quit Arduino IDE and open it again after the clone.
+6. Find the sketchbook location in that same Settings or Preferences window. If you have not moved the sketchbook, the usual macOS location is `~/Documents/Arduino`. Use the sketchbook location shown in Settings or Preferences.
+7. Create the sketchbook `libraries` folder if it is missing. Run these commands in that folder. For the usual macOS sketchbook:
 
-Connect the micro-USB cable. Select **SparkFun ESP32 Thing Plus** and the port for that cable. Upload. Open Serial Monitor at 115200. The startup line is:
+```bash
+mkdir -p ~/Documents/Arduino/libraries
+cd ~/Documents/Arduino/libraries
+git clone https://github.com/cearto/ThingPlusBLEOSC.git
+```
+
+If the sketchbook location is different, create `libraries` in that sketchbook if the folder is missing, then run `git clone https://github.com/cearto/ThingPlusBLEOSC.git` in that `libraries` folder.
+
+8. Quit Arduino IDE and open it again.
+9. Connect the micro-USB cable to the ESP32 and the computer. Then select the board **SparkFun ESP32 Thing Plus** and the port for that cable.
+10. Upload.
+11. Open Serial Monitor. Set the baud rate to **115200**.
+12. Find this line.
 
 ```text
 2P1V_Adafruit initialized. Send rheo/api for supported commands.
 ```
 
-On the DIY panel, these steps do not connect a battery, and the 12 V adapter does not power the ESP32. Leave USB connected to use the board.
+When the Qwiic Button is found, the monitor also prints:
+
+```text
+Qwiic button ready (1-click=REP, 2-click=suck, hold=blow).
+```
+
+To read those lines again, press the board reset button with Serial Monitor open at 115200.
+
+If Serial Monitor prints a line that begins with `PneumaticSystem:`, stop and recheck the board named in that line. RheoBoardOTS - DIY wire-change actions for those lines are in the startup check below.
+
+**Check:**
+
+- [ ] The open folder is named `2P1V_Adafruit` and contains the `.ino`, `.h`, and `.cpp` files
+- [ ] USB was connected before its port was selected
+- [ ] The board is SparkFun ESP32 Thing Plus
+- [ ] Serial Monitor baud is 115200
+- [ ] The monitor shows `2P1V_Adafruit initialized. Send rheo/api for supported commands.`
+- [ ] The monitor does not show `PneumaticSystem: HAL init failed (seesaw board and/or MPRLS not found).`
+
+RheoBoardOTS - DIY builders continue at [RheoBoardOTS - DIY startup check](#diy-startup-check).
+
+<a id="diy-startup-check"></a>
+
+### RheoBoardOTS - DIY startup check
+
+This check is for the RheoBoardOTS - DIY route only. PCB and portable builds finish at the install checklist above. They do not use the adapter steps in this section.
+
+On the DIY panel, these steps do not connect a battery, and the 12 V adapter does not power the ESP32. USB powers the board. Leave the battery disconnected. Leave the 12 V adapter unplugged from the wall.
+
+1. With Serial Monitor already open at 115200 and the 12 V adapter unplugged from the wall, press the board reset button and read the startup lines again.
+2. Find `2P1V_Adafruit initialized. Send rheo/api for supported commands.`
+3. If a startup line names a missing board, follow that row. Those actions remove power before a wire change.
+
+| Message | Next action |
+|---|---|
+| `Qwiic button not found (required for documented button controls; continuing without it).` | Recheck the Qwiic Button. The sketch continues. Unplug the adapter from the wall, disconnect USB, and leave the battery disconnected before you change a wire. |
+| `PneumaticSystem: ATtiny1616 seesaw board not found on Qwiic bus.` | Stop. Unplug the adapter from the wall, disconnect USB, and leave the battery disconnected. Recheck the seesaw on the Qwiic chain. |
+| `PneumaticSystem: MPRLS pressure sensor not found on Qwiic bus.` | Stop. Unplug the adapter from the wall, disconnect USB, and leave the battery disconnected. Recheck the MicroPressure sensor on the Qwiic chain. |
+| `PneumaticSystem: HAL init failed (seesaw board and/or MPRLS not found).` | Stop. The sketch does not continue. Unplug the adapter from the wall, disconnect USB, and leave the battery disconnected, then recheck the Qwiic chain. |
+
+> **Photo to add:** Arduino setup. Show the board **SparkFun ESP32 Thing Plus**, the selected port, and the startup lines in Serial Monitor at 115200 after the reset, with the 12 V adapter unplugged from the wall.
+
+**Check:**
+
+- [ ] The startup line was read again after reset, with the adapter unplugged from the wall
+- [ ] The monitor does not show `PneumaticSystem: HAL init failed (seesaw board and/or MPRLS not found).`
+- [ ] USB is connected, the battery is disconnected, and the adapter is unplugged from the wall
+
+**RheoBoardOTS - DIY route only.** When this startup check passes, return to [Assembly Step 04: Check power and idle behavior](Assembly-instructions#step-04-check-power-and-idle-behavior). Leave USB connected.
+
+<a id="i2c-addresses"></a>
+
+## I2C addresses
+
+| Board | I2C address |
+|---|---|
+| SparkFun ESP32 Thing Plus | Qwiic host |
+| SparkFun Qwiic Button | `0x6F` |
+| SparkFun Qwiic MicroPressure | `0x18` |
+| Adafruit ATtiny1616 seesaw | `0x49` |
 
 ## REP timing
 
@@ -44,8 +125,6 @@ The default interval is 500 ms (`REP_INTERVAL_MS`). In a triad, that value is th
 
 These commands run the pumps or the valve.
 
-The 12 V adapter feeds both L298N motor inputs directly, with no extra converters. The pumps are rated about 4.5 V and the valve about 6 V. This direct drive has been operated, including short REPs and continuous pumping. Whether that stays inside those ratings is still an open engineering question.
-
 The serial parser treats a newline or a carriage return as the end of a command. In Serial Monitor, set the line ending to Newline, Carriage return, or Both NL & CR.
 
 | Command | Where | Effect |
@@ -55,11 +134,13 @@ The serial parser treats a newline or a carriage return as the end of a command.
 | `PUMP1 <pct>` | USB serial | Run the vacuum pump until `STOP`. |
 | `PUMP2 <pct>` | USB serial | Run the pressure pump until `STOP`. |
 | `/rheo/rep` | BLE | One REP. |
-| `/rheo/rep/triad` | BLE | Three REPs. The gap after each REP is `/rheo/rep/interval`. |
+| `/rheo/rep/triad` | BLE | Three REPs. After a REP finishes, `/rheo/rep/interval` is the gap before the next REP starts. |
 | `/rheo/stop` | BLE | Abort the REP and cancel the triad. |
 | One click | Qwiic Button | One REP. |
 | Two clicks | Qwiic Button | Latch the vacuum pump. Two clicks again release it. |
 | Hold | Qwiic Button | Momentary pressure until you release. |
+
+<a id="defaults"></a>
 
 ## Defaults
 

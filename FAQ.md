@@ -1,4 +1,4 @@
-Answers for RheoBoardOTS - DIY point at the [assembly instructions](Assembly-instructions), which write the steps on that page.
+Answers for RheoBoardOTS - DIY point at the page that owns the step.
 
 ## Do I need soldering, CAD, or a custom PCB?
 
@@ -6,7 +6,7 @@ See the [assembly instructions](Assembly-instructions). Basic soldering is not r
 
 ## Where are the parts, design files, and software?
 
-RheoBoardOTS - DIY parts are on [Parts to buy](Parts-to-buy) and [Parts to 3D print](Parts-to-3D-print). Firmware is in [`firmware`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware). RheoData notes are in [`software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software).
+RheoBoardOTS - DIY parts are on [Parts to buy](Parts-to-buy) and [Parts to 3D print](Parts-to-3D-print). Firmware is on [Firmware](Firmware). RheoData is on [Software](Software).
 
 ## What tools does the build guide name?
 
@@ -14,7 +14,7 @@ See [Tools you may need](Assembly-tools).
 
 ## How is the panel assembled?
 
-See [Step 01 of the assembly instructions](Assembly-instructions#step-01-assemble-the-platform).
+See [Step 01: Mount the components](Assembly-instructions#step-01-mount-the-components).
 
 ## What has to be true before power is applied?
 
@@ -22,11 +22,11 @@ See [Step 02 of the assembly instructions](Assembly-instructions#step-02-connect
 
 ## How does the power-on test proceed?
 
-See [Step 04 of the assembly instructions](Assembly-instructions#step-04-check-startup-and-power).
+See [Step 04: Check power and idle behavior](Assembly-instructions#step-04-check-power-and-idle-behavior).
 
 ## Which sketch is uploaded?
 
-See [Step 03 of the assembly instructions](Assembly-instructions#step-03-install-firmware). The sketch is in [`firmware`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware). RheoData notes are in [`software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software).
+See [Install](Firmware#install) on the Firmware page. [Assembly Step 03](Assembly-instructions#step-03-install-firmware) sends the RheoBoardOTS - DIY route there. RheoData is on [Software](Software).
 
 ## How do I calibrate and measure?
 
