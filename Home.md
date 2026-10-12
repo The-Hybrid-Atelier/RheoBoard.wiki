@@ -1,5 +1,3 @@
-<p align="right"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/hybrid-atelier-logo.png" alt="The Hybrid Atelier, The University of Texas at Arlington" width="96"></p>
-
 # Start here
 
 - [What is REP?](What-is-REP)
@@ -22,3 +20,5 @@ The current version is version 1. This is the same version certified by OSHWA as
 ## Author
 
 Created and maintained by [Charlie Vuong](https://charlie-vuong.com) (The Hybrid Atelier at UT Arlington).
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/hybrid-atelier-logo.png" alt="The Hybrid Atelier, The University of Texas at Arlington" width="96">
