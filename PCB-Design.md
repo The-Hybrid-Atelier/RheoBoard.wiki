@@ -16,7 +16,7 @@ Open these in KiCad 10.
 
 Block diagram. This is the system drawing, separate from the schematic.
 
-<img src="images/custom-pcb-block-diagram.png" width="576" alt="Custom PCB block diagram with the ESP32 Thing Plus">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/custom-pcb-block-diagram.png" width="576" alt="Custom PCB block diagram with the ESP32 Thing Plus">
 
 - 12 V comes in at the top.
 - The ESP32 Thing Plus sits in the center.
@@ -32,13 +32,13 @@ The v1 project has no child sheets. These five files are the standalone block dr
 
 ### Power
 
-<img src="images/v1-sch-power.png" width="900" alt="RheoBoard v1 power bucks">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v1-sch-power.png" width="900" alt="RheoBoard v1 power bucks">
 
 `1_Power.kicad_sch`. The three bucks are labeled BUCK 12V - 4V5, BUCK 12V - 6V, and BUCK 12V - 3V3.
 
 ### I2C controllers
 
-<img src="images/v1-sch-mcu.png" width="900" alt="RheoBoard v1 I2C controllers with U4 and U7">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v1-sch-mcu.png" width="900" alt="RheoBoard v1 I2C controllers with U4 and U7">
 
 `2_MCU.kicad_sch`. U4, the TCA9534, and U7, the PCA9685, are the I2C controllers on that sheet.
 
@@ -53,19 +53,19 @@ The v1 board fits both U4 and U7. The v1.05 board leaves U4 off. On that board, 
 
 ### Peripheral
 
-<img src="images/v1-sch-peripheral.png" width="900" alt="RheoBoard v1 pumps and valves">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v1-sch-peripheral.png" width="900" alt="RheoBoard v1 pumps and valves">
 
 `3_PERIPHERAL.kicad_sch`. The two pumps and the two valves.
 
 ### Pressure sensor
 
-<img src="images/v1-sch-mprls.png" width="900" alt="RheoBoard v1 MPRLS pressure sensor">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v1-sch-mprls.png" width="900" alt="RheoBoard v1 MPRLS pressure sensor">
 
 `4_MPRLS0025PA00001A.kicad_sch`. U5 is the MPRLS pressure sensor.
 
 ### Valve switch
 
-<img src="images/v1-sch-switch.png" width="900" alt="RheoBoard v1 valve and pump input switches">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v1-sch-switch.png" width="900" alt="RheoBoard v1 valve and pump input switches">
 
 `5_Switch TCA9534.kicad_sch`. The valve and pump inputs.
 

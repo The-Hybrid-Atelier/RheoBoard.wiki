@@ -16,19 +16,19 @@ From [Parts to 3D print](Parts-to-3D-print):
 
 - Material: PLA, printed on a Bambu Lab printer with the normal profile
 - Parts: [`base_panel.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/base_panel.STEP), about 170 × 170 × 4 mm with 4 mm holes; [`pump_holder.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/pump_holder.STEP), about 42.5 × 45 × 81 mm; and [`valve_bracket.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/valve_bracket.STEP), the small bracket (sizes approximate, from the STEP geometry).
-- Placement is the annotated panel photo. <img src="img/panel/panel-annotated.jpg" width="480" alt="3D-printed panel"> The annotated panel file in the repository is `BuildYourOwn/cad/encloser/panel-annotated.pdf`. The readable labels are in Step 01 of the [assembly instructions](Assembly-instructions).
+- Placement is the annotated panel photo. <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/panel/panel-annotated.jpg" width="480" alt="3D-printed panel"> The annotated panel file in the repository is `BuildYourOwn/cad/encloser/panel-annotated.pdf`. The readable labels are in Step 01 of the [assembly instructions](Assembly-instructions).
 
 Fasteners are 4 mm zip ties. A count is not stated. The files stay in
 [`encloser`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser).
 
 Component sizes, from the bill of materials and the component datasheets:
 
-- <img src="img/air-pump-4699/air-pump-4699.jpg" width="384" alt="Adafruit 4699 air pump"> Pumps: Adafruit 4699 / ZR370-02PM, **58.2 × Ø27.0 mm nominal**
-- <img src="img/air-valve-4663/air-valve-4663.jpg" width="384" alt="Adafruit 4663 air valve"> VALVE2: Adafruit 4663 / FA0520E, **36.02 × 14.5 mm** top-view envelope
-- <img src="img/attiny1616-seesaw/attiny1616-seesaw.jpg" width="384" alt="Adafruit ATtiny1616 Breakout with seesaw"> ATtiny1616 seesaw: **25.5 × 17.8 mm**
-- <img src="img/esp32-thing-plus/esp32-thing-plus.jpg" width="384" alt="ESP32 Thing Plus"> ESP32 Thing Plus WRL-15663: **64.77 × 22.86 mm**
-- <img src="img/qwiic-micropressure/qwiic-micropressure.jpg" width="384" alt="Qwiic MicroPressure"> SparkFun MPRLS and <img src="img/qwiic-button/qwiic-button.jpg" width="384" alt="Qwiic Button"> Qwiic Button: **25.4 × 25.4 mm** each
-- <img src="img/l298n/l298n.jpg" width="198" alt="L298N"> L298N modules: generic module dimensions vary; check your exact boards
+- <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/air-pump-4699/air-pump-4699.jpg" width="384" alt="Adafruit 4699 air pump"> Pumps: Adafruit 4699 / ZR370-02PM, **58.2 × Ø27.0 mm nominal**
+- <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/air-valve-4663/air-valve-4663.jpg" width="384" alt="Adafruit 4663 air valve"> VALVE2: Adafruit 4663 / FA0520E, **36.02 × 14.5 mm** top-view envelope
+- <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/attiny1616-seesaw/attiny1616-seesaw.jpg" width="384" alt="Adafruit ATtiny1616 Breakout with seesaw"> ATtiny1616 seesaw: **25.5 × 17.8 mm**
+- <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/esp32-thing-plus/esp32-thing-plus.jpg" width="384" alt="ESP32 Thing Plus"> ESP32 Thing Plus WRL-15663: **64.77 × 22.86 mm**
+- <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/qwiic-micropressure/qwiic-micropressure.jpg" width="384" alt="Qwiic MicroPressure"> SparkFun MPRLS and <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/qwiic-button/qwiic-button.jpg" width="384" alt="Qwiic Button"> Qwiic Button: **25.4 × 25.4 mm** each
+- <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/l298n/l298n.jpg" width="198" alt="L298N"> L298N modules: generic module dimensions vary; check your exact boards
 
 ## Bill of materials
 

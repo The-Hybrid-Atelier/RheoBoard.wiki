@@ -6,16 +6,16 @@ These are warning labels for this build. The sentence is how to read the mark.
 
 | Mark | What it means |
 |---|---|
-| <img src="images/safety/shock.png" width="88" alt="Shock"> | **Shock.** The 12 V adapter plugs into the wall. Unplug it before you wire. Do not feed 12 V into the ESP32. |
-| <img src="images/safety/pin.png" width="88" alt="5 V pin"> | **5 V pin.** Pump and valve current stays off the ESP32 5 V pin. |
-| <img src="images/safety/battery.png" width="88" alt="Battery"> | **Battery.** One protected lithium cell, for the ESP32 only. 4.2 V at full charge. |
-| <img src="images/safety/burn.png" width="88" alt="Burn"> | **Burn.** The soldering iron can burn you. Unplug power before you solder. |
-| <img src="images/safety/eye.png" width="88" alt="Eyes"> | **Eyes.** These builds make pressure and vacuum. Keep tubing, the nozzle, and open ports away from your eyes. |
-| <img src="images/safety/rest.png" width="88" alt="Rest"> | **Rest.** Give each pump at least as much time off as time on. Unplug 12 V to stop the pumps and the valve. |
+| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/safety/shock.png" width="88" alt="Shock"> | **Shock.** The 12 V adapter plugs into the wall. Unplug it before you wire. Do not feed 12 V into the ESP32. |
+| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/safety/pin.png" width="88" alt="5 V pin"> | **5 V pin.** Pump and valve current stays off the ESP32 5 V pin. |
+| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/safety/battery.png" width="88" alt="Battery"> | **Battery.** One protected lithium cell, for the ESP32 only. 4.2 V at full charge. |
+| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/safety/burn.png" width="88" alt="Burn"> | **Burn.** The soldering iron can burn you. Unplug power before you solder. |
+| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/safety/eye.png" width="88" alt="Eyes"> | **Eyes.** These builds make pressure and vacuum. Keep tubing, the nozzle, and open ports away from your eyes. |
+| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/safety/rest.png" width="88" alt="Rest"> | **Rest.** Give each pump at least as much time off as time on. Unplug 12 V to stop the pumps and the valve. |
 
 ## 12 V adapter
 
-<img src="images/safety/shock.png" width="72" alt="Shock. The 12 V adapter plugs into the wall.">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/safety/shock.png" width="72" alt="Shock. The 12 V adapter plugs into the wall.">
 
 The pumps and the valve run from a mains-powered 12 V DC adapter. On the DIY panel, USB powers the ESP32, and these assembly steps leave the battery disconnected. On the portable build, the battery powers the ESP32 only. A damaged mains cord, or a loose connection at the wall, can shock you.
 
@@ -33,7 +33,7 @@ To stop the pumps and the valve, unplug the 12 V adapter from the wall. On the D
 
 ## ESP32 5 V pin
 
-<img src="images/safety/pin.png" width="72" alt="5 V pin. Pump and valve current stays off the ESP32 5 V pin.">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/safety/pin.png" width="72" alt="5 V pin. Pump and valve current stays off the ESP32 5 V pin.">
 
 Keep pump and valve current off the ESP32 5 V pin.
 
@@ -41,7 +41,7 @@ On the DIY panel, the +5 V pin on each L298N is that module's own regulator. Mot
 
 ## Battery
 
-<img src="images/safety/battery.png" width="72" alt="Battery. One protected lithium cell, for the ESP32 only.">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/safety/battery.png" width="72" alt="Battery. One protected lithium cell, for the ESP32 only.">
 
 Portable power for the ESP32 is the [SparkFun Lithium Ion Battery 1500 mAh, IEC62133 certified (PRT-26059)](https://www.sparkfun.com/lithium-ion-battery-1500mah-iec62133-certified.html) in the Thing Plus JST battery socket. It is one protected cell, 3.7 V nominal and 4.2 V at full charge. This pack powers the ESP32 only.
 
@@ -49,7 +49,7 @@ Use that socket for this pack, or for another single protected cell that stays a
 
 ## Soldering
 
-<img src="images/safety/burn.png" width="72" alt="Burn. The soldering iron can burn you.">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/safety/burn.png" width="72" alt="Burn. The soldering iron can burn you.">
 
 The iron can burn you. Unplug USB, the battery, and the 12 V adapter before you solder.
 
@@ -57,13 +57,13 @@ On the DIY panel, solder only when a header or a wire lead is not already fitted
 
 ## Air
 
-<img src="images/safety/eye.png" width="72" alt="Eyes. Keep tubing, the nozzle, and open ports away from your eyes.">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/safety/eye.png" width="72" alt="Eyes. Keep tubing, the nozzle, and open ports away from your eyes.">
 
 These builds produce pressure and vacuum. Keep tubing, the nozzle, and open pump ports away from your eyes. Keep the pressure modest.
 
 ## Pumps and valve
 
-<img src="images/safety/rest.png" width="72" alt="Rest. Give each pump at least as much time off as time on.">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/safety/rest.png" width="72" alt="Rest. Give each pump at least as much time off as time on.">
 
 The pumps are rated about 4.5 V. The valve is rated about 6 V. Drive them through the L298N on the DIY panel, or from the board rails on the PCB. On the DIY panel, 12 V goes to the L298N motor inputs, as stated above. Do not connect a pump or the valve straight across the 12 V adapter.
 
