@@ -18,19 +18,19 @@ See [Step 01: Mount the components](Assembly-instructions#step-01-mount-the-comp
 
 ## What has to be true before power is applied?
 
-See [Step 02 of the assembly instructions](Assembly-instructions#step-02-connect-electronics-and-tubing).
+See [Step 02: Connect electronics and check wiring](Assembly-instructions#step-02-connect-electronics-and-check-wiring) and [Step 03: Connect tubing](Assembly-instructions#step-03-connect-tubing). Both stay unpowered.
 
 ## How does the power-on test proceed?
 
-See [Step 04: Check power and idle behavior](Assembly-instructions#step-04-check-power-and-idle-behavior).
+See [Step 05: Check power and idle behavior](Assembly-instructions#step-05-check-power-and-idle-behavior).
 
 ## Which sketch is uploaded?
 
-See [Install](Firmware#install) on the Firmware page. [Assembly Step 03](Assembly-instructions#step-03-install-firmware) sends the RheoBoardOTS - DIY route there. RheoData is on [Software](Software).
+See [Install](Firmware#install) on the Firmware page. [Assembly Step 04](Assembly-instructions#step-04-install-firmware) sends the RheoBoardOTS - DIY route there. RheoData is on [Software](Software).
 
 ## How do I calibrate and measure?
 
-See [Step 05 of the assembly instructions](Assembly-instructions#step-05-read-pressure). That step is one pressure reading in Serial Monitor. It is not a calibration. A defined pass/fail calibration is not in this guide yet.
+See [Step 06: Read pressure](Assembly-instructions#step-06-read-pressure). That step is one pressure reading in Serial Monitor. It is not a calibration. A defined pass/fail calibration is not in this guide yet.
 
 ## What tools are required beyond the build guide?
 

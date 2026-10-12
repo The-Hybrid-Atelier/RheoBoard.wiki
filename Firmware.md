@@ -1,6 +1,6 @@
 The shared sketch is [`2P1V_Adafruit.ino`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/2P1V_Adafruit/2P1V_Adafruit.ino) in [`2P1V_Adafruit`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware/2P1V_Adafruit). Use Arduino IDE 2.x and the board **SparkFun ESP32 Thing Plus**. This page applies to RheoBoardOTS - DIY, RheoBoard_v1 - PCB, and RheoBoardPipette - Portable. The pin map is in [Firmware controls](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md). RheoData is on [Software](Software).
 
-RheoBoardOTS - DIY builders reach this page from [Assembly Step 03](Assembly-instructions#step-03-install-firmware). PCB and portable builds use the install steps below and do not continue into the DIY adapter steps.
+RheoBoardOTS - DIY builders reach this page from [Assembly Step 04](Assembly-instructions#step-04-install-firmware). PCB and portable builds use the install steps below and do not continue into the DIY adapter steps.
 
 <a id="install"></a>
 
@@ -90,7 +90,7 @@ If a startup line names a missing board, follow that row. Those actions remove p
 | `PneumaticSystem: MPRLS pressure sensor not found on Qwiic bus.` | Stop. Unplug the adapter from the wall, disconnect USB, and leave the battery disconnected. Recheck the MicroPressure sensor on the Qwiic chain. |
 | `PneumaticSystem: HAL init failed (seesaw board and/or MPRLS not found).` | Stop. The sketch does not continue. Unplug the adapter from the wall, disconnect USB, and leave the battery disconnected, then recheck the Qwiic chain. |
 
-> **Photo to add:** board, port, and startup lines.
+<!-- VISUAL: firmware-board-port -->
 
 **Check:**
 
@@ -98,7 +98,7 @@ If a startup line names a missing board, follow that row. Those actions remove p
 - [ ] The monitor does not show `PneumaticSystem: HAL init failed (seesaw board and/or MPRLS not found).`
 - [ ] USB is connected, the battery is disconnected, and the adapter is unplugged from the wall
 
-**RheoBoardOTS - DIY route only.** When this startup check passes, return to [Assembly Step 04: Check power and idle behavior](Assembly-instructions#step-04-check-power-and-idle-behavior). Leave USB connected.
+**RheoBoardOTS - DIY route only.** When this startup check passes, return to [Assembly Step 05: Check power and idle behavior](Assembly-instructions#step-05-check-power-and-idle-behavior). Leave USB connected. Leave the adapter unplugged from the wall.
 
 <a id="i2c-addresses"></a>
 

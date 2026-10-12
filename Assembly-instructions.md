@@ -1,14 +1,15 @@
-This page mounts, wires, and checks the RheoBoardOTS - DIY panel. Start with prepared parts from [Parts to buy](Parts-to-buy) and [Parts to 3D print](Parts-to-3D-print). It ends when the hardware is assembled, the firmware has started, and USB Serial Monitor shows a first pressure reading.
+This page mounts the parts, connects the electronics and the tubing, and checks the RheoBoardOTS - DIY panel. Start with prepared parts from [Parts to buy](Parts-to-buy) and [Parts to 3D print](Parts-to-3D-print). It ends when the hardware is assembled, the firmware has started, and USB Serial Monitor shows a first pressure reading.
 
 Two air pumps and one valve run a REP ([What is REP?](What-is-REP)). An ESP32 drives them, and a Qwiic MicroPressure sensor reads the pressure. Solder only when a board has no headers, or an actuator lead is not fitted.
 
 ## Contents
 
 1. [Mount the components](#step-01-mount-the-components)
-2. [Connect electronics and tubing](#step-02-connect-electronics-and-tubing)
-3. [Install firmware](#step-03-install-firmware)
-4. [Check power and idle behavior](#step-04-check-power-and-idle-behavior)
-5. [Read pressure](#step-05-read-pressure)
+2. [Connect electronics and check wiring](#step-02-connect-electronics-and-check-wiring)
+3. [Connect tubing](#step-03-connect-tubing)
+4. [Install firmware](#step-04-install-firmware)
+5. [Check power and idle behavior](#step-05-check-power-and-idle-behavior)
+6. [Read pressure](#step-06-read-pressure)
 
 <a id="before-you-start"></a>
 
@@ -23,7 +24,7 @@ Two air pumps and one valve run a REP ([What is REP?](What-is-REP)). An ESP32 dr
 
 USB powers the ESP32. The [12 V adapter](Parts-to-buy) does not power the ESP32. These steps leave the battery disconnected.
 
-Leave the adapter unplugged from the wall until [Step 04](#step-04-check-power-and-idle-behavior). After the pressure reading in [Step 05](#step-05-read-pressure), unplug it from the wall, then disconnect USB.
+Leave the adapter unplugged from the wall until [Step 05](#step-05-check-power-and-idle-behavior). After the pressure reading in [Step 06](#step-06-read-pressure), unplug it from the wall, then disconnect USB.
 
 <a id="step-01-assemble-the-platform"></a>
 <a id="step-01-mount-the-components"></a>
@@ -31,6 +32,8 @@ Leave the adapter unplugged from the wall until [Step 04](#step-04-check-power-a
 ## Step 01: Mount the components
 
 Printed parts come from [Parts to 3D print](Parts-to-3D-print), including two copies of `pump_holder.STEP`. Purchased parts come from [Parts to buy](Parts-to-buy).
+
+<!-- VISUAL: panel-layout -->
 
 **Actions:**
 
@@ -40,20 +43,17 @@ Printed parts come from [Parts to 3D print](Parts-to-3D-print), including two co
 4. Fasten the seesaw, L298N #1, L298N #2, the ESP32 Thing Plus, the Qwiic MicroPressure sensor, and the Qwiic Button to the base panel with zip ties.
 5. Leave a clear path for the cables and the tubing.
 
-> **Photo to add:** labeled panel layout and fastening points.
-
 **Check before continuing:**
 
 - [ ] All listed components are secured
 - [ ] Cable and tube paths are clear
 
 <a id="step-02-connect-electronics-and-tubing"></a>
+<a id="step-02-connect-electronics-and-check-wiring"></a>
 
-## Step 02: Connect electronics and tubing
+## Step 02: Connect electronics and check wiring
 
-Parts for this step are on [Parts to buy](Parts-to-buy). Tools are on [Assembly tools](Assembly-tools).
-
-Keep USB disconnected, the battery disconnected, and the adapter unplugged from the wall while you wire.
+Keep USB disconnected, the battery disconnected, and the adapter unplugged from the wall while you wire and while you check continuity.
 
 <img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/hardware/electronic-wiring/wiring-diagram.png" alt="Electrical wiring diagram for the ESP32, seesaw, two L298N modules, pumps, and valve" width="576">
 
@@ -61,14 +61,16 @@ Keep USB disconnected, the battery disconnected, and the adapter unplugged from 
 
 ### 1. Connect the Qwiic boards
 
+<!-- VISUAL: qwiic-chain -->
+
 Four boards share one chain: the ESP32 Thing Plus, the Qwiic Button, the MicroPressure sensor, and the ATtiny1616 seesaw. Three Qwiic cables join them. Qwiic supplies 3.3 V and ground to the seesaw. Addresses are on [Firmware](Firmware#i2c-addresses).
 
 1. Connect the four boards with three Qwiic cables. The order of the button, the sensor, and the seesaw does not matter.
 2. Leave the seesaw `Vin` pin open.
 
-> **Photo to add:** Qwiic chain.
-
 ### 2. Set the driver jumpers
+
+<!-- VISUAL: l298n-jumpers -->
 
 Set the jumper caps before you connect the signal wires.
 
@@ -82,9 +84,9 @@ Set the jumper caps before you connect the signal wires.
 
 The installed `5V-EN` cap is the jumper. The `+5 V` terminal is that module's regulator output.
 
-> **Photo to add:** L298N jumper positions.
-
 ### 3. Connect the control and load wires
+
+<!-- VISUAL: seesaw-control-pins -->
 
 1. Connect each row. Leave seesaw pin 4 open.
 
@@ -111,6 +113,8 @@ The installed `5V-EN` cap is the jumper. The `+5 V` terminal is that module's re
 
 ### 4. Connect the power wiring
 
+<!-- VISUAL: adapter-connection -->
+
 The [adapter](Parts-to-buy) plug is center-positive. The center contact is positive. The outer sleeve is negative. The physical joint between the barrel plug and the screws in this table is not named yet.
 
 1. Connect each row.
@@ -121,8 +125,6 @@ The [adapter](Parts-to-buy) plug is center-positive. The center contact is posit
 | Wires from the barrel-plug outer sleeve (negative) | L298N #1 GND, L298N #2 GND, and the ESP32 GND pin |
 
 The outer-sleeve connection is the common ground.
-
-> **Photo to add:** barrel-plug joint and polarity.
 
 ### 5. Check continuity
 
@@ -140,11 +142,25 @@ Expect continuity on each listed pair. No ohm value is given. A beep on a listed
 | Barrel-plug outer sleeve | L298N #2 GND screw |
 | Barrel-plug outer sleeve | ESP32 GND pin |
 
-### 6. Connect the tubing
+**Check before continuing:**
+
+- [ ] Three Qwiic cables join the four boards, and seesaw `Vin` is open
+- [ ] Both `5V-EN` jumpers are installed, and the ENA and ENB caps are removed on both modules
+- [ ] Seesaw pin 4 is open, and L298N #2 ENA, IN1, IN2, OUT1, and OUT2 are open
+- [ ] The two modules' `+5 V` terminals are not connected to each other
+- [ ] USB is disconnected, the battery is disconnected, and the adapter is unplugged from the wall
+- [ ] The meter showed continuity from the barrel-plug center contact to each motor-power screw, and from the barrel-plug outer sleeve to each L298N GND screw and the ESP32 GND pin
+
+<a id="6-connect-the-tubing"></a>
+<a id="step-03-connect-tubing"></a>
+
+## Step 03: Connect tubing
+
+Leave USB disconnected, the battery disconnected, and the adapter unplugged from the wall.
 
 Port names are in [Tube ports](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/hardware/tube-wiring/README.md). The ZR370-02PM draws air in the side port and pushes it out the tubing port. Reversing the motor wires does not flip that airflow.
 
-> **Drawing to add:** pneumatic diagram.
+<!-- VISUAL: pneumatic-diagram -->
 
 | Valve | Seesaw pin 5 | Common connects to |
 |---|---|---|
@@ -163,27 +179,23 @@ Port names are in [Tube ports](https://github.com/The-Hybrid-Atelier/RheoBoard/b
 | One tee branch | MicroPressure sensor port |
 | Other tee branch | Sensing tube |
 
-> **Photo to add:** finished tubing.
+<!-- VISUAL: finished-tubing -->
 
 **Check before continuing:**
 
-- [ ] Three Qwiic cables join the four boards, and seesaw `Vin` is open
-- [ ] Both `5V-EN` jumpers are installed, and the ENA and ENB caps are removed on both modules
-- [ ] Seesaw pin 4 is open, and L298N #2 ENA, IN1, IN2, OUT1, and OUT2 are open
-- [ ] The two modules' `+5 V` terminals are not connected to each other
 - [ ] USB is disconnected, the battery is disconnected, and the adapter is unplugged from the wall
-- [ ] The meter showed continuity from the barrel-plug center contact to each motor-power screw, and from the barrel-plug outer sleeve to each L298N GND screw and the ESP32 GND pin
 - [ ] PUMP1's side port goes to the valve metal pole, and its tubing port is open
 - [ ] PUMP2's tubing port goes to the valve plastic pole, and its side port is open
 - [ ] Valve common goes to the tee, one branch goes to the MicroPressure sensor, and the other branch goes to the sensing tube
 
 <a id="step-03-install-firmware"></a>
+<a id="step-04-install-firmware"></a>
 
-## Step 03: Install firmware
+## Step 04: Install firmware
 
 Install the sketch under [Install](Firmware#install) on the Firmware page. Leave the battery disconnected. Leave the 12 V adapter unplugged from the wall.
 
-When the [RheoBoardOTS - DIY startup check](Firmware#diy-startup-check) passes, return to [Step 04](#step-04-check-power-and-idle-behavior). Leave USB connected.
+When the [RheoBoardOTS - DIY startup check](Firmware#diy-startup-check) passes, return to [Step 05: Check power and idle behavior](#step-05-check-power-and-idle-behavior). Leave USB connected. Leave the adapter unplugged from the wall.
 
 **Check before continuing:**
 
@@ -195,8 +207,9 @@ When the [RheoBoardOTS - DIY startup check](Firmware#diy-startup-check) passes, 
 <a id="step-04-check-startup-and-power"></a>
 <a id="step-04-power-on-test"></a>
 <a id="step-04-check-power-and-idle-behavior"></a>
+<a id="step-05-check-power-and-idle-behavior"></a>
 
-## Step 04: Check power and idle behavior
+## Step 05: Check power and idle behavior
 
 Start here after the Firmware startup check has passed. USB is connected. The battery stays disconnected. The adapter is unplugged from the wall until you plug it in below.
 
@@ -218,14 +231,15 @@ The 12 V adapter feeds both L298N motor inputs directly, with no extra converter
 
 <a id="step-05-set-up-and-run-your-first-measurement"></a>
 <a id="step-05-read-pressure"></a>
+<a id="step-06-read-pressure"></a>
 
-## Step 05: Read pressure
+## Step 06: Read pressure
 
 This test uses the sketch defaults on [Firmware](Firmware#defaults).
 
 **You need:**
 
-- USB connected, from Step 04
+- USB connected, from Step 05
 - The 12 V adapter plugged into the wall, from the powered check
 - The battery disconnected
 - Serial Monitor at 115200 baud
@@ -244,7 +258,7 @@ REP
 
 Treat this as a first pressure reading. It is not a calibration, and it is not a validated material measurement.
 
-> **Photo to add:** first Serial Monitor reading.
+<!-- VISUAL: serial-monitor-reading -->
 
 **Check:**
 

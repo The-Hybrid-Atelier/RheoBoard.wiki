@@ -4,7 +4,7 @@ RheoData is working software used with the shared firmware on [Firmware](Firmwar
 
 RheoData runs from another repository. The repository and download link are not supplied on this page yet.
 
-The first pressure reading on the RheoBoardOTS - DIY route is [Assembly Step 05](Assembly-instructions#step-05-read-pressure), in USB Serial Monitor.
+The first pressure reading on the RheoBoardOTS - DIY route is [Assembly Step 06](Assembly-instructions#step-06-read-pressure), in USB Serial Monitor.
 
 ## Not written yet
 
