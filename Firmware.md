@@ -56,9 +56,9 @@ When the Qwiic Button is found, the monitor also prints:
 Qwiic button ready (1-click=REP, 2-click=suck, hold=blow).
 ```
 
-To read those lines again, press the board reset button with Serial Monitor open at 115200.
+The initialized line above is the one startup check. If that output was missed, one reset is the retry. PCB and portable builds press the board reset button here, with Serial Monitor already open at 115200, and read the line once. RheoBoardOTS - DIY reads it once in the startup check below, with the 12 V adapter unplugged from the wall.
 
-If Serial Monitor prints a line that begins with `PneumaticSystem:`, stop and recheck the board named in that line. RheoBoardOTS - DIY wire-change actions for those lines are in the startup check below.
+If Serial Monitor prints a line that begins with `PneumaticSystem:`, stop and recheck the board named in that line. RheoBoardOTS - DIY wire-change actions for those lines are in the startup check below. PCB and portable builds do not use that section.
 
 **Check:**
 
@@ -77,11 +77,11 @@ RheoBoardOTS - DIY builders continue at [RheoBoardOTS - DIY startup check](#diy-
 
 This check is for the RheoBoardOTS - DIY route only. PCB and portable builds finish at the install checklist above. They do not use the adapter steps in this section.
 
-On the DIY panel, these steps do not connect a battery, and the 12 V adapter does not power the ESP32. USB powers the board. Leave the battery disconnected. Leave the 12 V adapter unplugged from the wall.
+On the DIY panel, these steps do not connect a battery, and the 12 V adapter does not power the ESP32. USB powers the board. Leave the battery disconnected. Leave the 12 V adapter unplugged from the wall. Leave USB connected.
 
-1. With Serial Monitor already open at 115200 and the 12 V adapter unplugged from the wall, press the board reset button and read the startup lines again.
-2. Find `2P1V_Adafruit initialized. Send rheo/api for supported commands.`
-3. If a startup line names a missing board, follow that row. Those actions remove power before a wire change.
+The startup line in [Install](#install) is the one successful check. When that line was already visible, the check is complete. When the startup output was missed, press the board reset button with Serial Monitor already open at 115200 and the 12 V adapter unplugged from the wall, and read the line once.
+
+If a startup line names a missing board, follow that row. Those actions remove power before a wire change.
 
 | Message | Next action |
 |---|---|
@@ -90,11 +90,11 @@ On the DIY panel, these steps do not connect a battery, and the 12 V adapter doe
 | `PneumaticSystem: MPRLS pressure sensor not found on Qwiic bus.` | Stop. Unplug the adapter from the wall, disconnect USB, and leave the battery disconnected. Recheck the MicroPressure sensor on the Qwiic chain. |
 | `PneumaticSystem: HAL init failed (seesaw board and/or MPRLS not found).` | Stop. The sketch does not continue. Unplug the adapter from the wall, disconnect USB, and leave the battery disconnected, then recheck the Qwiic chain. |
 
-> **Photo to add:** Arduino setup. Show the board **SparkFun ESP32 Thing Plus**, the selected port, and the startup lines in Serial Monitor at 115200 after the reset, with the 12 V adapter unplugged from the wall.
+> **Photo to add:** board, port, and startup lines.
 
 **Check:**
 
-- [ ] The startup line was read again after reset, with the adapter unplugged from the wall
+- [ ] Serial Monitor showed `2P1V_Adafruit initialized. Send rheo/api for supported commands.`
 - [ ] The monitor does not show `PneumaticSystem: HAL init failed (seesaw board and/or MPRLS not found).`
 - [ ] USB is connected, the battery is disconnected, and the adapter is unplugged from the wall
 

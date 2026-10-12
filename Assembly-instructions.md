@@ -18,7 +18,6 @@ Two air pumps and one valve run a REP ([What is REP?](What-is-REP)). An ESP32 dr
 - Wiring files: [`electronic-wiring`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/hardware/electronic-wiring) and [`tube-wiring`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/hardware/tube-wiring).
 - Tools are on [Assembly tools](Assembly-tools).
 - Read [Safety](Safety) before you connect the adapter or USB.
-- The GL45 probe is not part of these steps. Its files are on [Parts to 3D print](Parts-to-3D-print#probe).
 
 ## Power
 
@@ -31,22 +30,22 @@ Leave the adapter unplugged from the wall until [Step 04](#step-04-check-power-a
 
 ## Step 01: Mount the components
 
-Printed parts come from [Parts to 3D print](Parts-to-3D-print). The seesaw, PUMP1, PUMP2, L298N #1, L298N #2, the valve, the ESP32 Thing Plus, the pressure sensor, the Qwiic Button, and the zip ties come from [Parts to buy](Parts-to-buy).
+Printed parts come from [Parts to 3D print](Parts-to-3D-print), including two copies of `pump_holder.STEP`. Purchased parts come from [Parts to buy](Parts-to-buy).
 
 **Actions:**
 
 1. Use one pump as PUMP1, the vacuum pump, and the other pump as PUMP2, the pressure pump. L298N #1 drives both pumps. L298N #2 drives the valve.
-2. Put PUMP1 in a printed pump holder. Put PUMP2 in a printed pump holder. Put the valve on the valve bracket.
-3. Join the pump holders and the valve bracket to the base panel with zip ties.
+2. Put PUMP1 in one printed pump holder and PUMP2 in the other. Put the valve on the valve bracket.
+3. Join the two pump holders and the valve bracket to the base panel with zip ties.
 4. Fasten the seesaw, L298N #1, L298N #2, the ESP32 Thing Plus, the Qwiic MicroPressure sensor, and the Qwiic Button to the base panel with zip ties.
 5. Leave a clear path for the cables and the tubing.
 
-> **Photo to add:** Panel layout. Show the seesaw, PUMP1, PUMP2, L298N #1, L298N #2, the valve, the ESP32 Thing Plus, the pressure sensor, the Qwiic Button, the pump holders, the valve bracket, and the zip ties. Show which position is PUMP1, which position is PUMP2, and which holes hold the holders, the bracket, and each board.
+> **Photo to add:** labeled panel layout and fastening points.
 
 **Check before continuing:**
 
-- [ ] Zip ties hold the pump holders, the valve bracket, the seesaw, PUMP1, PUMP2, L298N #1, L298N #2, the valve, the ESP32 Thing Plus, the pressure sensor, and the Qwiic Button on the base panel
-- [ ] Cables and tubing have an open path on the panel
+- [ ] All listed components are secured
+- [ ] Cable and tube paths are clear
 
 <a id="step-02-connect-electronics-and-tubing"></a>
 
@@ -67,13 +66,13 @@ Four boards share one chain: the ESP32 Thing Plus, the Qwiic Button, the MicroPr
 1. Connect the four boards with three Qwiic cables. The order of the button, the sensor, and the seesaw does not matter.
 2. Leave the seesaw `Vin` pin open.
 
-> **Photo to add:** Qwiic chain. Show the four boards and the three cables.
+> **Photo to add:** Qwiic chain.
 
 ### 2. Set the driver jumpers
 
 Set the jumper caps before you connect the signal wires.
 
-1. Set each cap to this table.
+1. Set the caps to this table.
 
 | Jumper | L298N #1 | L298N #2 |
 |---|---|---|
@@ -81,13 +80,13 @@ Set the jumper caps before you connect the signal wires.
 | ENA jumper cap | Removed | Removed |
 | ENB jumper cap | Removed | Removed |
 
-The `5V-EN` cap is the jumper. The `+5 V` terminal is that module's regulator output.
+The installed `5V-EN` cap is the jumper. The `+5 V` terminal is that module's regulator output.
 
-> **Photo to add:** L298N jumper positions. Label 5V-EN as installed and the ENA/ENB caps as removed.
+> **Photo to add:** L298N jumper positions.
 
 ### 3. Connect the control and load wires
 
-1. Connect each seesaw signal.
+1. Connect each row. Leave seesaw pin 4 open.
 
 | From | To | Controls |
 |---|---|---|
@@ -95,8 +94,7 @@ The `5V-EN` cap is the jumper. The `+5 V` terminal is that module's regulator ou
 | Pin 1 | L298N #1 ENB | PUMP2 pressure |
 | Pin 5 | L298N #2 ENB | Valve |
 
-2. Leave seesaw pin 4 open.
-3. Connect each row. On L298N #1, connect IN1 and IN3 to that module's `+5 V` terminal. On L298N #2, connect IN3 to that module's `+5 V` terminal. Do not connect the two modules' `+5 V` terminals to each other. Do not connect either `+5 V` terminal to the ESP32 or to any other 5 V source.
+2. Connect each row. Do not connect the two modules' `+5 V` outputs together. Do not connect either `+5 V` terminal to the ESP32 or to any other 5 V source.
 
 | From | To |
 |---|---|
@@ -113,9 +111,9 @@ The `5V-EN` cap is the jumper. The `+5 V` terminal is that module's regulator ou
 
 ### 4. Connect the power wiring
 
-The [adapter](Parts-to-buy) plug is center-positive. The center contact is positive. The outer sleeve is negative.
+The [adapter](Parts-to-buy) plug is center-positive. The center contact is positive. The outer sleeve is negative. The physical joint between the barrel plug and the screws in this table is not named yet.
 
-1. Connect the wires from the adapter's barrel plug to the screws in this table. The center-contact wires go to both L298N motor-power screws. The outer-sleeve wires go to both L298N GND screws and the ESP32 GND pin, tied together. The physical joint between the barrel plug and those screws is not named yet.
+1. Connect each row.
 
 | From | To |
 |---|---|
@@ -124,36 +122,36 @@ The [adapter](Parts-to-buy) plug is center-positive. The center contact is posit
 
 The outer-sleeve connection is the common ground.
 
-> **Photo to add:** Power connection, close-up. Show the barrel-plug center contact as positive and the outer sleeve as negative. Show the adapter positive on both L298N motor-power screws. Show the adapter negative, both L298N GND screws, and the ESP32 GND pin tied together.
+> **Photo to add:** barrel-plug joint and polarity.
 
 ### 5. Check continuity
 
-With the adapter unplugged from the wall (mains off), USB disconnected, and the battery disconnected, set the meter to continuity. [Remove power before this measurement](https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-measure-resistance).
+With the adapter unplugged from the wall (mains off), USB disconnected, and the battery disconnected, set the meter to continuity. Leave the wires from the barrel plug on the screws. [Remove power before this measurement](https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-measure-resistance).
 
-1. Leave the wires from the barrel plug on the screws. For each row, touch one probe to the first point and the other probe to the second point. Those points are the barrel-plug contacts and screws in the power-connection photo above.
+Expect continuity on each listed pair. No ohm value is given. A beep on a listed pair is continuity for that pair. A beep is not proof of a short, and it is not proof of the whole circuit. Do not probe from the barrel-plug center contact to a GND screw or to the ESP32 GND pin. The L298N circuitry can affect that reading. This check covers only these pairs.
 
-| One probe | Other probe | Result |
-|---|---|---|
-| Barrel-plug center contact | L298N #1 motor-power screw | Continuity. Those two points are connected. |
-| Barrel-plug center contact | L298N #2 motor-power screw | Continuity. Those two points are connected. |
-| Barrel-plug outer sleeve | L298N #1 GND screw | Continuity. Those two points are connected. |
-| Barrel-plug outer sleeve | L298N #2 GND screw | Continuity. Those two points are connected. |
-| Barrel-plug outer sleeve | ESP32 GND pin | Continuity. Those two points are connected. |
+1. For each row, touch one probe to each point.
 
-These checks confirm the listed connections only. They do not prove the whole circuit. This check does not use an ohm threshold. A continuity indication on a listed pair means those two points are connected. A continuity indication on any other pair is not a short by itself. Do not probe from the barrel-plug center contact to a GND screw or to the ESP32 GND pin. The L298N circuitry can affect that reading, and this check does not use that path.
+| One probe | Other probe |
+|---|---|
+| Barrel-plug center contact | L298N #1 motor-power screw |
+| Barrel-plug center contact | L298N #2 motor-power screw |
+| Barrel-plug outer sleeve | L298N #1 GND screw |
+| Barrel-plug outer sleeve | L298N #2 GND screw |
+| Barrel-plug outer sleeve | ESP32 GND pin |
 
 ### 6. Connect the tubing
 
 Port names are in [Tube ports](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/hardware/tube-wiring/README.md). The ZR370-02PM draws air in the side port and pushes it out the tubing port. Reversing the motor wires does not flip that airflow.
 
-> **Drawing to add:** Pneumatic diagram. Label the PUMP1 side port to the valve metal pole and the PUMP1 tubing port open to atmosphere. Label the PUMP2 tubing port to the valve plastic pole and the PUMP2 side port open to atmosphere. Label the valve common to the tee, one tee branch to the MicroPressure sensor, and the other tee branch to the sensing tube. Label the phases baseline, retract, extrude, and relax.
+> **Drawing to add:** pneumatic diagram.
 
 | Valve | Seesaw pin 5 | Common connects to |
 |---|---|---|
 | Off | Low | Metal pole (PUMP1, vacuum) |
 | On | High | Plastic pole (PUMP2, pressure) |
 
-1. Connect each row. Join the valve common to the tee, one tee branch to the MicroPressure sensor port, and the other tee branch to the sensing tube.
+1. Connect each row.
 
 | From | To |
 |---|---|
@@ -165,7 +163,7 @@ Port names are in [Tube ports](https://github.com/The-Hybrid-Atelier/RheoBoard/b
 | One tee branch | MicroPressure sensor port |
 | Other tee branch | Sensing tube |
 
-> **Photo to add:** Tubing. Show the pump ports, valve common, the tee, the sensor branch, and the sensing-tube branch.
+> **Photo to add:** finished tubing.
 
 **Check before continuing:**
 
@@ -246,7 +244,7 @@ REP
 
 Treat this as a first pressure reading. It is not a calibration, and it is not a validated material measurement.
 
-> **Photo to add:** First reading. Show real Serial Monitor lines from a REP: `#REP_START`, `#S,<ms>,<Pa>` lines whose last field is a number, and `#REP_END`.
+> **Photo to add:** first Serial Monitor reading.
 
 **Check:**
 
