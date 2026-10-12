@@ -127,7 +127,7 @@ The installed `5V-EN` cap is the jumper. The `+5 V` terminal is that module's re
 
 The [adapter](Parts-to-buy) plug is center-positive. The center contact is positive. The outer sleeve is negative.
 
-The wall-adapter barrel plug goes into the female jack on the SparkFun DC Barrel Jack Adapter - Female ([PRT-10288](Parts-to-buy)). The PRT-10288 screw terminals connect to a breadboard. The breadboard connects to the L298N motor-power and GND screws. The ALT-1202 plug is documented as 5.5 mm outside and 2.5 mm inside. The PRT-10288 jack is 5.5×2.1 mm. Whether that plug fits that jack is unconfirmed.
+The wall-adapter barrel plug goes into the female jack on the SparkFun DC Barrel Jack Adapter - Female ([PRT-10288](Parts-to-buy)). The PRT-10288 screw terminals connect to a breadboard. The breadboard connects to the L298N motor-power and GND screws. The ALT-1202 plug is documented as 5.5 mm outside and 2.5 mm inside. The PRT-10288 jack is 5.5×2.1 mm. Whether that plug fits that jack is unconfirmed. Confirm this plug-to-jack fit before proceeding to power-on in [Step 05](#step-05-check-power-and-idle-behavior).
 
 1. Connect each row. The center contact is positive and goes to both L298N motor-power inputs. The outer sleeve is negative and goes into the common ground: both L298N GND screws and the ESP32 GND pin.
 
@@ -144,7 +144,7 @@ The outer-sleeve connection is the common ground.
 
 With the adapter unplugged from the wall, USB disconnected, and the battery disconnected, set the meter to continuity. Leave the power wiring connected. One probe can touch a PRT-10288 screw terminal. The other probe touches an L298N screw, or the ESP32 GND pin when the pair lists that pin. [Remove power before this measurement](https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-measure-resistance).
 
-Expect continuity on each listed pair. No ohm value is given. A beep on a listed pair is continuity for that pair. A beep is not proof of a short, and it is not proof of the whole circuit. Do not probe from the PRT-10288 positive screw terminal to a GND screw or to the ESP32 GND pin. The L298N circuitry can affect that reading. This check covers only these pairs.
+Expect continuity for every listed pair. This checks only those connections, not the whole circuit. Do not probe from the PRT-10288 positive screw terminal to a GND screw or to the ESP32 GND pin.
 
 1. For each row, touch one probe to each point.
 
@@ -231,9 +231,11 @@ When the [RheoBoardOTS - DIY startup check](Firmware#diy-startup-check) passes, 
 
 ## Step 05: Check power and idle behavior
 
-Start here after the Firmware startup check has passed. USB is connected. The battery stays disconnected. The adapter is unplugged from the wall until you plug it in below.
+Start here after the Firmware startup check has passed. USB is connected. The battery stays disconnected. The adapter stays unplugged from the wall until the plug-to-jack fit below is confirmed and you plug it in.
 
 The 12 V adapter feeds both L298N motor inputs directly, with no extra converters. The pumps are rated about 4.5 V and the valve about 6 V. This direct drive has been operated, including short REPs and continuous pumping. Whether that stays inside those ratings is still an open engineering question.
+
+The ALT-1202 plug is documented as 5.5 mm outside and 2.5 mm inside, and the PRT-10288 jack is 5.5×2.1 mm. Whether that plug fits that jack is unconfirmed. Confirm this plug-to-jack fit before proceeding to power-on.
 
 **Actions:**
 
@@ -243,11 +245,12 @@ The 12 V adapter feeds both L298N motor inputs directly, with no extra converter
 
 *Idle check with no command sent.*
 
-2. Plug the adapter into the wall. Its DC wiring stays on both L298N motor-power inputs. Leave USB connected. Leave the battery disconnected.
+2. Plug the adapter into the wall only after the ALT-1202 plug-to-PRT-10288 jack fit is confirmed. Its DC wiring stays on both L298N motor-power inputs. Leave USB connected. Leave the battery disconnected.
 3. Watch the pumps and the valve with no command sent. They should stay still. If a pump or the valve moves, unplug the adapter from the wall and stop.
 
 **Check before continuing:**
 
+- [ ] The ALT-1202 plug fit in the PRT-10288 jack was confirmed before the adapter was plugged into the wall
 - [ ] The adapter is plugged into the wall, and its output feeds both L298N motor inputs
 - [ ] USB is connected and the battery is disconnected
 - [ ] With no command sent, the pumps and the valve stayed still
@@ -281,7 +284,7 @@ REP
 | Output | Meaning |
 |---|---|
 | `#REP_START` | The REP has started. The line continues with a pressure reading in pascals. |
-| `#S,<ms>,<Pa>` | A pressure sample during the REP. `<ms>` is milliseconds since the REP started. `<Pa>` is pressure in pascals. That field must be a number, not `nan` and not empty. |
+| `#S,<ms>,<Pa>` | A pressure sample during the REP. `<ms>` is milliseconds since the REP started. `<Pa>` is pressure in pascals. That field must be a number. It is invalid when it is not numeric, `nan`, or empty. |
 | `#PH,<ms>,<phase>` | The phase changed. `<ms>` is milliseconds since the REP started. `<phase>` is the phase name. |
 | `#REP_END` | The REP has ended. |
 
@@ -295,12 +298,12 @@ Treat this as a first pressure reading. It is not a calibration, and it is not a
 
 *Format guide. The fields are symbolic. This is not a Serial Monitor capture and not a measurement result.*
 
-If `#REP_START` is missing, an `#S` pressure field is `nan` or empty, or `#REP_END` does not appear, unplug the adapter from the wall, then disconnect USB, before any physical check. Then use the [RheoBoardOTS - DIY startup check](Firmware#diy-startup-check).
+If `#REP_START` is missing, no `#S` sample lines appear, an `#S` pressure field is not numeric, `nan`, or empty, or `#REP_END` does not appear, unplug the adapter from the wall, then disconnect USB, before any physical check. Then use the [RheoBoardOTS - DIY startup check](Firmware#diy-startup-check).
 
 **Check:**
 
 - [ ] The monitor showed `#REP_START`, `#S,<ms>,<Pa>` lines during the REP, `#PH,<ms>,<phase>` as the phase changed, and `#REP_END`
-- [ ] The last field of each `#S` line was a number, not `nan` and not empty
+- [ ] The last field of each `#S` line was numeric, and was not `nan` or empty
 - [ ] After the reading, the adapter is unplugged from the wall and USB is disconnected
 - [ ] The battery is disconnected
 
