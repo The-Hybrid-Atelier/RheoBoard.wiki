@@ -1,4 +1,4 @@
-<p align="right"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/hybrid-atelier-logo.png" alt="The Hybrid Atelier, The University of Texas at Arlington" width="300"></p>
+<p align="right"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/hybrid-atelier-logo.png" alt="The Hybrid Atelier, The University of Texas at Arlington" width="96"></p>
 
 # Start here
 
