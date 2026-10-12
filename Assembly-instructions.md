@@ -90,9 +90,9 @@ The installed `5V-EN` cap is the jumper. The `+5 V` terminal is that module's re
 
 | From | To | Controls |
 |---|---|---|
-| Pin 0 | L298N #1 ENA | PUMP1 vacuum |
-| Pin 1 | L298N #1 ENB | PUMP2 pressure |
-| Pin 5 | L298N #2 ENB | Valve |
+| Seesaw pin 0 | L298N #1 ENA | PUMP1 vacuum |
+| Seesaw pin 1 | L298N #1 ENB | PUMP2 pressure |
+| Seesaw pin 5 | L298N #2 ENB | Valve |
 
 2. Connect each row. Do not connect the two modules' `+5 V` outputs together. Do not connect either `+5 V` terminal to the ESP32 or to any other 5 V source.
 
