@@ -1,8 +1,7 @@
-> [!IMPORTANT]
-> **Start here**
->
-> - [What is REP?](What-is-REP)
-> - [Build options](Build-options)
+# Start here
+
+- [What is REP?](What-is-REP)
+- [Build options](Build-options)
 
 **Welcome to the RheoBoard wiki.**
 
