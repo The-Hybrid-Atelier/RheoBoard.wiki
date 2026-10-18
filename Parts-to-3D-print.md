@@ -27,16 +27,25 @@ Print this plate.
 
 ### Trays
 
-One tray for each electronics board.
+One tray for each electronics board. Each picture is a CAD view of that board in its tray, with an angled view and a top view.
 
-| Preview | File | Mesh size (mm) | Board |
-|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/ESP32_ThingPlus_tray.png" width="220" alt="CAD view of the ESP32 Thing Plus tray"> | [`ESP32_ThingPlus_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/ESP32_ThingPlus_tray.stl) | 67.2 × 44.1 × 5 | ESP32 Thing Plus |
-| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/L298N_tray.png" width="220" alt="CAD view of the L298N tray"> | [`L298N_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/L298N_tray.stl) | 62 × 50 × 5 | L298N |
-| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/MicroPressure_tray.png" width="220" alt="CAD view of the MicroPressure tray"> | [`MicroPressure_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/MicroPressure_tray.stl) | 44.4 × 32.4 × 5 | Qwiic MicroPressure |
-| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/PCA9685_ServoDriver_tray.png" width="220" alt="CAD view of the PCA9685 tray"> | [`PCA9685_ServoDriver_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/PCA9685_ServoDriver_tray.stl) | 69.2 × 44.4 × 5 | PCA9685 servo driver |
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/ESP32_ThingPlus_tray_with_module.png" width="720" alt="ESP32 Thing Plus seated in its tray, angled view and top view">
 
-Mesh sizes are the bounding box of the STL. On each tray, one side of that box is 5 mm. Physical fit is not confirmed.
+ESP32 Thing Plus. USB is at the end slot. The Qwiic connector and the battery JST are at the side gap. Print [`ESP32_ThingPlus_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/ESP32_ThingPlus_tray.stl). Mesh size 67.2 × 44.1 × 5 mm.
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/L298N_tray_with_module.png" width="720" alt="L298N motor driver seated in its tray, angled view and top view">
+
+L298N motor driver. The pocket is 45 × 45 mm, with side cutouts at the motor terminals. Print [`L298N_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/L298N_tray.stl). Mesh size 62 × 50 × 5 mm.
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/MicroPressure_tray_with_module.png" width="720" alt="SparkFun MicroPressure seated in its tray, angled view and top view">
+
+SparkFun Qwiic MicroPressure. The Qwiic connectors line up with the two open edges. Print [`MicroPressure_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/MicroPressure_tray.stl). Mesh size 44.4 × 32.4 × 5 mm.
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/PCA9685_ServoDriver_tray_with_module.png" width="720" alt="Adafruit PCA9685 servo driver seated in its tray, angled view and top view">
+
+Adafruit PCA9685 servo driver. The terminal block lines up with the notch. The servo headers are on the opposite edge. Print [`PCA9685_ServoDriver_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/PCA9685_ServoDriver_tray.stl). Mesh size 69.2 × 44.4 × 5 mm.
+
+On each tray, one side of the mesh bounding box is 5 mm. These pictures are CAD views, not a photographed fit.
 
 ### Sensing setup
 
