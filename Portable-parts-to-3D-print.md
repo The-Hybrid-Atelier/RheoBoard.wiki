@@ -14,7 +14,9 @@ These pictures are the same CAD views used for the RheoBoardOTS trays. They are 
 
 ### Inline pipette adapter
 
-[`inline_pipette_sensor_prototype.scad`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardPipette/RheoBoardPipette_CAD/inline_pipette_sensor_prototype.scad) is the editable source. [`inline_pipette_sensor_prototype.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardPipette/RheoBoardPipette_CAD/inline_pipette_sensor_prototype.stl) is the mesh. The source says this is a fitting prototype and is not calibrated.
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/pipette/inline_pipette_sensor_prototype.png" width="480" alt="CAD view of the inline pipette adapter, with a socket, a tip cone, and a side port">
+
+[`inline_pipette_sensor_prototype.scad`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardPipette/RheoBoardPipette_CAD/inline_pipette_sensor_prototype.scad) is the editable source. [`inline_pipette_sensor_prototype.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardPipette/RheoBoardPipette_CAD/inline_pipette_sensor_prototype.stl) is the mesh. The mesh bounding box is about 19.4 × 11 × 30 mm. The source says this is a fitting prototype and is not calibrated. One end is the pipette socket, the other end is the tip cone, and the side port goes to the pressure sensor.
 
 ## Notice
 

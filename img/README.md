@@ -42,6 +42,7 @@ to the product page for authoritative specs.
 | `cad/sensing/cap_easier_thread_fit.png` | CAD view of `cap_easier_thread_fit.stl` | Rendered from that STL in `Sensing Setup/`. Not a photograph. |
 | `cad/sensing/tube_100mm.png` | CAD view of `tube_100mm.stl` | Rendered from that STL in `Sensing Setup/`. Not a photograph. |
 | `cad/sensing/hose_connector_3mm_tubing.png` | CAD view of `hose_connector_3mm_tubing.stl` | Rendered from that STL in `Sensing Setup/`. Not a photograph. |
+| `cad/pipette/inline_pipette_sensor_prototype.png` | CAD view of the inline pipette adapter | Rendered from `BuildYourOwn/RheoBoardPipette/RheoBoardPipette_CAD/inline_pipette_sensor_prototype.stl`. Not a photograph. |
 | `cad/base_panel.jpg` | Shaded view of the base panel | Rendered from the former `base_panel.STEP`. That STEP file is not in the repository. Not a photograph. |
 | `cad/pump_holder.jpg` | Shaded view of the pump holder | Rendered from the former `pump_holder.STEP`. That STEP file is not in the repository. Not a photograph. |
 | `cad/valve_bracket.jpg` | Shaded view of the valve bracket | Rendered from the former `valve_bracket.STEP`. That STEP file is not in the repository. Not a photograph. |
