@@ -28,13 +28,13 @@ to the product page for authoritative specs.
 | `panel/panel-annotated.pdf` | Annotated photo of the flat 3D-printed panel | Copied from `BuildYourOwn/RheoBoardOTS/cad/concept/panel-annotated.pdf`. Not fetched. |
 | `panel/panel-annotated.jpg` | Same annotated panel photo, as a JPEG | Exported from that one-page PDF (embedded photo, 480×510) so the picture can be shown on a page. Not a new photograph. |
 | `cad/ots/part_01_large_one_L298N.png` | CAD view of the one-L298N plate to print | Rendered from `part_01_large_one_L298N.stl`. Mesh size 190 × 214 × 3 mm. Not a photograph. |
-| `cad/ots/plate_one_L298N_top.png` | One-L298N layout drawing | Copied from `BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/plate_one_L298N_top.png`. The drawing says 190 × 214 × 3 mm and that physical fit is unverified. |
+| `cad/ots/plate_one_L298N_top.png` | One-L298N layout drawing | Copied from `BuildYourOwn/RheoBoardOTS/images/plate_one_L298N_top.png`. The drawing says 190 × 214 × 3 mm and that physical fit is unverified. |
 | `cad/ots/pump_holder1.png` | CAD view of `pump_holder1.stl` | Rendered from that STL. Not a photograph. |
 | `cad/ots/valve_bracket.png` | CAD view of `valve_bracket.stl` | Rendered from that STL. `part_03_valve_bracket_1.stl` is the same mesh. Not a photograph. |
-| `cad/ots/ESP32_ThingPlus_tray_with_module.png` | ESP32 Thing Plus seated in its tray | Supplied CAD view, angled and top. USB at the end slot. Qwiic and battery JST at the side gap. Not a photograph. |
-| `cad/ots/L298N_tray_with_module.png` | L298N motor driver seated in its tray | Supplied CAD view, angled and top. Pocket 45 × 45 mm. Side cutouts at the motor terminals. Not a photograph. |
-| `cad/ots/MicroPressure_tray_with_module.png` | SparkFun Qwiic MicroPressure seated in its tray | Supplied CAD view, angled and top. Qwiic connectors line up with the two open edges. Not a photograph. |
-| `cad/ots/PCA9685_ServoDriver_tray_with_module.png` | Adafruit PCA9685 servo driver seated in its tray | Supplied CAD view, angled and top. Terminal block lines up with the notch. Servo headers are on the opposite edge. Not a photograph. |
+| `cad/ots/ESP32_ThingPlus_tray_with_module.png` | ESP32 Thing Plus seated in its tray | Copied from `BuildYourOwn/RheoBoardOTS/images/ESP32_ThingPlus_tray_with_module.png`. Supplied CAD view, angled and top. USB at the end slot. Qwiic and battery JST at the side gap. Not a photograph. |
+| `cad/ots/L298N_tray_with_module.png` | L298N motor driver seated in its tray | Copied from `BuildYourOwn/RheoBoardOTS/images/L298N_tray_with_module.png`. Supplied CAD view, angled and top. Pocket 45 × 45 mm. Side cutouts at the motor terminals. Not a photograph. |
+| `cad/ots/MicroPressure_tray_with_module.png` | SparkFun Qwiic MicroPressure seated in its tray | Copied from `BuildYourOwn/RheoBoardOTS/images/MicroPressure_tray_with_module.png`. Supplied CAD view, angled and top. Qwiic connectors line up with the two open edges. Not a photograph. |
+| `cad/ots/PCA9685_ServoDriver_tray_with_module.png` | Adafruit PCA9685 servo driver seated in its tray | Copied from `BuildYourOwn/RheoBoardOTS/images/PCA9685_ServoDriver_tray_with_module.png`. Supplied CAD view, angled and top. Terminal block lines up with the notch. Servo headers are on the opposite edge. Not a photograph. |
 | `cad/ots/ESP32_ThingPlus_tray.png` | CAD view of the ESP32 Thing Plus tray | Rendered from `ESP32_ThingPlus_tray.stl`. Not a photograph. |
 | `cad/ots/L298N_tray.png` | CAD view of the L298N tray | Rendered from `L298N_tray.stl`. Not a photograph. |
 | `cad/ots/MicroPressure_tray.png` | CAD view of the MicroPressure tray | Rendered from `MicroPressure_tray.stl`. Not a photograph. |
