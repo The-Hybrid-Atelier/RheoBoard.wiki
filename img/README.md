@@ -28,20 +28,15 @@ to the product page for authoritative specs.
 | `panel/panel-annotated.pdf` | Annotated photo of the flat 3D-printed panel | Copied from `BuildYourOwn/RheoBoardOTS/cad/concept/panel-annotated.pdf`. Not fetched. |
 | `panel/panel-annotated.jpg` | Same annotated panel photo, as a JPEG | Exported from that one-page PDF (embedded photo, 480×510) so the picture can be shown on a page. Not a new photograph. |
 | `cad/ots/part_01_large_one_L298N.png` | CAD view of the one-L298N plate to print | Rendered from `part_01_large_one_L298N.stl`. Mesh size 190 × 214 × 3 mm. Not a photograph. |
-| `cad/ots/part_01_large_two_L298N.png` | CAD view of the two-L298N plate to print | Rendered from `part_01_large_two_L298N.stl`. Mesh size 218 × 208 × 3 mm. Not a photograph. |
 | `cad/ots/plate_one_L298N_top.png` | One-L298N layout drawing | Copied from `BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/plate_one_L298N_top.png`. The drawing says 190 × 214 × 3 mm and that physical fit is unverified. |
-| `cad/ots/plate_two_L298N_top.png` | Two-L298N layout drawing | Copied from `BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/plate_two_L298N_top.png`. The drawing says 218 × 208 × 3 mm and that physical fit is unverified. |
 | `cad/ots/pump_holder1.png` | CAD view of `pump_holder1.stl` | Rendered from that STL. Not a photograph. |
-| `cad/ots/pump_holder2.png` | CAD view of `pump_holder2.stl` | Rendered from that STL. Not a photograph. |
 | `cad/ots/valve_bracket.png` | CAD view of `valve_bracket.stl` | Rendered from that STL. `part_03_valve_bracket_1.stl` is the same mesh. Not a photograph. |
 | `cad/ots/ESP32_ThingPlus_tray.png` | CAD view of the ESP32 Thing Plus tray | Rendered from `ESP32_ThingPlus_tray.stl`. Not a photograph. |
 | `cad/ots/L298N_tray.png` | CAD view of the L298N tray | Rendered from `L298N_tray.stl`. Not a photograph. |
 | `cad/ots/MicroPressure_tray.png` | CAD view of the MicroPressure tray | Rendered from `MicroPressure_tray.stl`. Not a photograph. |
 | `cad/ots/PCA9685_ServoDriver_tray.png` | CAD view of the PCA9685 tray | Rendered from `PCA9685_ServoDriver_tray.stl`. Not a photograph. |
-| `cad/sensing/cap_non.png` | CAD view of `cap_non.stl` | Rendered from that STL in `Sensing Setup/`. Not a photograph. |
 | `cad/sensing/cap_easier_thread_fit.png` | CAD view of `cap_easier_thread_fit.stl` | Rendered from that STL in `Sensing Setup/`. Not a photograph. |
 | `cad/sensing/tube_100mm.png` | CAD view of `tube_100mm.stl` | Rendered from that STL in `Sensing Setup/`. Not a photograph. |
-| `cad/sensing/tube_100mm_barbed.png` | CAD view of `tube_100mm_barbed.stl` | Rendered from that STL in `Sensing Setup/`. Not a photograph. |
 | `cad/sensing/hose_connector_3mm_tubing.png` | CAD view of `hose_connector_3mm_tubing.stl` | Rendered from that STL in `Sensing Setup/`. Not a photograph. |
 | `cad/base_panel.jpg` | Shaded view of the base panel | Rendered from the former `base_panel.STEP`. That STEP file is not in the repository. Not a photograph. |
 | `cad/pump_holder.jpg` | Shaded view of the pump holder | Rendered from the former `pump_holder.STEP`. That STEP file is not in the repository. Not a photograph. |

@@ -4,10 +4,6 @@ The current DIY hardware is the flat 3D-printed panel. The CAD design is [`RheoB
 
 One-L298N layout.
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/plate_two_L298N_top.png" width="720" alt="Top layout drawing of the two-L298N plate">
-
-Two-L298N layout.
-
 RheoBoardOTS - DIY uses two air pumps, one valve, an ESP32 with BLE, and a Qwiic MicroPressure sensor. On command, it runs a REP ([What is REP?](What-is-REP)) and streams the pressure trace.
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/diy-annotated.jpg" width="480" alt="Annotated photo of the assembled RheoBoardOTS - DIY panel">
