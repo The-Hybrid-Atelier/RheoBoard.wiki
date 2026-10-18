@@ -1,12 +1,20 @@
-The portable holder CAD files are not in this repository.
+The CAD is in [`RheoBoardPipette_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardPipette/RheoBoardPipette_CAD). RheoBoardPipette needs trays for three boards: the ESP32 Thing Plus, the SparkFun Qwiic Button, and the SparkFun Qwiic MicroPressure. The button and the MicroPressure use the same file, [`MicroPressure_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardPipette/RheoBoardPipette_CAD/MicroPressure_tray.stl), because the boards are the same size. A slicer opens the STL files. Copy count, orientation, supports, and material are not stated.
 
-| Preview | Approx. size (mm) | What it was |
-|---|---|---|
-| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/thing_plus_tray.png" width="320" alt="CAD view of the ESP32 Thing Plus tray"> | 40 × 57.8 × 5 | Tray for the [SparkFun ESP32 Thing Plus](https://www.sparkfun.com/sparkfun-esp32-thing-plus.html) (micro-USB) |
-| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/micropressure_tray.png" width="320" alt="CAD view of the Qwiic MicroPressure tray"> | 30 × 30 × 5 | Tray for the [SparkFun Qwiic MicroPressure](https://www.sparkfun.com/sparkfun-qwiic-micropressure-sensor.html) sensor |
-| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/battery_tray.png" width="320" alt="CAD view of the battery tray"> | 30 × 61.6 × 5 | Tray for the [SparkFun Lithium Ion Battery 1500 mAh (PRT-26059)](https://www.sparkfun.com/lithium-ion-battery-1500mah-iec62133-certified.html), with a notch in one long side |
+### Trays
 
-Each former tray had a 1 mm floor, and the rim brought the part to 5 mm tall. The pictures are CAD views of those former STEP files. The packaging concept is not a print file.
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/ESP32_ThingPlus_tray_with_module.png" width="720" alt="ESP32 Thing Plus seated in its tray, angled view and top view">
+
+ESP32 Thing Plus. USB is at the end slot. The Qwiic connector and the battery JST are at the side gap. Print [`ESP32_ThingPlus_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardPipette/RheoBoardPipette_CAD/ESP32_ThingPlus_tray.stl).
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/MicroPressure_tray_with_module.png" width="720" alt="SparkFun Qwiic MicroPressure seated in the tray shared with the Qwiic Button">
+
+SparkFun Qwiic MicroPressure. The Qwiic connectors line up with the two open edges. The SparkFun Qwiic Button uses this same tray, because the boards are the same size. The picture shows the MicroPressure board in the tray. Print [`MicroPressure_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardPipette/RheoBoardPipette_CAD/MicroPressure_tray.stl) for both boards.
+
+These pictures are the same CAD views used for the RheoBoardOTS trays. They are not a photographed fit.
+
+### Inline pipette adapter
+
+[`inline_pipette_sensor_prototype.scad`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardPipette/RheoBoardPipette_CAD/inline_pipette_sensor_prototype.scad) is the editable source. [`inline_pipette_sensor_prototype.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardPipette/RheoBoardPipette_CAD/inline_pipette_sensor_prototype.stl) is the mesh. The source says this is a fitting prototype and is not calibrated.
 
 ## Notice
 
