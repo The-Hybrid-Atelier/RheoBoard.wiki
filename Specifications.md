@@ -14,7 +14,7 @@ Basic soldering is not required if the boards already have headers and the actua
 
 From [Parts to 3D print](Parts-to-3D-print):
 
-- The CAD design for RheoBoardOTS is [`RheoBoardOTS_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD). The sensing setup CAD, using a GL45 bottle and a tube, is [`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup). Concept visuals are in [`concept`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/concept).
+- The CAD design for RheoBoardOTS is [`RheoBoardOTS_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD): layout drawings, plates to print, the other parts to print, and a tray for each electronics board. The sensing setup CAD, using a GL45 bottle and a tube, is [`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup). Concept visuals are in [`concept`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/concept).
 - Recorded sizes, from the former STEP geometry: base panel about 170 × 170 × 4 mm with 4 mm holes; pump holder about 42.5 × 45 × 81 mm; valve bracket about 45 × 12 × 15 mm.
 - Placement is the annotated panel photo. <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/panel/panel-annotated.jpg" width="480" alt="3D-printed panel"> The annotated panel file in the repository is `BuildYourOwn/RheoBoardOTS/cad/concept/panel-annotated.pdf`. The readable labels are in Step 01 of the [assembly instructions](Assembly-instructions).
 

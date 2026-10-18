@@ -4,7 +4,7 @@ This is the tool list for the DIY build.
 
 ## Named in the build guide
 
-- A slicer, for the STL files in [Parts to 3D print](Parts-to-3D-print). [`RheoBoardOTS_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD) is the CAD design for RheoBoardOTS. [`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup) is the CAD design for the sensing setup, using a GL45 bottle and a tube. The earlier panel STEP files and the portable-holder CAD files are not in this repository.
+- A slicer, for the STL files in [Parts to 3D print](Parts-to-3D-print), including the plates. [`RheoBoardOTS_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD) is the CAD design for RheoBoardOTS. [`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup) is the CAD design for the sensing setup, using a GL45 bottle and a tube. The earlier panel STEP files and the portable-holder CAD files are not in this repository.
 - Flush cutters
 - Wire strippers, small screwdriver, and multimeter
 - Soldering iron and solder only if headers or wire leads are not already fitted

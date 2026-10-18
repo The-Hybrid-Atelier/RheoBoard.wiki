@@ -1,25 +1,32 @@
 ## Print these
 
-[`RheoBoardOTS_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD) is the CAD design for RheoBoardOTS. It has a layout drawing, the parts to print, and a tray for each electronics board. [`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup) is the CAD design for the sensing setup, using a GL45 bottle and a tube. A slicer opens the STL files. Copy count, orientation, supports, and material are not stated.
+[`RheoBoardOTS_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD) is the CAD design for RheoBoardOTS. It has layout drawings, plates to print, the other parts to print, and a tray for each electronics board. [`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup) is the CAD design for the sensing setup, using a GL45 bottle and a tube. A slicer opens the STL files. Copy count, orientation, supports, and material are not stated.
 
 ### Layout
 
-Two drawings. Each drawing is one way to place the pumps, the valve, the drivers, and the boards. The text on each drawing says the footprint model is from a handoff and that physical fit is unverified.
+Two drawings. Each drawing is one way to place the pumps, the valve, the drivers, and the boards. The text on each drawing says the footprint model is from a handoff and that physical fit is unverified. The plate you print for each drawing is in [Plates to print](#plates-to-print).
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/plate_one_L298N_top.png" width="720" alt="Top layout drawing of the one-L298N plate, 190 by 214 by 3 mm">
 
-One L298N. The drawing labels this plate 190 × 214 × 3 mm. The printable mesh is [`part_01_large_one_L298N.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/part_01_large_one_L298N.stl).
+One L298N. The drawing labels this plate 190 × 214 × 3 mm.
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/plate_two_L298N_top.png" width="720" alt="Top layout drawing of the two-L298N plate, 218 by 208 by 3 mm">
 
-Two L298N modules. The drawing labels this plate 218 × 208 × 3 mm. The printable mesh is [`part_01_large_two_L298N.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/part_01_large_two_L298N.stl).
+Two L298N modules. The drawing labels this plate 218 × 208 × 3 mm.
+
+### Plates to print
+
+Print the plate that matches the layout above. These are the STL files for those plates.
+
+| Preview | File | Mesh size (mm) | What it is |
+|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/part_01_large_one_L298N.png" width="280" alt="CAD view of the one-L298N plate"> | [`part_01_large_one_L298N.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/part_01_large_one_L298N.stl) | 190 × 214 × 3 | Plate for the one-L298N layout |
+| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/part_01_large_two_L298N.png" width="280" alt="CAD view of the two-L298N plate"> | [`part_01_large_two_L298N.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/part_01_large_two_L298N.stl) | 218 × 208 × 3 | Plate for the two-L298N layout |
 
 ### Parts to print
 
 | Preview | File | Mesh size (mm) | What it is |
 |---|---|---|---|
-| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/plate_one_L298N_top.png" width="220" alt="One-L298N plate layout"> | [`part_01_large_one_L298N.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/part_01_large_one_L298N.stl) | 190 × 214 × 3 | Plate for the one-L298N layout |
-| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/plate_two_L298N_top.png" width="220" alt="Two-L298N plate layout"> | [`part_01_large_two_L298N.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/part_01_large_two_L298N.stl) | 218 × 208 × 3 | Plate for the two-L298N layout |
 | <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/pump_holder1.png" width="220" alt="CAD view of pump holder 1"> | [`pump_holder1.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/pump_holder1.stl) | 46.2 × 45 × 48 | Pump holder |
 | <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/pump_holder2.png" width="220" alt="CAD view of pump holder 2"> | [`pump_holder2.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/pump_holder2.stl) | 46.2 × 45 × 48 | Pump holder. Same bounding box as `pump_holder1.stl`. The meshes are not the same file. |
 | <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/valve_bracket.png" width="220" alt="CAD view of the valve bracket"> | [`valve_bracket.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/valve_bracket.stl) | 45 × 12 × 17.5 | Valve bracket. [`part_03_valve_bracket_1.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/part_03_valve_bracket_1.stl) is the same mesh. |

@@ -27,6 +27,8 @@ to the product page for authoritative specs.
 | `gl45-bottle/gl45-bottle.jpg` | Example GL45 lab reagent bottle, DURAN 250 mL with a GL45 cap | Downloaded from [https://commons.wikimedia.org/wiki/File:DURAN%C2%AE_laboratory_bottle_250ml.jpg](https://commons.wikimedia.org/wiki/File:DURAN%C2%AE_laboratory_bottle_250ml.jpg) by Lucasbosch, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). An example only. Any GL45 bottle is fine. |
 | `panel/panel-annotated.pdf` | Annotated photo of the flat 3D-printed panel | Copied from `BuildYourOwn/RheoBoardOTS/cad/concept/panel-annotated.pdf`. Not fetched. |
 | `panel/panel-annotated.jpg` | Same annotated panel photo, as a JPEG | Exported from that one-page PDF (embedded photo, 480×510) so the picture can be shown on a page. Not a new photograph. |
+| `cad/ots/part_01_large_one_L298N.png` | CAD view of the one-L298N plate to print | Rendered from `part_01_large_one_L298N.stl`. Mesh size 190 × 214 × 3 mm. Not a photograph. |
+| `cad/ots/part_01_large_two_L298N.png` | CAD view of the two-L298N plate to print | Rendered from `part_01_large_two_L298N.stl`. Mesh size 218 × 208 × 3 mm. Not a photograph. |
 | `cad/ots/plate_one_L298N_top.png` | One-L298N layout drawing | Copied from `BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/plate_one_L298N_top.png`. The drawing says 190 × 214 × 3 mm and that physical fit is unverified. |
 | `cad/ots/plate_two_L298N_top.png` | Two-L298N layout drawing | Copied from `BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/plate_two_L298N_top.png`. The drawing says 218 × 208 × 3 mm and that physical fit is unverified. |
 | `cad/ots/pump_holder1.png` | CAD view of `pump_holder1.stl` | Rendered from that STL. Not a photograph. |
