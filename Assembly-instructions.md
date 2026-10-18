@@ -31,7 +31,7 @@ Leave the adapter unplugged from the wall until [Step 05](#step-05-check-power-a
 
 ## Step 01: Mount the components
 
-Use two copies of `pump_holder.STEP`.
+Use two printed pump holders.
 
 <!-- VISUAL: panel-layout -->
 

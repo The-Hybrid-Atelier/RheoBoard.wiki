@@ -1,51 +1,30 @@
 ## Print these
 
-Download and print these parts before [Assembly instructions](Assembly-instructions). Panel sizes and likely roles are listed below. The sensing tube is listed below. The files are in `BuildYourOwn/cad/`.
+[`RheoBoardOTS_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD) is the CAD design for RheoBoardOTS. [`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup) is the CAD design for the sensing setup, using a GL45 bottle and a tube. A slicer opens the STL files. Concept visuals are in [`concept`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/concept). The earlier panel STEP files and the portable-holder CAD files are not in this repository. [Assembly instructions](Assembly-instructions) are next.
+
+STL files: [`ESP32_ThingPlus_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/ESP32_ThingPlus_tray.stl), [`L298N_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/L298N_tray.stl), [`MicroPressure_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/MicroPressure_tray.stl), [`PCA9685_ServoDriver_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/PCA9685_ServoDriver_tray.stl), [`part_01_large_one_L298N.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/part_01_large_one_L298N.stl), [`part_01_large_two_L298N.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/part_01_large_two_L298N.stl), [`part_03_valve_bracket_1.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/part_03_valve_bracket_1.stl), [`pump_holder1.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/pump_holder1.stl), [`pump_holder2.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/pump_holder2.stl), and [`valve_bracket.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/valve_bracket.stl).
+
+Plate drawings: [`plate_one_L298N_top.png`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/plate_one_L298N_top.png) and [`plate_two_L298N_top.png`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/plate_two_L298N_top.png). Copy count, orientation, supports, and material are not stated.
 
 ### Panel
 
-Print `base_panel.STEP`, two copies of `pump_holder.STEP`, and `valve_bracket.STEP` in PLA on a 3D printer. A slicer opens the STEP files directly. There are no STL or slicer project files for these parts yet. Those panel files were set up on a Bambu Lab printer with that printer's normal profile. Files are in [`part`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser/part).
+The earlier panel STEP files are not in this repository. The pictures below are the annotated panel and the lid-off concept drawing.
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/panel/panel-annotated.jpg" width="480" alt="3D-printed panel">
 
-| Preview | File | Approx. size (mm) | Likely role |
-|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/base_panel.jpg" width="160" alt="Base panel"> | [`base_panel.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/base_panel.STEP) | 170 × 170 × 4 | Base panel, with 4 mm holes |
-| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/pump_holder.jpg" width="160" alt="Pump holder"> | [`pump_holder.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/pump_holder.STEP) | 42.5 × 45 × 81 | Pump holder for one pump. Print two. |
-| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/valve_bracket.jpg" width="160" alt="Valve bracket"> | [`valve_bracket.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/valve_bracket.STEP) | 45 × 12 × 15 | Small bracket, likely for the valve |
-
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/panel/assembly-open.jpg" width="560" alt="Assembly with the lid off">
 
-[`Concept_v2.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/Concept_v2.STEP)
-is the full assembly, including the purchased components.
+### Sensing setup
 
-### Sensing tube
+[`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup) is the CAD design for the sensing setup. It uses a GL45 bottle and a tube.
 
-Use the tube for sensing. Import at 100% scale. STL dimensions are in millimetres.
+- [`cap_non.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/Sensing%20Setup/cap_non.stl) and [`cap_easier_thread_fit.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/Sensing%20Setup/cap_easier_thread_fit.stl) are caps.
+- [`tube_100mm.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/Sensing%20Setup/tube_100mm.stl) and [`tube_100mm_barbed.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/Sensing%20Setup/tube_100mm_barbed.stl) are tubes.
+- [`hose_connector_3mm_tubing.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/Sensing%20Setup/hose_connector_3mm_tubing.stl) is a hose connector for 3 mm tubing.
 
-| Preview | File | Approx. size | What it is |
-|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/sensing_tube.jpg" width="160" alt="Sensing tube"> | [`sensing_tube.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.stl) | 12 mm diameter × 113.2 mm tall | Hanging sensing tube with an internal flow passage and a male luer-lock. Editable source: [`sensing_tube.scad`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/sensing_tube.scad). An optional FTLLB220-6005 fitting can mate with that luer. The assembly steps do not require the fitting. |
-| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/connector_small.jpg" width="160" alt="Small connector"> | [`connector_small.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/connector/connector_small.stl) | 6.35 × 7.33 × 15.54 mm | Optional. The assembly steps do not require it. |
-
-> **Print settings to add:** Orientation and supports for `base_panel.STEP`, `pump_holder.STEP`, `valve_bracket.STEP`, and `sensing_tube.stl`. Copy count for `base_panel.STEP`, `valve_bracket.STEP`, and `sensing_tube.stl`. Material for `sensing_tube.stl`.
-
-**Actions:**
-
-1. Print `base_panel.STEP`, two copies of `pump_holder.STEP`, and `valve_bracket.STEP` in PLA.
-2. Print `sensing_tube.stl`.
-3. Check the thread, luer, tubing, and airflow before use.
-
-**Check:**
-
-- [ ] `base_panel.STEP`, two copies of `pump_holder.STEP`, and `valve_bracket.STEP` are printed in PLA
-- [ ] `sensing_tube.stl` is printed
+Copy count, orientation, supports, and material are not stated. [Assembly instructions](Assembly-instructions) do not include a sample-measurement procedure.
 
 <a id="probe"></a>
-
-### Probe
-
-The GL45 probe is still being designed. Its files are not available. [Assembly instructions](Assembly-instructions) do not use it, and they do not include a sample-measurement procedure.
 
 ## Notice
 

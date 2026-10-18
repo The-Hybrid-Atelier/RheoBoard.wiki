@@ -25,27 +25,27 @@ to the product page for authoritative specs.
 | `micro-usb-cable/micro-usb-cable.jpg` | SparkFun USB Micro-B Cable, 6 foot (CAB-10215) | Downloaded from [https://www.sparkfun.com/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/1/0/10215-01.jpg](https://www.sparkfun.com/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/1/0/10215-01.jpg), the product image on [https://www.sparkfun.com/usb-micro-b-cable-6-foot.html](https://www.sparkfun.com/usb-micro-b-cable-6-foot.html) |
 | `ftllb220-6005/ftllb220-6005.jpg` | Value Plastics FTLLB220-6005 female luer-thread panel-mount fitting | Saved from the manufacturer drawing [https://fluid-components.nordsonmedical.com/files/partcontent/part-images/fluid-components/FTLLB220-6005.png](https://fluid-components.nordsonmedical.com/files/partcontent/part-images/fluid-components/FTLLB220-6005.png) on [https://fluid-components.nordsonmedical.com/shop/fluid-components/Luer%20Fitting/FTLLB220-6005](https://fluid-components.nordsonmedical.com/shop/fluid-components/Luer%20Fitting/FTLLB220-6005) |
 | `gl45-bottle/gl45-bottle.jpg` | Example GL45 lab reagent bottle, DURAN 250 mL with a GL45 cap | Downloaded from [https://commons.wikimedia.org/wiki/File:DURAN%C2%AE_laboratory_bottle_250ml.jpg](https://commons.wikimedia.org/wiki/File:DURAN%C2%AE_laboratory_bottle_250ml.jpg) by Lucasbosch, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). An example only. Any GL45 bottle is fine. |
-| `panel/panel-annotated.pdf` | Annotated photo of the flat 3D-printed panel | Copied from `BuildYourOwn/cad/encloser/panel-annotated.pdf`. Not fetched. |
+| `panel/panel-annotated.pdf` | Annotated photo of the flat 3D-printed panel | Copied from `BuildYourOwn/RheoBoardOTS/cad/concept/panel-annotated.pdf`. Not fetched. |
 | `panel/panel-annotated.jpg` | Same annotated panel photo, as a JPEG | Exported from that one-page PDF (embedded photo, 480×510) so the picture can be shown on a page. Not a new photograph. |
-| `cad/base_panel.jpg` | Shaded view of the base panel | Rendered from `BuildYourOwn/cad/encloser/part/base_panel.STEP`. Not a photograph. |
-| `cad/pump_holder.jpg` | Shaded view of the pump holder | Rendered from `BuildYourOwn/cad/encloser/part/pump_holder.STEP`. Not a photograph. |
-| `cad/valve_bracket.jpg` | Shaded view of the valve bracket | Rendered from `BuildYourOwn/cad/encloser/part/valve_bracket.STEP`. Not a photograph. |
-| `cad/sensing_tube.jpg` | Shaded view of the sensing tube | Rendered from `BuildYourOwn/cad/connector/sensing_tube.stl`. Not a photograph. |
-| `cad/connector_small.jpg` | Shaded view of the small connector | Rendered from `BuildYourOwn/cad/connector/connector_small.stl`. Not a photograph. |
-| `panel/assembly-open.jpg` | Drawing of the assembly with the lid off | Copied from `BuildYourOwn/cad/encloser/assembly-open.jpg`. Supplied drawing, cropped to the box. Not a photograph. |
-| `panel/encloser_pic1.jpg` | CAD view stored beside the panel print files | Copied from `BuildYourOwn/cad/encloser/encloser_pic1.jpg` and resaved as JPEG. That source file is PNG data with a `.jpg` name. Not fetched. |
-| `panel/encloser_pic2.jpg` | CAD view stored beside the panel print files | Copied from `BuildYourOwn/cad/encloser/encloser_pic2.jpg` and resaved as JPEG. That source file is PNG data with a `.jpg` name. Not fetched. |
-| `panel/encloser_pic3.jpg` | CAD view stored beside the panel print files | Copied from `BuildYourOwn/cad/encloser/encloser_pic3.jpg` and resaved as JPEG. That source file is PNG data with a `.jpg` name. Not fetched. |
+| `cad/base_panel.jpg` | Shaded view of the base panel | Rendered from the former `base_panel.STEP`. That STEP file is not in the repository. Not a photograph. |
+| `cad/pump_holder.jpg` | Shaded view of the pump holder | Rendered from the former `pump_holder.STEP`. That STEP file is not in the repository. Not a photograph. |
+| `cad/valve_bracket.jpg` | Shaded view of the valve bracket | Rendered from the former `valve_bracket.STEP`. That STEP file is not in the repository. Not a photograph. |
+| `cad/sensing_tube.jpg` | Shaded view of the sensing tube | Rendered from the former `sensing_tube.stl`. That file is not in the repository. Not a photograph. |
+| `cad/connector_small.jpg` | Shaded view of the small connector | Rendered from the former `connector_small.stl`. That file is not in the repository. Not a photograph. |
+| `panel/assembly-open.jpg` | Drawing of the assembly with the lid off | Copied from `BuildYourOwn/RheoBoardOTS/cad/concept/assembly-open.jpg`. Supplied drawing, cropped to the box. Not a photograph. |
+| `panel/encloser_pic1.jpg` | Enclosure concept view | Copied from `BuildYourOwn/RheoBoardOTS/cad/concept/encloser_pic1.jpg` and resaved as JPEG. That source file is PNG data with a `.jpg` name. Not fetched. |
+| `panel/encloser_pic2.jpg` | Enclosure concept view | Copied from `BuildYourOwn/RheoBoardOTS/cad/concept/encloser_pic2.jpg` and resaved as JPEG. That source file is PNG data with a `.jpg` name. Not fetched. |
+| `panel/encloser_pic3.jpg` | Enclosure concept view | Copied from `BuildYourOwn/RheoBoardOTS/cad/concept/encloser_pic3.jpg` and resaved as JPEG. That source file is PNG data with a `.jpg` name. Not fetched. |
 | `teaser/teaser.jpg` | Assembled bench prototype used as the project hero image | Copied from `BuildYourOwn/images/teaser.jpg`. User-provided project photo. |
 | `panel/diy-annotated.jpg` | Annotated photo of the RheoBoardOTS - DIY panel, with callouts | Rendered from the one-page PDF supplied for the wiki RheoBoardOTS page. The photo and the callout labels are in that PDF. Not a new photograph. |
 | `portable/portable-concept.jpg` | Packaging concept titled "Compact stack + cable routing" | Copied from the supplied concept image. Packaging concept only. The picture says board, battery, and connector dimensions must be measured. |
-| `portable/thing_plus_tray.png` | CAD view of `thing_plus_tray.stp` | Rendered from `BuildYourOwn/cad/portable_holder/thing_plus_tray.stp`. Tray for the SparkFun ESP32 Thing Plus (micro-USB). Not a photograph. |
-| `portable/micropressure_tray.png` | CAD view of `micropressure_tray.stp` | Rendered from `BuildYourOwn/cad/portable_holder/micropressure_tray.stp`. Tray for the SparkFun Qwiic MicroPressure sensor. Not a photograph. |
-| `portable/battery_tray.png` | CAD view of `battery_tray.stp` | Rendered from `BuildYourOwn/cad/portable_holder/battery_tray.stp`. Tray for the SparkFun Lithium Ion Battery 1500 mAh (PRT-26059). Not a photograph. |
+| `portable/thing_plus_tray.png` | CAD view of the former ESP32 Thing Plus tray | Rendered from the former `thing_plus_tray.stp`. That file is not in the repository. Not a photograph. |
+| `portable/micropressure_tray.png` | CAD view of the former Qwiic MicroPressure tray | Rendered from the former `micropressure_tray.stp`. That file is not in the repository. Not a photograph. |
+| `portable/battery_tray.png` | CAD view of the former battery tray | Rendered from the former `battery_tray.stp`. That file is not in the repository. Not a photograph. |
 | `home-versions.png` | Four-panel Home figure | Composite of existing pictures, not a new illustration. (a) `panel/diy-annotated.jpg`. (b) `panel/encloser_pic2.jpg`, the open gray box. It is not the current flat-panel print. (c) Submitted Rheoboard V1 placement `RheoBoard_PCB/RheoBoard_v1.05/Archive_v1_outputs/8815214A_Y73_SMT026093063736_top.png`, with the black order-number banner cropped off. Not a v1.05 qualification. (d) Pipette-only crop from the supplied reference figure, because `portable/portable-concept.jpg` is the wide multi-view sheet. |
 
 ## Notes
 
-- Originals in `BuildYourOwn/images/` and `BuildYourOwn/cad/encloser/` are left in place.
+- Originals in `BuildYourOwn/RheoBoardOTS/images/` and `BuildYourOwn/RheoBoardOTS/cad/concept/` are left in place.
 - If a part is substituted, replace the photo here and update the Parts to buy page.
-- No photo is stored here for the GL45 two-port cap or the tube that connects to that cap. Those print files are not in the repository. The GL45 bottle photo is an example of the recommended sample container, not one of those printed parts.
+- The sensing setup CAD, using a GL45 bottle and a tube, is in `Sensing Setup/`. This image folder does not include a photo of those printed parts. The GL45 bottle photo is an example of the bottle, not one of those printed parts.

@@ -1,4 +1,4 @@
-The current DIY hardware is the flat 3D-printed panel.
+The current DIY hardware is the flat 3D-printed panel. The CAD design is [`RheoBoardOTS_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD). The sensing setup CAD, using a GL45 bottle and a tube, is [`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup).
 
 RheoBoardOTS - DIY uses two air pumps, one valve, an ESP32 with BLE, and a Qwiic MicroPressure sensor. On command, it runs a REP ([What is REP?](What-is-REP)) and streams the pressure trace.
 

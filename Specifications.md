@@ -14,12 +14,11 @@ Basic soldering is not required if the boards already have headers and the actua
 
 From [Parts to 3D print](Parts-to-3D-print):
 
-- Material: PLA, printed on a Bambu Lab printer with the normal profile
-- Parts: [`base_panel.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/base_panel.STEP), about 170 × 170 × 4 mm with 4 mm holes; [`pump_holder.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/pump_holder.STEP), about 42.5 × 45 × 81 mm; and [`valve_bracket.STEP`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/cad/encloser/part/valve_bracket.STEP), the small bracket (sizes approximate, from the STEP geometry).
-- Placement is the annotated panel photo. <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/panel/panel-annotated.jpg" width="480" alt="3D-printed panel"> The annotated panel file in the repository is `BuildYourOwn/cad/encloser/panel-annotated.pdf`. The readable labels are in Step 01 of the [assembly instructions](Assembly-instructions).
+- The CAD design for RheoBoardOTS is [`RheoBoardOTS_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD). The sensing setup CAD, using a GL45 bottle and a tube, is [`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup). Concept visuals are in [`concept`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/concept).
+- Recorded sizes, from the former STEP geometry: base panel about 170 × 170 × 4 mm with 4 mm holes; pump holder about 42.5 × 45 × 81 mm; valve bracket about 45 × 12 × 15 mm.
+- Placement is the annotated panel photo. <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/panel/panel-annotated.jpg" width="480" alt="3D-printed panel"> The annotated panel file in the repository is `BuildYourOwn/RheoBoardOTS/cad/concept/panel-annotated.pdf`. The readable labels are in Step 01 of the [assembly instructions](Assembly-instructions).
 
-Fasteners are 4 mm zip ties. A count is not stated. The files stay in
-[`encloser`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/cad/encloser).
+Fasteners are 4 mm zip ties. A count is not stated.
 
 Component sizes, from the bill of materials and the component datasheets:
 
