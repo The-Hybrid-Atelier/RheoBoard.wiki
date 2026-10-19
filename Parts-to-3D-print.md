@@ -1,3 +1,9 @@
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/panel/panel-annotated.jpg" width="480" alt="Annotated photo of the RheoBoardOTS panel">
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/panel/assembly-open.jpg" width="560" alt="Drawing of the enclosure with the lid off">
+
+The annotated photo is the RheoBoardOTS panel. The drawing shows the enclosure with the lid off.
+
 ## Print these
 
 [`RheoBoardOTS_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD) is the CAD design for RheoBoardOTS. It has layout drawings, plates to print, the other parts to print, and a tray for each electronics board. [`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup) is the CAD design for the sensing setup, using a GL45 bottle and a tube. A slicer opens the STL files. Copy count, orientation, supports, and material are not stated.
@@ -66,14 +72,6 @@ The printed cap and tube on a GL45 bottle. On the left, the tube passes through 
 Earlier Inventor STEP files are in [`oldver`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup/oldver): [`nap.stp`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/Sensing%20Setup/oldver/nap.stp) and [`lap.stp`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/Sensing%20Setup/oldver/lap.stp). `lap.stp` includes the `nap` part and `part7ver2`. They are not the current print files.
 
 <a id="probe"></a>
-
-### Current panel
-
-The annotated photo is the current RheoBoardOTS panel. The drawing shows that panel's enclosure with the lid off.
-
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/panel/panel-annotated.jpg" width="480" alt="Annotated photo of the current RheoBoardOTS panel">
-
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/panel/assembly-open.jpg" width="560" alt="Drawing of the enclosure with the lid off">
 
 ## Notice
 
