@@ -39,6 +39,8 @@ to the product page for authoritative specs.
 | `cad/ots/L298N_tray.png` | CAD view of the L298N tray | Rendered from `L298N_tray.stl`. Not a photograph. |
 | `cad/ots/MicroPressure_tray.png` | CAD view of the MicroPressure tray | Rendered from `MicroPressure_tray.stl`. Not a photograph. |
 | `cad/ots/PCA9685_ServoDriver_tray.png` | CAD view of the PCA9685 tray | Rendered from `PCA9685_ServoDriver_tray.stl`. Not a photograph. |
+| `sensing/gl45-cap-tube-side.jpg` | Printed GL45 cap and tube on a GL45 bottle | Photo supplied for the sensing setup. The tube passes through the cap and hangs in the bottle. The bottle is not a printed part. |
+| `sensing/gl45-cap-tube-top.jpg` | Top of the printed GL45 cap | Photo supplied for the sensing setup. One hole is threaded. The other fitting is the tube. |
 | `cad/sensing/cap_easier_thread_fit.png` | CAD view of `cap_easier_thread_fit.stl` | Rendered from that STL in `Sensing Setup/`. Not a photograph. |
 | `cad/sensing/tube_100mm.png` | CAD view of `tube_100mm.stl` | Rendered from that STL in `Sensing Setup/`. Not a photograph. |
 | `cad/sensing/hose_connector_3mm_tubing.png` | CAD view of `hose_connector_3mm_tubing.stl` | Rendered from that STL in `Sensing Setup/`. Not a photograph. |

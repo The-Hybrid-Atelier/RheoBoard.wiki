@@ -49,7 +49,15 @@ On each tray, one side of the mesh bounding box is 5 mm. These pictures are CAD 
 
 ### Sensing setup
 
-[`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup) is the CAD design for the sensing setup. It uses a GL45 bottle and a tube.
+This is the 3D-printed GL45 cap and the tube for that cap, used with a GL45 bottle. The bottle is not a printed part. The CAD is in [`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup).
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/sensing/gl45-cap-tube-side.jpg" width="480" alt="Printed purple GL45 cap and tube on a clear GL45 bottle">
+
+The printed cap and tube on a GL45 bottle. The tube passes through the cap and hangs in the bottle.
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/sensing/gl45-cap-tube-top.jpg" width="480" alt="Top of the printed GL45 cap, with a threaded hole and the tube fitting">
+
+Top of the cap. One hole is threaded. The other fitting is the tube.
 
 | Preview | File | Mesh size (mm) | What it is |
 |---|---|---|---|
