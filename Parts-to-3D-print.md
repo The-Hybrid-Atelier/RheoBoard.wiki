@@ -51,13 +51,9 @@ On each tray, one side of the mesh bounding box is 5 mm. These pictures are CAD 
 
 This is the 3D-printed GL45 cap and the tube for that cap, used with a GL45 bottle. The bottle is not a printed part. The CAD is in [`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup).
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/sensing/gl45-cap-tube-side.jpg" width="480" alt="Printed purple GL45 cap and tube on a clear GL45 bottle">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/sensing/gl45-cap-and-tube.jpg" width="720" alt="Printed GL45 cap and tube on a GL45 bottle, side view on the left and top view on the right">
 
-The printed cap and tube on a GL45 bottle. The tube passes through the cap and hangs in the bottle.
-
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/sensing/gl45-cap-tube-top.jpg" width="480" alt="Top of the printed GL45 cap, with a threaded hole and the tube fitting">
-
-Top of the cap. One hole is threaded. The other fitting is the tube.
+The printed cap and tube on a GL45 bottle. On the left, the tube passes through the cap and hangs in the bottle. On the right, the top of the cap has one threaded hole and the tube fitting.
 
 | Preview | File | Mesh size (mm) | What it is |
 |---|---|---|---|
