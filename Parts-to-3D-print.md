@@ -6,9 +6,9 @@
 
 This drawing places the pumps, the valve, the drivers, and the boards. The text on the drawing says the footprint model is from a handoff and that physical fit is unverified. The plate to print is in [Plates to print](#plates-to-print).
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/plate_one_L298N_top.png" width="720" alt="Top layout drawing of the one-L298N plate, 190 by 214 by 3 mm">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/plate_one_L298N_top.png" width="720" alt="Top layout drawing of the one-L298N plate, 190 by 215 by 3 mm">
 
-One L298N. The drawing labels this plate 190 × 214 × 3 mm.
+One L298N. The drawing labels this plate 190 × 215 × 3 mm. PWM / PCA9685 is on the left and the ESP32 is on the right. The drawing has 42 holes and says physical fit is unverified.
 
 ### Plates to print
 
@@ -16,7 +16,7 @@ Print this plate.
 
 | Preview | File | Mesh size (mm) | What it is |
 |---|---|---|---|
-| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/part_01_large_one_L298N.png" width="280" alt="CAD view of the one-L298N plate"> | [`part_01_large_one_L298N.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/part_01_large_one_L298N.stl) | 190 × 214 × 3 | Plate for the one-L298N layout |
+| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/part_01_large_one_L298N.png" width="280" alt="CAD view of the one-L298N plate"> | [`part_01_large_one_L298N.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/part_01_large_one_L298N.stl) | 190 × 215 × 3 | Plate for the one-L298N layout |
 
 ### Parts to print
 
