@@ -63,6 +63,8 @@ The printed cap and tube on a GL45 bottle. On the left, the tube passes through 
 
 [Assembly instructions](Assembly-instructions) do not include a sample-measurement procedure.
 
+Earlier Inventor STEP files are in [`oldver`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup/oldver): [`nap.stp`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/Sensing%20Setup/oldver/nap.stp) and [`lap.stp`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/Sensing%20Setup/oldver/lap.stp). `lap.stp` includes the `nap` part and `part7ver2`. They are not the current print files.
+
 <a id="probe"></a>
 
 ### Earlier concept
