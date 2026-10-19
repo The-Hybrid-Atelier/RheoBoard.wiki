@@ -67,13 +67,13 @@ Earlier Inventor STEP files are in [`oldver`](https://github.com/The-Hybrid-Atel
 
 <a id="probe"></a>
 
-### Earlier concept
+### Current panel
 
-The pictures below are the earlier enclosure concept, not the plates above.
+The annotated photo is the current RheoBoardOTS panel. The drawing shows that panel's enclosure with the lid off.
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/panel/panel-annotated.jpg" width="480" alt="Annotated photo of the earlier flat panel">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/panel/panel-annotated.jpg" width="480" alt="Annotated photo of the current RheoBoardOTS panel">
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/panel/assembly-open.jpg" width="560" alt="Earlier concept drawing with the lid off">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/panel/assembly-open.jpg" width="560" alt="Drawing of the enclosure with the lid off">
 
 ## Notice
 
