@@ -26,8 +26,6 @@ The same firmware and RheoData notes apply. USB uploads firmware to the SparkFun
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/rheoboard-pipette.jpg" width="480" alt="Current RheoBoardPipette on a Socorex pipette">
 
-This is the current RheoBoardPipette.
-
-The CAD is in [`RheoBoardPipette_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardPipette/RheoBoardPipette_CAD). The trays are for the ESP32 Thing Plus, the SparkFun Qwiic Button, and the SparkFun Qwiic MicroPressure. The button and the MicroPressure use the same tray file, because the boards are the same size. The holder files are on [Portable parts to 3D print](Portable-parts-to-3D-print).
+This is the current RheoBoardPipette. Print files are on [Portable parts to 3D print](Portable-parts-to-3D-print).
 
 **Next:** [Portable parts to buy](Portable-parts-to-buy).
