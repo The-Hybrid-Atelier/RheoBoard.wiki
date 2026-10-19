@@ -49,7 +49,7 @@ On each tray, one side of the mesh bounding box is 5 mm. These pictures are CAD 
 
 ### Sensing setup
 
-This is the 3D-printed GL45 cap and the tube for that cap, used with a GL45 bottle. The bottle is not a printed part. The CAD is in [`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup).
+This is the 3D-printed GL45 cap and the tube for that cap, used with a GL45 bottle. The bottle is not a printed part. The CAD is in [`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup). The DURAN caps and connection systems catalog is kept there as [`DURAN_Caps_and_Connection_Systems.pdf`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/Sensing%20Setup/DURAN_Caps_and_Connection_Systems.pdf), a reference for the GL45 cap. That catalog stays under the publisher's terms.
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/sensing/gl45-cap-and-tube.jpg" width="720" alt="Printed GL45 cap and tube on a GL45 bottle, side view on the left and top view on the right">
 
