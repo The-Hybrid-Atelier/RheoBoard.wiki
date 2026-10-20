@@ -18,9 +18,9 @@
 - [BOM](BOM)
 - [PCB Design](PCB-Design)
 
-#### RheoBoardPipette - Portable
+#### RheoPipette - Portable
 
-- [RheoBoardPipette](RheoBoardPipette)
+- [RheoPipette](RheoPipette)
 - [Portable parts to buy](Portable-parts-to-buy)
 - [Portable parts to 3D print](Portable-parts-to-3D-print)
 

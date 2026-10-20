@@ -1,4 +1,4 @@
-Read this before connecting power, soldering, or running a pump. It covers RheoBoardOTS - DIY, RheoBoard_v1 - PCB, and RheoBoardPipette - Portable. RheoBoard is for teaching and research laboratories, not a medical or safety-critical device.
+Read this before connecting power, soldering, or running a pump. It covers RheoBoardOTS - DIY, RheoBoard_v1 - PCB, and RheoPipette - Portable. RheoBoard is for teaching and research laboratories, not a medical or safety-critical device.
 
 ## Marks
 

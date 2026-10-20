@@ -43,7 +43,7 @@ to the product page for authoritative specs.
 | `cad/sensing/cap_easier_thread_fit.png` | CAD view of `cap_easier_thread_fit.stl` | Rendered from that STL in `Sensing Setup/caps/`. Not a photograph. |
 | `cad/sensing/tube_100mm.png` | CAD view of `tube_100mm.stl` | Rendered from that STL in `Sensing Setup/tubes/`. Not a photograph. |
 | `cad/sensing/hose_connector_3mm_tubing.png` | CAD view of `hose_connector_3mm_tubing.stl` | Rendered from that STL in `Sensing Setup/tubes/`. Not a photograph. |
-| `cad/pipette/inline_pipette_sensor_prototype.png` | CAD view of the inline pipette adapter | Rendered from `BuildYourOwn/RheoBoardPipette/RheoBoardPipette_CAD/inline_pipette_sensor_prototype.stl`. Not a photograph. |
+| `cad/pipette/inline_pipette_sensor_prototype.png` | CAD view of the inline pipette adapter | Rendered from `BuildYourOwn/RheoPipette/RheoPipette_CAD/inline_pipette_sensor_prototype.stl`. Not a photograph. |
 | `cad/base_panel.jpg` | Shaded view of the base panel | Rendered from the former `base_panel.STEP`. That STEP file is not in the repository. Not a photograph. |
 | `cad/pump_holder.jpg` | Shaded view of the pump holder | Rendered from the former `pump_holder.STEP`. That STEP file is not in the repository. Not a photograph. |
 | `cad/valve_bracket.jpg` | Shaded view of the valve bracket | Rendered from the former `valve_bracket.STEP`. That STEP file is not in the repository. Not a photograph. |
@@ -55,11 +55,11 @@ to the product page for authoritative specs.
 | `panel/encloser_pic3.jpg` | Enclosure concept view | Copied from `BuildYourOwn/RheoBoardOTS/cad/concept/encloser_pic3.jpg` and resaved as JPEG. That source file is PNG data with a `.jpg` name. Not fetched. |
 | `teaser/teaser.jpg` | Assembled bench prototype used as the project hero image | Copied from `BuildYourOwn/images/teaser.jpg`. User-provided project photo. |
 | `panel/diy-annotated.jpg` | Annotated photo of the RheoBoardOTS - DIY panel, with callouts | Rendered from the one-page PDF supplied for the wiki RheoBoardOTS page. The photo and the callout labels are in that PDF. Not a new photograph. |
-| `portable/rheoboard-pipette.jpg` | Current RheoBoardPipette | Photo of a Socorex pipette with the inline adapter, Qwiic boards, clear tubing, and a disposable tip. Copied from `BuildYourOwn/RheoBoardPipette/rheoboard-pipette.jpg`. |
+| `portable/rheopipette.jpg` | Current RheoPipette | Photo of a Socorex pipette with the inline adapter, Qwiic boards, clear tubing, and a disposable tip. Copied from `BuildYourOwn/RheoPipette/rheopipette.jpg`. |
 | `portable/thing_plus_tray.png` | CAD view of the former ESP32 Thing Plus tray | Rendered from the former `thing_plus_tray.stp`. That file is not in the repository. Not a photograph. |
 | `portable/micropressure_tray.png` | CAD view of the former Qwiic MicroPressure tray | Rendered from the former `micropressure_tray.stp`. That file is not in the repository. Not a photograph. |
 | `portable/battery_tray.png` | CAD view of the former battery tray | Rendered from the former `battery_tray.stp`. That file is not in the repository. Not a photograph. |
-| `home-versions.png` | Four-panel Home figure | Composite of existing pictures, not a new illustration. (a) `panel/diy-annotated.jpg`. (b) `panel/encloser_pic2.jpg`, the open gray box. It is not the current flat-panel print. (c) Submitted Rheoboard V1 placement `RheoBoard_PCB/RheoBoard_v1.05/Archive_v1_outputs/8815214A_Y73_SMT026093063736_top.png`, with the black order-number banner cropped off. Not a v1.05 qualification. (d) Current RheoBoardPipette photo, cropped from `portable/rheoboard-pipette.jpg`. |
+| `home-versions.png` | Four-panel Home figure | Composite of existing pictures, not a new illustration. (a) `panel/diy-annotated.jpg`. (b) `panel/encloser_pic2.jpg`, the open gray box. It is not the current flat-panel print. (c) Submitted Rheoboard V1 placement `RheoBoard_PCB/RheoBoard_v1.05/Archive_v1_outputs/8815214A_Y73_SMT026093063736_top.png`, with the black order-number banner cropped off. Not a v1.05 qualification. (d) Current RheoPipette photo, cropped from `portable/rheopipette.jpg`. |
 
 ## Notes
 
