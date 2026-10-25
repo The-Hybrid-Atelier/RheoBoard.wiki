@@ -8,7 +8,7 @@ Open these in KiCad 10.
 |---|---|---|
 | v0.05 | [RheoBoard_Altium_Reimport.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v0.05-altium/RheoBoard_Altium_Reimport.kicad_pro) | KiCad import of Altium. Old version. |
 | v1 | [RheoBoard_v1.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1/RheoboardV1/RheoBoard_v1.kicad_pro) | Stable version. |
-| v1.05 | [RheoBoard_v1.05.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoboardV1/RheoBoard_v1.05.kicad_pro) | Newest version. |
+| v1.05 | [RheoBoard_v1.05.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_pro) | Newest version. |
 
 [IMPORT_REPORT.txt](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v0.05-altium/IMPORT_REPORT.txt) records the v0.05 Altium import.
 
@@ -28,46 +28,58 @@ Block diagram. This is the system drawing, separate from the schematic.
 
 ## Schematic
 
-The v1 project has no child sheets. These five files are the standalone block drawings.
+The pictures below are cropped from the current v1.05 sheet, [RheoBoard_v1.05.kicad_sch](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_sch). That project has one sheet. The v1 folder still has older standalone drawings. Those are not the pictures on this page.
 
 ### Power
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v1-sch-power.png" width="900" alt="RheoBoard v1 power bucks">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-power.png" width="900" alt="v1.05 power bucks, 4.5 V, 6 V, and 3.3 V">
 
-`1_Power.kicad_sch`. The three bucks are labeled BUCK 12V - 4V5, BUCK 12V - 6V, and BUCK 12V - 3V3.
+`1_Power`. The three bucks are labeled BUCK 12V - 4V5, BUCK 12V - 6V, and BUCK 12V - 3V3. J2, the PJ-082BH jack, is the 12 V input on this block.
 
-### I2C controllers
+### Input protection
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v1-sch-mcu.png" width="900" alt="RheoBoard v1 I2C controllers with U4 and U7">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-input.png" width="640" alt="v1.05 input protection around U12">
 
-`2_MCU.kicad_sch`. U4, the TCA9534, and U7, the PCA9685, are the I2C controllers on that sheet.
+`Input Protection`. U12 is the TPS259472ARPWR on VIN_RAW. The note on the sheet says regulated 12 V only, a 13.8 V clamp, about 2 A current limit, and about 18 ms soft start.
+
+### Pump and valve drivers
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-drivers.png" width="900" alt="v1.05 pump drivers on 4.5 V and valve drivers on 6 V">
+
+`2_Pump / Valve Drivers`. Two pump channels run from +4V5. Two valve channels run from +6V.
+
+### Peripheral
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-peripheral.png" width="900" alt="v1.05 PCA9685, button header, and Qwiic connectors">
+
+`3_PERIPHERAL`. U7, the PCA9685, is on this block with J19 and the Qwiic connectors J9, J1, J12, and J17.
 
 Qwiic devices share the I2C connection with the sensor.
 
-The v1 board fits both U4 and U7. The v1.05 board leaves U4 off. On that board, U7, the PCA9685, drives the pumps and the valves.
+The v1 board fits both U4 and U7. The v1.05 sheet leaves U4 off. On that board, U7, the PCA9685, drives the pumps and the valves.
 
 | Board | U4 | U7 |
 |---|---|---|
 | v1 | TCA9534APWR | PCA9685 |
 | v1.05 | Left off | PCA9685 |
 
-### Peripheral
+### Qwiic master interface
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v1-sch-peripheral.png" width="900" alt="RheoBoard v1 pumps and valves">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-qwiic.png" width="900" alt="v1.05 Qwiic master interface, U13">
 
-`3_PERIPHERAL.kicad_sch`. The two pumps and the two valves.
+`Qwiic Master Interface`. U13 is the TCA9517ADGKR between the onboard 3.3 V bus and the host bus from the ESP32 Thing Plus.
+
+### Switch inputs
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-switch.png" width="720" alt="v1.05 switch inputs SW1 through SW4">
+
+`4_Switch Inputs`. SW1 through SW4 are the valve and pump inputs.
 
 ### Pressure sensor
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v1-sch-mprls.png" width="900" alt="RheoBoard v1 MPRLS pressure sensor">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-mprls.png" width="640" alt="v1.05 MPRLS pressure sensor U5">
 
-`4_MPRLS0025PA00001A.kicad_sch`. U5 is the MPRLS pressure sensor.
-
-### Valve switch
-
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v1-sch-switch.png" width="900" alt="RheoBoard v1 valve and pump input switches">
-
-`5_Switch TCA9534.kicad_sch`. The valve and pump inputs.
+`5_Pressure Sensor`. U5 is the MPRLS pressure sensor.
 
 ## Power
 
@@ -78,7 +90,7 @@ The v1 board fits both U4 and U7. The v1.05 board leaves U4 off. On that board, 
 | +6V | Valve rail. |
 | +3V3 | Logic rail on the schematic. |
 
-On the v1 sheet, +4V5, +6V, and +3V3 are the blocks labeled BUCK 12V - 4V5, BUCK 12V - 6V, and BUCK 12V - 3V3.
+On the v1.05 sheet, +4V5, +6V, and +3V3 are the blocks labeled BUCK 12V - 4V5, BUCK 12V - 6V, and BUCK 12V - 3V3.
 
 ## Connectors
 
@@ -99,9 +111,9 @@ The saved v1 and v1.05 boards do not include a J18 service header.
 | Version | Project | Root schematic | Board |
 |---|---|---|---|
 | v1 | [RheoBoard_v1.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1/RheoboardV1/RheoBoard_v1.kicad_pro) | [RheoBoard_v1.kicad_sch](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1/RheoboardV1/RheoBoard_v1.kicad_sch) | [RheoBoard_v1.kicad_pcb](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1/RheoboardV1/RheoBoard_v1.kicad_pcb) |
-| v1.05 | [RheoBoard_v1.05.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoboardV1/RheoBoard_v1.05.kicad_pro) | [RheoBoard_v1.05.kicad_sch](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoboardV1/RheoBoard_v1.05.kicad_sch) | [RheoBoard_v1.05.kicad_pcb](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoboardV1/RheoBoard_v1.05.kicad_pcb) |
+| v1.05 | [RheoBoard_v1.05.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_pro) | [RheoBoard_v1.05.kicad_sch](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_sch) | [RheoBoard_v1.05.kicad_pcb](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_pcb) |
 
-The other `.kicad_sch` files in each `RheoboardV1` folder are not hierarchical sheets of the project.
+The other `.kicad_sch` files in the v1 `RheoboardV1` folder are not hierarchical sheets of that project. v1.05 has only `RheoBoard_v1.05.kicad_sch`.
 
 | File | What it is |
 |---|---|
