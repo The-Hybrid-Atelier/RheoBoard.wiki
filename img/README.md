@@ -59,7 +59,7 @@ to the product page for authoritative specs.
 | `portable/thing_plus_tray.png` | CAD view of the former ESP32 Thing Plus tray | Rendered from the former `thing_plus_tray.stp`. That file is not in the repository. Not a photograph. |
 | `portable/micropressure_tray.png` | CAD view of the former Qwiic MicroPressure tray | Rendered from the former `micropressure_tray.stp`. That file is not in the repository. Not a photograph. |
 | `portable/battery_tray.png` | CAD view of the former battery tray | Rendered from the former `battery_tray.stp`. That file is not in the repository. Not a photograph. |
-| `home-versions.png` | Four-panel Home figure | Composite of existing pictures, not a new illustration. (a) `panel/diy-annotated.jpg`. (b) `panel/encloser_pic2.jpg`, the open gray box. It is not the current flat-panel print. (c) Submitted Rheoboard V1 placement `RheoBoard_PCB/RheoBoard_v1.05/Archive_v1_outputs/8815214A_Y73_SMT026093063736_top.png`, with the black order-number banner cropped off. Not a v1.05 qualification. (d) Current RheoPipette photo, cropped from `portable/rheopipette.jpg`. |
+| `home-versions.png` | Four-panel Home figure | (a) `panel/diy-annotated.jpg`. (b) `panel/encloser_pic2.jpg`, the open gray box. It is not the current flat-panel print. (c) Current v1.05 board, rendered from `RheoBoard_v1.05.kicad_pcb`. The silkscreen reads RheoBoard v1.05. (d) Current RheoPipette photo, cropped from `portable/rheopipette.jpg`. |
 
 ## Notes
 
