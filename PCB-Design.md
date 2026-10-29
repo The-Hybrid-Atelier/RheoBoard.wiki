@@ -26,25 +26,25 @@ These blocks are exported directly from the RheoBoard v1.05 KiCad schematic, inc
 
 ### Power
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-power-6210d34e.png" width="900" alt="Current v1.05 power rails: 4.5 V, 5.4 V, and 3.3 V">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-power-5de8b1fd.png" width="900" alt="Current v1.05 power rails: 4.5 V, 5.4 V, and 3.3 V">
 
 `1_Power`. The current rails are +4V5 for pumps, +5V4 for valves, and +3V3 for logic. The valve divider uses R60 = 240 kΩ and R74 = 30 kΩ, for a nominal 5.4 V output. J2, the PJ-082BH jack, is the 12 V input.
 
 ### Input protection
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-input-6210d34e.png" width="640" alt="v1.05 input protection around U12">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-input-5de8b1fd.png" width="640" alt="v1.05 input protection around U12">
 
 `Input Protection`. U12 is the TPS259472ARPWR on VIN_RAW. The note on the sheet says regulated 12 V only, a 13.8 V clamp, about 2 A current limit, and about 18 ms soft start.
 
 ### Pump and valve drivers
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-drivers-6210d34e.png" width="900" alt="Current v1.05 pump drivers on 4.5 V and valve drivers on 5.4 V">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-drivers-5de8b1fd.png" width="900" alt="Current v1.05 pump drivers on 4.5 V and valve drivers on 5.4 V">
 
 `2_Pump / Valve Drivers`. Two pump channels run from +4V5. Two valve channels run from +5V4 (nominal 5.4 V).
 
 ### Peripheral
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-peripheral-6210d34e.png" width="900" alt="v1.05 PCA9685, button header, and Qwiic connectors">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-peripheral-5de8b1fd.png" width="900" alt="v1.05 PCA9685, button header, and Qwiic connectors">
 
 `3_PERIPHERAL`. U7, the PCA9685, is on this block with J19 and the Qwiic connectors J9, J1, J12, and J17.
 
@@ -59,21 +59,21 @@ The v1 board fits both U4 and U7. The v1.05 sheet removes U4. On that board, U7,
 
 ### Qwiic master interface
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-qwiic-6210d34e.png" width="900" alt="v1.05 Qwiic master interface, U13">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-qwiic-5de8b1fd.png" width="900" alt="v1.05 Qwiic master interface, U13">
 
 `Qwiic Master Interface`. U13 is the TCA9517ADGKR between the onboard 3.3 V bus and the host bus from the ESP32 Thing Plus.
 
 ### Switch inputs
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-switch-6210d34e.png" width="720" alt="v1.05 switch inputs SW1 through SW4">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-switch-5de8b1fd.png" width="720" alt="v1.05 switch inputs SW1 through SW4">
 
 `4_Switch Inputs`. SW1–SW4 pull the J19 signal inputs to GND when pressed. J19 pins 2–5 are VALVE1_IN, VALVE2_IN, PUMP1_IN, and PUMP2_IN, respectively. They are host GPIO inputs; their behavior depends on controller firmware, and they do not directly interrupt actuator power.
 
 ### Pressure sensor
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-mprls-6210d34e.png" width="640" alt="Current v1.05 MPRLS U5 with U14 reset supervisor and C70">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-mprls-5de8b1fd.png" width="640" alt="Current v1.05 MPRLS U5 with U14 reset supervisor and C70">
 
-`5_Pressure Sensor`. U5 is the MPRLS pressure sensor. The current design adds U14 (TLV803EA29DBZR) and C70 on +3V3; U14 drives U5 RES to hold the sensor in reset during supply startup. Startup, brownout recovery, and pressure performance still require bench verification.
+`5_Pressure Sensor`. U5 is the MPRLS pressure sensor. U14 (TLV803EA29DBZR) and C70 sit inside this block, above U5, on +3V3; U14 drives U5 RES to hold the sensor in reset during supply startup. Startup, brownout recovery, and pressure performance still require bench verification.
 
 ## Power
 
