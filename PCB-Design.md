@@ -12,11 +12,19 @@ Open these in KiCad 10.
 
 ## Overview
 
-Current v1.05 system overview. The diagram separates host and local I2C domains, shows PCA9685 pump/valve control and the 5.4 V valve rail, and includes the pressure-sensor reset supervisor and separate button GPIO wiring.
+Both diagrams show the RheoBoard system: an ESP32 controller, pressure sensing, Qwiic devices, pumps, valves, and power supplies. The original illustrated view is retained alongside the detailed v1.05 view.
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/custom-pcb-block-diagram.png" width="1000" alt="Current v1.05 system: host interface, local sensor bus, PCA9685 drivers, 5.4 V valve rail, sensor reset, and GPIO buttons">
+### Original illustrated overview
 
-The ESP32 is external to the PCB. J9 connects it to U13; J1/J12/J17 use the local sensor bus. The diagram omits individual driver components and ground wiring. [Editable diagram (SVG)](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/images/custom-pcb-block-diagram.svg).
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/custom-pcb-block-diagram.png" width="814" alt="Original RheoBoard system diagram with the ESP32 Thing Plus, pressure sensor, Qwiic devices, pumps, and valves">
+
+The original shows TCA9534 valve control and a 6 V valve rail. On v1.05, the PCA9685 controls both pumps and valves, and the valve rail is nominally 5.4 V. Use the diagram below and the current schematic for revision-specific connections.
+
+### v1.05 detailed overview
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/custom-pcb-block-diagram-v105.png" width="1000" alt="RheoBoard v1.05 system with PCA9685 pump and valve control, a 5.4 V valve rail, host interface, sensor reset, and GPIO buttons">
+
+The ESP32 is external to the PCB. J9 connects it to U13; J1/J12/J17 use the local sensor bus. The diagram omits individual driver components and ground wiring. [Editable v1.05 diagram (SVG)](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/images/custom-pcb-block-diagram-v105.svg).
 
 ## Schematic
 
