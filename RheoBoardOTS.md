@@ -1,4 +1,4 @@
-The current DIY hardware is the flat 3D-printed panel. The CAD design is [`RheoBoardOTS_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD): layout drawings, plates to print, the other parts to print, and a tray for each electronics board. The sensing setup CAD, using a GL45 bottle and a tube, is [`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup). Print files and previews are on [Parts to 3D print](Parts-to-3D-print).
+The current DIY hardware is the flat 3D-printed panel. The CAD design is [`RheoBoardOTS_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD): layout drawings, plates to print, the other parts to print, and a tray for each electronics board. The GL45 cap and tube are on [Sensing Setup](Sensing-Setup). Print files and previews for the panel are on [Parts to 3D print](Parts-to-3D-print).
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/plate_two_L298N_top.png" width="720" alt="Top layout drawing of the two-L298N plate">
 

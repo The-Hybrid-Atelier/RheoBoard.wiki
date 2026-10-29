@@ -26,4 +26,4 @@ RheoBoard uses two pumps and a switching valve to draw a sample into a tube and 
 
 *Bench with the probe, actuator, and sensor.*
 
-**Next:** [Build options](Build-options).
+**Next:** [Sensing Setup](Sensing-Setup).

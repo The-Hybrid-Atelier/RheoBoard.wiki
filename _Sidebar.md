@@ -3,6 +3,7 @@
 ### Start here
 
 - [What is REP?](What-is-REP)
+- [Sensing Setup](Sensing-Setup)
 - [Build options](Build-options)
 
 #### RheoBoardOTS - DIY
