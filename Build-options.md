@@ -16,7 +16,7 @@ This is a separate KiCad 10 board: schematic, layout, libraries, Gerbers, assemb
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/pcb-v105-schematic-and-board.png" width="1200" alt="v1.05 schematic on the left and v1.05 board on the right">
 
-Left is the schematic and right is the board in an October 25, 2026 v1.05 snapshot, before the valve-rail and reset-supervisor updates. See the [current schematic PDF](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/Drawings/RheoBoard_v1.05_schematic.pdf) and [current board drawing](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/Drawings/RheoBoard_v1.05_front_copper.pdf).
+Left is the current v1.05 schematic, including the 5.4 V valve rail and sensor-reset supervisor. Right is the current front-copper drawing. Images rendered October 29, 2026. See the [current schematic PDF](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/Drawings/RheoBoard_v1.05_schematic.pdf) and [current board drawing](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/Drawings/RheoBoard_v1.05_front_copper.pdf).
 
 **Next:** [BOM](BOM).
 

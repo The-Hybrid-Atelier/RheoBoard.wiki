@@ -12,25 +12,19 @@ Open these in KiCad 10.
 
 ## Overview
 
-Historical system block diagram. It predates the v1.05 control and valve-rail changes; use the current schematic and the descriptions below for this revision.
+Current v1.05 system overview. The diagram separates host and local I2C domains, shows PCA9685 pump/valve control and the 5.4 V valve rail, and includes the pressure-sensor reset supervisor and separate button GPIO wiring.
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/custom-pcb-block-diagram.png" width="576" alt="Custom PCB block diagram with the ESP32 Thing Plus">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/custom-pcb-block-diagram.png" width="1000" alt="Current v1.05 system: host interface, local sensor bus, PCA9685 drivers, 5.4 V valve rail, sensor reset, and GPIO buttons">
 
-- 12 V comes in at the top.
-- The ESP32 Thing Plus sits in the center.
-- The pressure sensor and Qwiic devices are on the left.
-- The valve rail is marked 6 V.
-- The pump rail is marked 4.5 V.
-- The drawing shows the TCA9534 with the valves and the PCA9685 with the pumps.
-- On the current v1.05 board, the PCA9685 drives both pumps and valves; the valve rail is +5V4 (nominal 5.4 V).
+The ESP32 is external to the PCB. J9 connects it to U13; J1/J12/J17 use the local sensor bus. The diagram omits individual driver components and ground wiring. [Editable diagram (SVG)](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/images/custom-pcb-block-diagram.svg).
 
 ## Schematic
 
-The pictures below are earlier v1.05 snapshots from October 25, 2026. They predate the October 27 valve-rail and sensor-reset changes. The descriptions below refer to the current design; use the [current schematic PDF](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/Drawings/RheoBoard_v1.05_schematic.pdf) or the editable sheet, [RheoBoard_v1.05.kicad_sch](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_sch). That project has one sheet. The v1 folder still has older standalone drawings. Those are not the pictures on this page.
+The pictures below were rendered from the current v1.05 drawing on October 29, 2026, including the 5.4 V valve rail and U14/C70 sensor reset. For the full sheet, use the [current schematic PDF](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/Drawings/RheoBoard_v1.05_schematic.pdf) or the editable sheet, [RheoBoard_v1.05.kicad_sch](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_sch). That project has one sheet. The v1 folder still has older standalone drawings. Those are not the pictures on this page.
 
 ### Power
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-power.png" width="900" alt="Earlier v1.05 power snapshot showing the former 6 V valve rail">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-power.png" width="900" alt="Current v1.05 power rails: 4.5 V, 5.4 V, and 3.3 V">
 
 `1_Power`. The current rails are +4V5 for pumps, +5V4 for valves, and +3V3 for logic. The valve divider uses R60 = 240 kΩ and R74 = 30 kΩ, for a nominal 5.4 V output. J2, the PJ-082BH jack, is the 12 V input.
 
@@ -42,7 +36,7 @@ The pictures below are earlier v1.05 snapshots from October 25, 2026. They preda
 
 ### Pump and valve drivers
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-drivers.png" width="900" alt="Earlier v1.05 driver snapshot showing the former 6 V valve rail">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-drivers.png" width="900" alt="Current v1.05 pump drivers on 4.5 V and valve drivers on 5.4 V">
 
 `2_Pump / Valve Drivers`. Two pump channels run from +4V5. Two valve channels run from +5V4 (nominal 5.4 V).
 
@@ -75,9 +69,9 @@ The v1 board fits both U4 and U7. The v1.05 sheet removes U4. On that board, U7,
 
 ### Pressure sensor
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-mprls.png" width="640" alt="v1.05 MPRLS pressure sensor U5">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-mprls.png" width="640" alt="Current v1.05 MPRLS U5 with U14 reset supervisor and C70">
 
-`5_Pressure Sensor`. U5 is the MPRLS pressure sensor. The current design adds U14 (TLV803EA29DBZR) and C70 on +3V3; U14 drives U5 RES to hold the sensor in reset during supply startup. The earlier picture does not include this supervisor. Startup, brownout recovery, and pressure performance still require bench verification.
+`5_Pressure Sensor`. U5 is the MPRLS pressure sensor. The current design adds U14 (TLV803EA29DBZR) and C70 on +3V3; U14 drives U5 RES to hold the sensor in reset during supply startup. Startup, brownout recovery, and pressure performance still require bench verification.
 
 ## Power
 
