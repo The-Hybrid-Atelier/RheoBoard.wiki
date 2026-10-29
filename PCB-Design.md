@@ -10,8 +10,6 @@ Open these in KiCad 10.
 | v1 | [RheoBoard_v1.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1/RheoboardV1/RheoBoard_v1.kicad_pro) | Stable version. |
 | v1.05 | [RheoBoard_v1.05.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_pro) | Newest version. |
 
-[IMPORT_REPORT.txt](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v0.05-altium/IMPORT_REPORT.txt) records the v0.05 Altium import.
-
 ## Overview
 
 Block diagram. This is the system drawing, separate from the schematic.
@@ -127,7 +125,7 @@ The other `.kicad_sch` files in the v1 `RheoboardV1` folder are not hierarchical
 
 - Symbol, footprint, and 3D libraries sit beside the v1 project in [Symbol](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1/Symbol), [Footprint](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1/Footprint), and [3D](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1/3D).
 - [RheoBoard_v1.05](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1.05) has those same three folders.
-- Both footprint libraries name the gate-driver footprint `DBV0006A_N.kicad_mod` ([v1](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1/Footprint/DBV0006A_N.kicad_mod), [v1.05](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Footprint/DBV0006A_N.kicad_mod)).
+- The earlier v1 footprint library includes [DBV0006A_N.kicad_mod](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1/Footprint/DBV0006A_N.kicad_mod). That file is not in the current v1.05 footprint library.
 
 ## Outline and fabrication
 
@@ -138,7 +136,7 @@ The other `.kicad_sch` files in the v1 `RheoboardV1` folder are not hierarchical
 | v1 Gerbers | [Gerber](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1/Gerber) |
 | v1 drills | [Drill](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1/Drill) |
 | v1 pick-and-place | [CPL.csv](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1/CPL/CPL.csv) |
-| v1 assembly workbook | The archived file named on the [BOM](BOM) page |
+| v1 assembly workbook | The v1 file named on the [BOM](BOM) page |
 | v1.05 fabrication files | [Manufacturing](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing) |
 
 Re-export the v1 Gerbers, drills, and pick-and-place from `RheoBoard_v1.kicad_pcb` after a layout change.
