@@ -30,7 +30,7 @@ See [Install](Firmware#install) on the Firmware page. [Assembly Step 04](Assembl
 
 ## How do I calibrate and measure?
 
-See [Step 06: Read pressure](Assembly-instructions#step-06-read-pressure). That step is one pressure reading in Serial Monitor. It is not a calibration. A defined pass/fail calibration is not in this guide yet.
+See [Calibration and measurement](Calibration-and-measurement). [Step 06: Run the first REP](Assembly-instructions#step-06-run-the-first-rep) checks the REP log in Serial Monitor; it does not display pressure values or calibrate the sensor. A defined pass/fail calibration is not in this guide yet.
 
 ## What tools are required beyond the build guide?
 

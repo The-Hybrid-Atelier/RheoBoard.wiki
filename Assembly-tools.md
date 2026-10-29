@@ -9,7 +9,7 @@ This is the tool list for the DIY build.
 - Wire strippers, small screwdriver, and multimeter
 - Soldering iron and solder only if headers or wire leads are not already fitted
 - Computer with a data-capable micro-USB cable
-- Serial Monitor in Arduino IDE 2.x, for the first pressure reading
+- Serial Monitor in Arduino IDE 2.x, for the first REP log check
 
 ## Also named for those steps
 

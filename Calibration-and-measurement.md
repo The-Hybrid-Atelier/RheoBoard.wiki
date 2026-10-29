@@ -1,4 +1,4 @@
-[Step 06 — Read pressure](Assembly-instructions#step-06-read-pressure) is the first pressure reading on the assembly page. It is not a calibration. A defined pass/fail calibration is not in this guide yet.
+[Step 06 — Run the first REP](Assembly-instructions#step-06-run-the-first-rep) checks the controller's REP log and stored sample count. It does not display pressure values or verify pressure accuracy, and it is not a calibration. A defined pass/fail calibration is not in this guide yet.
 
 The first mechanical assembly can continue without the [Sensing Setup](Sensing-Setup). A sample measurement uses that setup: a GL45 bottle and a tube. The probe also uses the Adafruit 4661 tube. How the sensing line reaches the bottle is not specified yet.
 

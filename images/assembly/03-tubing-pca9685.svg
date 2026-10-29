@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650"><rect width="1100" height="650" fill="#F6FAFC"/>
+<text x="36" y="48" font-family="Arial, sans-serif" font-size="32" fill="#142B43" font-weight="bold">03  Connect the air tubing</text>
+<text x="36" y="82" font-family="Arial, sans-serif" font-size="20" fill="#526779" font-weight="normal">PUMP1 = vacuum  •  PUMP2 = pressure  •  Connections by port, not physical position</text>
+<rect x="36" y="130" width="290" height="160" rx="14" fill="#EDF4FC" stroke="#B7CCD6" stroke-width="2"/>
+<text x="56" y="165" font-family="Arial, sans-serif" font-size="27" fill="#2167A8" font-weight="bold">PUMP1</text>
+<text x="56" y="204" font-family="Arial, sans-serif" font-size="23" fill="#142B43" font-weight="normal">Side port → valve</text>
+<text x="56" y="242" font-family="Arial, sans-serif" font-size="22" fill="#526779" font-weight="normal">Tubing port: open</text>
+<rect x="36" y="340" width="290" height="160" rx="14" fill="#FFF3E8" stroke="#B7CCD6" stroke-width="2"/>
+<text x="56" y="375" font-family="Arial, sans-serif" font-size="27" fill="#B45C10" font-weight="bold">PUMP2</text>
+<text x="56" y="414" font-family="Arial, sans-serif" font-size="23" fill="#142B43" font-weight="normal">Tubing port → valve</text>
+<text x="56" y="452" font-family="Arial, sans-serif" font-size="22" fill="#526779" font-weight="normal">Side port: open</text>
+<rect x="420" y="130" width="230" height="370" rx="14" fill="#FFFFFF" stroke="#B7CCD6" stroke-width="2"/>
+<text x="448" y="170" font-family="Arial, sans-serif" font-size="27" fill="#142B43" font-weight="bold">VALVE</text>
+<text x="444" y="225" font-family="Arial, sans-serif" font-size="23" fill="#2167A8" font-weight="bold">Metal pole</text>
+<text x="444" y="435" font-family="Arial, sans-serif" font-size="23" fill="#B45C10" font-weight="bold">Plastic pole</text>
+<text x="492" y="322" font-family="Arial, sans-serif" font-size="22" fill="#142B43" font-weight="normal">Common</text>
+<polyline points="326,216 420,216" fill="none" stroke="#2167A8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="326,426 420,426" fill="none" stroke="#B45C10" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="650,315 770,315 770,210 835,210" fill="none" stroke="#007F80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="770,315 770,425 835,425" fill="none" stroke="#007F80" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="770" cy="315" r="6" fill="#007F80"/>
+<text x="713" y="351" font-family="Arial, sans-serif" font-size="22" fill="#007F80" font-weight="bold">TEE</text>
+<rect x="835" y="165" width="230" height="90" rx="14" fill="#FFFFFF" stroke="#B7CCD6" stroke-width="2"/>
+<text x="851" y="204" font-family="Arial, sans-serif" font-size="23" fill="#142B43" font-weight="bold">MicroPressure</text>
+<text x="851" y="233" font-family="Arial, sans-serif" font-size="20" fill="#526779" font-weight="normal">Sensor port</text>
+<rect x="835" y="380" width="230" height="90" rx="14" fill="#FFFFFF" stroke="#B7CCD6" stroke-width="2"/>
+<text x="851" y="420" font-family="Arial, sans-serif" font-size="23" fill="#142B43" font-weight="bold">Sensing tube</text>
+<rect x="36" y="535" width="1029" height="80" rx="14" fill="#EAF5F2" stroke="#B7CCD6" stroke-width="2"/>
+<text x="56" y="566" font-family="Arial, sans-serif" font-size="23" fill="#2167A8" font-weight="normal">PCA9685 ch 8 full-off: common ↔ metal pole (vacuum)</text>
+<text x="56" y="598" font-family="Arial, sans-serif" font-size="23" fill="#B45C10" font-weight="normal">PCA9685 ch 8 full-on: common ↔ plastic pole (pressure)</text>
+</svg>
