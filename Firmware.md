@@ -1,6 +1,8 @@
-The shared sketch is [`2P1V_Adafruit.ino`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/2P1V_Adafruit/2P1V_Adafruit.ino) in [`2P1V_Adafruit`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware/2P1V_Adafruit). Use Arduino IDE 2.x and the board **SparkFun ESP32 Thing Plus**. This page applies to RheoBoardOTS - DIY, RheoBoard_v1 - PCB, and RheoPipette - Portable. The pin map is in [Firmware controls](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md). RheoData is on [Software](Software).
+The shared sketch is [`2P1V_Adafruit.ino`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/2P1V_Adafruit/2P1V_Adafruit.ino) in [`2P1V_Adafruit`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware/2P1V_Adafruit). Use Arduino IDE 2.x and the board **SparkFun ESP32 Thing Plus**. The install and actuator-control steps below describe RheoBoardOTS - DIY.
 
-RheoBoardOTS - DIY builders reach this page from [Assembly Step 04](Assembly-instructions#step-04-install-firmware). PCB and portable builds use the install steps below and do not continue into the DIY adapter steps.
+The current sketch targets the DIY ATtiny1616 seesaw/L298N hardware. It is not a ready-to-run v1.05 PCB driver: that board uses the PCA9685 for pump and valve outputs and J19 for host GPIO button inputs. PCB control and button handling must be implemented and verified for that hardware. The pin map is in [Firmware controls](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md). RheoData is on [Software](Software).
+
+RheoBoardOTS - DIY builders reach this page from [Assembly Step 04](Assembly-instructions#step-04-install-firmware). PCB and portable builds need firmware matched to their hardware; sharing this code folder does not establish compatibility with the DIY sketch. The sketch requires both the seesaw and MPRLS to initialize.
 
 <a id="install"></a>
 
@@ -102,7 +104,7 @@ If a startup line names a missing board, follow that row. Those actions remove p
 
 <a id="i2c-addresses"></a>
 
-## I2C addresses
+## DIY I2C addresses
 
 | Board | I2C address |
 |---|---|

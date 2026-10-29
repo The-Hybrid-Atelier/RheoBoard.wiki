@@ -22,7 +22,7 @@ The pumps and the valve run from a mains-powered 12 V DC adapter. On the DIY pan
 Use a regulated, center-positive 12 V adapter with a barrel plug 5.5 mm outside and 2.5 mm inside.
 
 - On the DIY panel, use at least 2 A. The adapter on [Parts to buy](Parts-to-buy) is the Cysljoyful ALT-1202, 12 V at 2 A. Its barrel plug goes into the SparkFun PRT-10288 female jack. That jack is 5.5×2.1 mm. The ALT-1202 plug is 5.5 mm outside and 2.5 mm inside. Whether that plug fits that jack is unconfirmed. Confirm this plug-to-jack fit before proceeding to power-on. From the PRT-10288 screw terminals, a breadboard feeds both L298N motor-power inputs. The outer sleeve is negative and goes into the common ground, including both L298N GND screws and the ESP32 GND pin. The adapter does not power the ESP32.
-- On the PCB, that plug fits the board's 12 V jack. The input fuse is 2 A. Start with a 12 V, 2 A adapter. A larger adapter does not increase the current the board is allowed to draw. The board makes about 4.5 V for the pumps and about 6 V for the valve.
+- On the PCB, that plug fits the board's 12 V jack. The input fuse is 2 A. Start with a 12 V, 2 A adapter. A larger adapter does not increase the current the board is allowed to draw. The current v1.05 board has nominal 4.5 V pump and 5.4 V valve rails; the earlier v1 valve rail was nominally 6 V.
 
 Leave micro-USB, the battery, and the 12 V adapter disconnected while you connect electronics or tubing. Keep 12 V on the adapter input. Do not feed 12 V into the ESP32.
 

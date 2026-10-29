@@ -1,7 +1,7 @@
 # Images
 
 Project photos and reference photos for the parts on the
-[Parts to buy](Parts-to-buy) page.
+[Parts to buy](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Parts-to-buy) page.
 One folder per part. Component images come from manufacturer/vendor photography, a freely licensed
 source, or a file already in this project, and are for builder identification only.
 
@@ -59,7 +59,7 @@ to the product page for authoritative specs.
 | `portable/thing_plus_tray.png` | CAD view of the former ESP32 Thing Plus tray | Rendered from the former `thing_plus_tray.stp`. That file is not in the repository. Not a photograph. |
 | `portable/micropressure_tray.png` | CAD view of the former Qwiic MicroPressure tray | Rendered from the former `micropressure_tray.stp`. That file is not in the repository. Not a photograph. |
 | `portable/battery_tray.png` | CAD view of the former battery tray | Rendered from the former `battery_tray.stp`. That file is not in the repository. Not a photograph. |
-| `home-versions.png` | Four-panel Home figure | (a) `panel/diy-annotated.jpg`. (b) `panel/encloser_pic2.jpg`, the open gray box. It is not the current flat-panel print. (c) Current v1.05 board, rendered from `RheoBoard_v1.05.kicad_pcb`. The silkscreen reads RheoBoard v1.05. (d) Current RheoPipette photo, cropped from `portable/rheopipette.jpg`. |
+| `home-versions.png` | Four-panel Home figure | (a) `panel/diy-annotated.jpg`. (b) `panel/encloser_pic2.jpg`, the open gray box. It is not the current flat-panel print. (c) October 25, 2026 v1.05 board snapshot, rendered before the valve-rail and sensor-reset changes. Current drawings are linked from PCB Design. The silkscreen reads RheoBoard v1.05. (d) Current RheoPipette photo, cropped from `portable/rheopipette.jpg`. |
 
 ## Notes
 

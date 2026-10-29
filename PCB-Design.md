@@ -1,4 +1,4 @@
-This is the custom PCB for the RheoBoard_v1 build: a prototype, 1.6 mm thick, with two copper layers. The board carries the power supply, two pumps, two valves, an MPRLS pressure sensor, and Qwiic connectors. The ESP32 Thing Plus is the master controller, and it connects over Qwiic.
+The current custom PCB revision is v1.05, within repository version 1: a prototype, 1.6 mm thick, with two copper layers. The board carries the power supply, two pumps, two valves, an MPRLS pressure sensor, and Qwiic connectors. The ESP32 Thing Plus is the master controller, and it connects over Qwiic.
 
 ## Which project to open
 
@@ -7,12 +7,12 @@ Open these in KiCad 10.
 | Version | File | Use |
 |---|---|---|
 | v0.05 | [RheoBoard_Altium_Reimport.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v0.05-altium/RheoBoard_Altium_Reimport.kicad_pro) | KiCad import of Altium. Old version. |
-| v1 | [RheoBoard_v1.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1/RheoboardV1/RheoBoard_v1.kicad_pro) | Stable version. |
-| v1.05 | [RheoBoard_v1.05.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_pro) | Newest version. |
+| v1 | [RheoBoard_v1.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1/RheoboardV1/RheoBoard_v1.kicad_pro) | Earlier native KiCad design. |
+| v1.05 | [RheoBoard_v1.05.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_pro) | Current prototype revision. |
 
 ## Overview
 
-Block diagram. This is the system drawing, separate from the schematic.
+Historical system block diagram. It predates the v1.05 control and valve-rail changes; use the current schematic and the descriptions below for this revision.
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/custom-pcb-block-diagram.png" width="576" alt="Custom PCB block diagram with the ESP32 Thing Plus">
 
@@ -22,17 +22,17 @@ Block diagram. This is the system drawing, separate from the schematic.
 - The valve rail is marked 6 V.
 - The pump rail is marked 4.5 V.
 - The drawing shows the TCA9534 with the valves and the PCA9685 with the pumps.
-- On the v1.05 board, the PCA9685 drives those valves.
+- On the current v1.05 board, the PCA9685 drives both pumps and valves; the valve rail is +5V4 (nominal 5.4 V).
 
 ## Schematic
 
-The pictures below are cropped from the current v1.05 sheet, [RheoBoard_v1.05.kicad_sch](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_sch). That project has one sheet. The v1 folder still has older standalone drawings. Those are not the pictures on this page.
+The pictures below are earlier v1.05 snapshots from October 25, 2026. They predate the October 27 valve-rail and sensor-reset changes. The descriptions below refer to the current design; use the [current schematic PDF](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/Drawings/RheoBoard_v1.05_schematic.pdf) or the editable sheet, [RheoBoard_v1.05.kicad_sch](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_sch). That project has one sheet. The v1 folder still has older standalone drawings. Those are not the pictures on this page.
 
 ### Power
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-power.png" width="900" alt="v1.05 power bucks, 4.5 V, 6 V, and 3.3 V">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-power.png" width="900" alt="Earlier v1.05 power snapshot showing the former 6 V valve rail">
 
-`1_Power`. The three bucks are labeled BUCK 12V - 4V5, BUCK 12V - 6V, and BUCK 12V - 3V3. J2, the PJ-082BH jack, is the 12 V input on this block.
+`1_Power`. The current rails are +4V5 for pumps, +5V4 for valves, and +3V3 for logic. The valve divider uses R60 = 240 kΩ and R74 = 30 kΩ, for a nominal 5.4 V output. J2, the PJ-082BH jack, is the 12 V input.
 
 ### Input protection
 
@@ -42,9 +42,9 @@ The pictures below are cropped from the current v1.05 sheet, [RheoBoard_v1.05.ki
 
 ### Pump and valve drivers
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-drivers.png" width="900" alt="v1.05 pump drivers on 4.5 V and valve drivers on 6 V">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-drivers.png" width="900" alt="Earlier v1.05 driver snapshot showing the former 6 V valve rail">
 
-`2_Pump / Valve Drivers`. Two pump channels run from +4V5. Two valve channels run from +6V.
+`2_Pump / Valve Drivers`. Two pump channels run from +4V5. Two valve channels run from +5V4 (nominal 5.4 V).
 
 ### Peripheral
 
@@ -52,14 +52,14 @@ The pictures below are cropped from the current v1.05 sheet, [RheoBoard_v1.05.ki
 
 `3_PERIPHERAL`. U7, the PCA9685, is on this block with J19 and the Qwiic connectors J9, J1, J12, and J17.
 
-Qwiic devices share the I2C connection with the sensor.
+J1, J12, and J17 share the local I2C bus and onboard +3V3 supply with the sensor. J9 is the host-side port across U13; it carries HOST_3V3, HOST_SDA, and HOST_SCL and is not interchangeable with the local sensor ports.
 
-The v1 board fits both U4 and U7. The v1.05 sheet leaves U4 off. On that board, U7, the PCA9685, drives the pumps and the valves.
+The v1 board fits both U4 and U7. The v1.05 sheet removes U4. On that board, U7, the PCA9685, drives the pumps and the valves.
 
 | Board | U4 | U7 |
 |---|---|---|
 | v1 | TCA9534APWR | PCA9685 |
-| v1.05 | Left off | PCA9685 |
+| v1.05 | Removed | PCA9685; valve outputs on PWM5/PWM6 |
 
 ### Qwiic master interface
 
@@ -71,13 +71,13 @@ The v1 board fits both U4 and U7. The v1.05 sheet leaves U4 off. On that board, 
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-switch.png" width="720" alt="v1.05 switch inputs SW1 through SW4">
 
-`4_Switch Inputs`. SW1 through SW4 are the valve and pump inputs.
+`4_Switch Inputs`. SW1–SW4 pull the J19 signal inputs to GND when pressed. J19 pins 2–5 are VALVE1_IN, VALVE2_IN, PUMP1_IN, and PUMP2_IN, respectively. They are host GPIO inputs; their behavior depends on controller firmware, and they do not directly interrupt actuator power.
 
 ### Pressure sensor
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-mprls.png" width="640" alt="v1.05 MPRLS pressure sensor U5">
 
-`5_Pressure Sensor`. U5 is the MPRLS pressure sensor.
+`5_Pressure Sensor`. U5 is the MPRLS pressure sensor. The current design adds U14 (TLV803EA29DBZR) and C70 on +3V3; U14 drives U5 RES to hold the sensor in reset during supply startup. The earlier picture does not include this supervisor. Startup, brownout recovery, and pressure performance still require bench verification.
 
 ## Power
 
@@ -85,10 +85,10 @@ The v1 board fits both U4 and U7. The v1.05 sheet leaves U4 off. On that board, 
 |---|---|
 | +12V | 12 V wall plug. Enters at J2, a PJ-082BH jack, on the v1 board and the v1.05 board. |
 | +4V5 | Pump rail. |
-| +6V | Valve rail. |
+| +5V4 | Current v1.05 valve rail, nominal 5.4 V; the earlier v1 design used +6V. |
 | +3V3 | Logic rail on the schematic. |
 
-On the v1.05 sheet, +4V5, +6V, and +3V3 are the blocks labeled BUCK 12V - 4V5, BUCK 12V - 6V, and BUCK 12V - 3V3.
+These are nominal design rails, not measured results for an assembled board.
 
 ## Connectors
 
@@ -139,11 +139,11 @@ The other `.kicad_sch` files in the v1 `RheoboardV1` folder are not hierarchical
 | v1 assembly workbook | The v1 file named on the [BOM](BOM) page |
 | v1.05 fabrication files | [Manufacturing](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing) |
 
-Re-export the v1 Gerbers, drills, and pick-and-place from `RheoBoard_v1.kicad_pcb` after a layout change.
+After a v1.05 design change, refresh its manufacturing files from `RheoBoard_v1.05.kicad_pcb` after review, and retain the verified JLCPCB placement-rotation corrections when updating the CPL. The earlier v1 outputs belong to the earlier design.
 
 ## Not on this page
 
 - Part lists and the submitted v1 placement picture are on [BOM](BOM).
-- Firmware is the next page.
+- Firmware is the next page. The current sketch targets the DIY ATtiny1616 seesaw/L298N hardware. It is not a ready-to-run v1.05 PCB driver: that board uses the PCA9685 for pump and valve outputs and J19 for host GPIO button inputs. PCB control and button handling must be implemented and verified for that hardware.
 
 **Next:** [Firmware](Firmware).
