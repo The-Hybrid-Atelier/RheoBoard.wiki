@@ -140,6 +140,6 @@ After a v1.05 design change, refresh its manufacturing files from `RheoBoard_v1.
 ## Not on this page
 
 - Part lists and the submitted v1 placement picture are on [BOM](BOM).
-- Firmware is the next page. The current sketch targets the DIY ATtiny1616 seesaw/L298N hardware. It is not a ready-to-run v1.05 PCB driver: that board uses the PCA9685 for pump and valve outputs and J19 for host GPIO button inputs. PCB control and button handling must be implemented and verified for that hardware.
+- Firmware is the next page. The sketch there is the RheoBoardOTS DIY controller. It is not a ready-to-run v1.05 PCB driver: that board uses the PCA9685 for pump and valve outputs and J19 for host GPIO button inputs. PCB control and button handling must be implemented and verified for that hardware.
 
 **Next:** [Firmware](Firmware).

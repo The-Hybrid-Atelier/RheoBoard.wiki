@@ -10,11 +10,11 @@ The annotated photo is the RheoBoardOTS panel. The drawing shows the enclosure w
 
 ### Layout
 
-This drawing places the pumps, the valve, the drivers, and the boards. The text on the drawing says the footprint model is from a handoff and that physical fit is unverified. The plate to print is in [Plates to print](#plates-to-print).
+This drawing places the pumps, the valve, the drivers, and the boards. The plate to print is in [Plates to print](#plates-to-print).
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/plate_one_L298N_top.png" width="720" alt="Top layout drawing of the one-L298N plate, 190 by 215 by 3 mm">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/plate_two_L298N_top.png" width="720" alt="Top layout drawing of the two-L298N plate, 218 by 208 by 3 mm">
 
-One L298N. The drawing labels this plate 190 × 215 × 3 mm. PWM / PCA9685 is on the left and the ESP32 is on the right. The drawing has 42 holes and says physical fit is unverified.
+Two L298N modules. This is the plate for this build, 218 × 208 × 3 mm. `part_01_large_one_L298N.stl` stays in the CAD folder. It is not the current layout.
 
 ### Plates to print
 
@@ -22,7 +22,7 @@ Print this plate.
 
 | Preview | File | Mesh size (mm) | What it is |
 |---|---|---|---|
-| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/part_01_large_one_L298N.png" width="280" alt="CAD view of the one-L298N plate"> | [`part_01_large_one_L298N.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/part_01_large_one_L298N.stl) | 190 × 215 × 3 | Plate for the one-L298N layout |
+| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/plate_two_L298N_top.png" width="280" alt="Top drawing of the two-L298N plate"> | [`part_01_large_two_L298N.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/part_01_large_two_L298N.stl) | 218 × 208 × 3 | Plate for this build |
 
 ### Parts to print
 
@@ -41,7 +41,7 @@ ESP32 Thing Plus. USB is at the end slot. The Qwiic connector and the battery JS
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/L298N_tray_with_module.png" width="720" alt="L298N motor driver seated in its tray, angled view and top view">
 
-L298N motor driver. The pocket is 45 × 45 mm, with side cutouts at the motor terminals. Print [`L298N_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/L298N_tray.stl). Mesh size 62 × 50 × 5 mm.
+L298N motor driver. The pocket is 45 × 45 mm, with side cutouts at the motor terminals. Print [`L298N_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/L298N_tray.stl) twice. Mesh size 62 × 50 × 5 mm.
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/MicroPressure_tray_with_module.png" width="720" alt="SparkFun MicroPressure seated in its tray, angled view and top view">
 
@@ -51,7 +51,7 @@ SparkFun Qwiic MicroPressure. The Qwiic connectors line up with the two open edg
 
 Adafruit PCA9685 servo driver. The terminal block lines up with the notch. The servo headers are on the opposite edge. Print [`PCA9685_ServoDriver_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/PCA9685_ServoDriver_tray.stl). Mesh size 69.2 × 44.4 × 5 mm.
 
-On each tray, one side of the mesh bounding box is 5 mm. These pictures are CAD views, not a photographed fit.
+On each tray, one side of the mesh bounding box is 5 mm. These pictures are CAD views. There is no button-tray file. Seat the Qwiic button in the printed holder shown in the [built panel photo](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-built-panel.jpg).
 
 ### Sensing setup
 

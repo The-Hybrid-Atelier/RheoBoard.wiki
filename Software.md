@@ -1,4 +1,4 @@
-RheoData is working software used with the shared firmware on [Firmware](Firmware). These notes cover the shared application; they do not establish firmware compatibility for every build. See [Firmware](Firmware) for the current DIY driver and the PCB/portable limitations.
+RheoData is working software. The sketch on [Firmware](Firmware) is the RheoBoardOTS DIY controller. It is not claimed ready for the v1.05 PCB, and it is not the RheoPipette program.
 
 ## Available now
 

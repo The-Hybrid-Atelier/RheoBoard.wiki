@@ -1,6 +1,6 @@
-This page mounts the parts, connects the electronics and the tubing, and checks the RheoBoardOTS - DIY panel. It ends when the hardware is assembled, the firmware has started, and USB Serial Monitor shows a first pressure reading.
+This page mounts the parts, connects the electronics and the tubing, and checks the RheoBoardOTS - DIY panel. It ends when the hardware is assembled, the firmware has started, and USB Serial Monitor shows the end-of-REP lines.
 
-Two air pumps and one valve run a REP ([What is REP?](What-is-REP)). An ESP32 drives them, and a Qwiic MicroPressure sensor reads the pressure. Solder only when a board has no headers, or an actuator lead is not fitted.
+Two air pumps and one valve run a REP ([What is REP?](What-is-REP)). An ESP32 drives them through an Adafruit PCA9685, and a Qwiic MicroPressure sensor reads the pressure. Solder only when a board has no headers, or an actuator lead is not fitted.
 
 ## Contents
 
@@ -31,25 +31,26 @@ Leave the adapter unplugged from the wall until [Step 05](#step-05-check-power-a
 
 ## Step 01: Mount the components
 
-Use two printed pump holders.
+Use the two-L298N plate, `part_01_large_two_L298N.stl`, 218 × 208 × 3 mm. Use two printed pump holders.
 
-<!-- VISUAL: panel-layout -->
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-built-panel.jpg" alt="Built RheoBoardOTS panel: ESP32, two L298N modules, PCA9685, MicroPressure sensor, Qwiic button, two pumps, and the valve." width="720">
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/step01-component-overview.jpg" alt="Component layout on the printed panel: two pumps, pressure sensor, ESP32 Thing Plus, Qwiic Button, valve, and two L298N drivers. The seesaw board is not shown." width="720">
-
-*Component layout overview. The seesaw board is not shown.*
+*Current built panel. This photo is not the wiring diagram.*
 
 **Actions:**
 
-1. Use one pump as PUMP1, the vacuum pump, and the other pump as PUMP2, the pressure pump. L298N #1 drives both pumps. L298N #2 drives the valve.
+1. Use one pump as PUMP1, the vacuum pump, and the other pump as PUMP2, the pressure pump. The left L298N drives only PUMP1. The right L298N drives the valve and PUMP2.
 2. Put PUMP1 in one printed pump holder and PUMP2 in the other. Put the valve on the valve bracket.
-3. Join the two pump holders and the valve bracket to the base panel with zip ties.
-4. Fasten the seesaw, L298N #1, L298N #2, the ESP32 Thing Plus, the Qwiic MicroPressure sensor, and the Qwiic Button to the base panel with zip ties.
-5. Leave a clear path for the cables and the tubing.
+3. Join the two pump holders and the valve bracket to the plate with zip ties.
+4. Seat the ESP32 Thing Plus in `ESP32_ThingPlus_tray`. Seat each L298N in an `L298N_tray`. Print that tray twice. Seat the PCA9685 in `PCA9685_ServoDriver_tray`. Seat the MicroPressure sensor in `MicroPressure_tray`.
+5. Seat the Qwiic button in the printed holder shown in the build photo.
+6. Leave a clear path for the cables and the tubing.
 
 **Check before continuing:**
 
-- [ ] All listed components are secured
+- [ ] The ESP32, both L298N modules, the PCA9685, and the MicroPressure sensor are in their trays
+- [ ] The Qwiic button is in the printed holder shown in the photo
+- [ ] The pump holders and the valve bracket are zip-tied to the plate
 - [ ] Cable and tube paths are clear
 
 <a id="step-02-connect-electronics-and-tubing"></a>
@@ -59,22 +60,30 @@ Use two printed pump holders.
 
 Keep USB disconnected, the battery disconnected, and the adapter unplugged from the wall while you wire and while you check continuity.
 
-<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/wiring-diagram.png" alt="Electrical wiring diagram for the ESP32, seesaw, two L298N modules, pumps, and valve" width="720">
+<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/wiring-diagram.png" alt="Electrical wiring diagram for the ESP32, PCA9685, two L298N modules, pumps, and valve" width="720">
 
 [Open the full-size diagram](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/wiring-diagram.png)
 
 ### 1. Connect the Qwiic boards
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/step02-qwiic-chain.png" alt="Qwiic chain joining the ESP32 Thing Plus, Qwiic Button, MicroPressure sensor, and ATtiny1616 seesaw with three Qwiic cables. Seesaw Vin stays open." width="720">
+Two Qwiic cables join the ESP32, the Qwiic Button, and the MicroPressure sensor. The order of the button and the sensor does not matter. The PCA9685 is not on this chain. Addresses are on [Firmware](Firmware#i2c-addresses).
 
-*Qwiic chain.*
+1. Connect the ESP32 Thing Plus, the Qwiic Button, and the MicroPressure sensor with two Qwiic cables.
 
-Qwiic supplies 3.3 V and ground to the seesaw. Addresses are on [Firmware](Firmware#i2c-addresses).
+### 2. Connect the PCA9685
 
-1. Connect the ESP32 Thing Plus, the Qwiic Button, the MicroPressure sensor, and the ATtiny1616 seesaw with three Qwiic cables. The order of the button, the sensor, and the seesaw does not matter.
-2. Leave the seesaw `Vin` pin open.
+Adafruit product 815 has no Qwiic socket. Use four header jumpers. No address jumpers. The address is `0x40`. Product 815 has 220 ohm resistors in series with its outputs.
 
-### 2. Set the driver jumpers
+| ESP32 Thing Plus | PCA9685 |
+|---|---|
+| 3V3 | VCC |
+| GND | GND |
+| SDA, GPIO 23 | SDA |
+| SCL, GPIO 22 | SCL |
+
+Leave V+ open. Leave OE open.
+
+### 3. Set the driver jumpers
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/step02-driver-jumpers.png" alt="Both L298N modules with the 5V-EN cap installed and the ENA and ENB caps removed." width="720">
 
@@ -82,67 +91,66 @@ Qwiic supplies 3.3 V and ground to the seesaw. Addresses are on [Firmware](Firmw
 
 Set the jumper caps before you connect the signal wires.
 
-1. Set the caps to this table.
+1. Set the caps to this table on both modules.
 
-| Jumper | L298N #1 | L298N #2 |
+| Jumper | Left L298N | Right L298N |
 |---|---|---|
 | `5V-EN` | Installed | Installed |
 | ENA jumper cap | Removed | Removed |
 | ENB jumper cap | Removed | Removed |
 
-The installed `5V-EN` cap is the jumper. The `+5 V` terminal is that module's regulator output.
+The installed `5V-EN` cap is the jumper. The `+5 V` terminal is that module's regulator output. The two 5 V outputs stay separate from each other and from the ESP32.
 
-### 3. Connect the control and load wires
+### 4. Connect the control and load wires
 
-<!-- VISUAL: seesaw-control-pins -->
-
-1. Connect each row. Leave seesaw pin 4 open.
+1. Connect each enable.
 
 | From | To | Controls |
 |---|---|---|
-| Seesaw pin 0 | L298N #1 ENA | PUMP1 vacuum |
-| Seesaw pin 1 | L298N #1 ENB | PUMP2 pressure |
-| Seesaw pin 5 | L298N #2 ENB | Valve |
+| PCA9685 channel 10 | Left L298N ENA | PUMP1, OUT1/OUT2, PWM |
+| PCA9685 channel 9 | Right L298N ENB | PUMP2, OUT3/OUT4, PWM |
+| PCA9685 channel 8 | Right L298N ENA | Valve, OUT1/OUT2, full-on / full-off |
+
+Leave channel 11 unwired. A finished REP leaves channel 8 full-on until the sketch releases it.
 
 2. Connect each row. Do not connect the two modules' `+5 V` outputs together. Do not connect either `+5 V` terminal to the ESP32 or to any other 5 V source.
 
 | From | To |
 |---|---|
-| L298N #1 IN1 | This module's `+5 V` terminal |
-| L298N #1 IN2 | This module's GND |
-| L298N #1 OUT1 and OUT2 | PUMP1 leads |
-| L298N #1 IN3 | This module's `+5 V` terminal |
-| L298N #1 IN4 | This module's GND |
-| L298N #1 OUT3 and OUT4 | PUMP2 leads |
-| L298N #2 ENA, IN1, IN2, OUT1, and OUT2 | Open |
-| L298N #2 IN3 | This module's `+5 V` terminal |
-| L298N #2 IN4 | This module's GND |
-| L298N #2 OUT3 and OUT4 | Valve leads |
+| Left L298N ENB | This module's GND |
+| Left L298N IN3 | This module's GND |
+| Left L298N IN4 | This module's GND |
+| Left L298N OUT3 and OUT4 | Open |
+| Left L298N 5 V output | Left L298N IN1 |
+| Left L298N GND | Left L298N IN2 |
+| Left L298N OUT1 and OUT2 | PUMP1 leads |
+| Right L298N 5 V output | Right L298N IN1 and IN3 |
+| Right L298N GND | Right L298N IN2 and IN4 |
+| Right L298N OUT1 and OUT2 | Valve leads |
+| Right L298N OUT3 and OUT4 | PUMP2 leads |
 
 <a id="connect-the-power-wiring"></a>
 
-### 4. Connect the power wiring
-
-<!-- VISUAL: adapter-connection -->
+### 5. Connect the power wiring
 
 The [adapter](Parts-to-buy) plug is center-positive. The center contact is positive. The outer sleeve is negative.
 
-The wall-adapter barrel plug goes into the female jack on the SparkFun DC Barrel Jack Adapter - Female ([PRT-10288](Parts-to-buy)). The PRT-10288 screw terminals connect to a breadboard. The breadboard connects to the L298N motor-power and GND screws. The ALT-1202 plug is documented as 5.5 mm outside and 2.5 mm inside. The PRT-10288 jack is 5.5×2.1 mm. Whether that plug fits that jack is unconfirmed. Confirm this plug-to-jack fit before proceeding to power-on in [Step 05](#step-05-check-power-and-idle-behavior).
+The wall-adapter barrel plug goes into the female jack on the SparkFun DC Barrel Jack Adapter - Female ([PRT-10288](Parts-to-buy)). The PRT-10288 screw terminals connect to a breadboard. The breadboard connects to both L298N motor-power screws. The ALT-1202 plug is documented as 5.5 mm outside and 2.5 mm inside. The PRT-10288 jack is 5.5×2.1 mm. Whether that plug fits that jack is unconfirmed. Confirm this plug-to-jack fit before proceeding to power-on in [Step 05](#step-05-check-power-and-idle-behavior).
 
-1. Connect each row. The center contact is positive and goes to both L298N motor-power inputs. The outer sleeve is negative and goes into the common ground: both L298N GND screws and the ESP32 GND pin.
+1. Connect each row. The center contact is positive and goes to both L298N motor-power inputs. The outer sleeve is negative and goes into the common ground: both L298N GND screws, the ESP32 GND pin, and the PCA9685 GND.
 
 | From | To |
 |---|---|
-| PRT-10288 positive screw terminal, via a breadboard | L298N #1 motor-power screw and L298N #2 motor-power screw |
-| PRT-10288 negative screw terminal, via a breadboard | L298N #1 GND, L298N #2 GND, and the ESP32 GND pin |
+| PRT-10288 positive screw terminal, via a breadboard | Left L298N motor-power screw and right L298N motor-power screw |
+| PRT-10288 negative screw terminal, via a breadboard | Left L298N GND, right L298N GND, ESP32 GND, and PCA9685 GND |
 
 The outer-sleeve connection is the common ground.
 
 <a id="check-continuity"></a>
 
-### 5. Check continuity
+### 6. Check continuity
 
-With the adapter unplugged from the wall, USB disconnected, and the battery disconnected, set the meter to continuity. Leave the power wiring connected. One probe can touch a PRT-10288 screw terminal. The other probe touches an L298N screw, or the ESP32 GND pin when the pair lists that pin. [Remove power before this measurement](https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-measure-resistance).
+With the adapter unplugged from the wall, USB disconnected, and the battery disconnected, set the meter to continuity. Leave the power wiring connected. One probe can touch a PRT-10288 screw terminal. The other probe touches an L298N screw, the ESP32 GND pin, or the PCA9685 GND when the pair lists that point. [Remove power before this measurement](https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-measure-resistance).
 
 Expect continuity for every listed pair. This checks only those connections, not the whole circuit. Do not probe from the PRT-10288 positive screw terminal to a GND screw or to the ESP32 GND pin.
 
@@ -150,18 +158,20 @@ Expect continuity for every listed pair. This checks only those connections, not
 
 | One probe | Other probe |
 |---|---|
-| PRT-10288 positive screw terminal | L298N #1 motor-power screw |
-| PRT-10288 positive screw terminal | L298N #2 motor-power screw |
-| PRT-10288 negative screw terminal | L298N #1 GND screw |
-| PRT-10288 negative screw terminal | L298N #2 GND screw |
+| PRT-10288 positive screw terminal | Left L298N motor-power screw |
+| PRT-10288 positive screw terminal | Right L298N motor-power screw |
+| PRT-10288 negative screw terminal | Left L298N GND screw |
+| PRT-10288 negative screw terminal | Right L298N GND screw |
 | PRT-10288 negative screw terminal | ESP32 GND pin |
+| PRT-10288 negative screw terminal | PCA9685 GND |
 
 **Check before continuing:**
 
-- [ ] Three Qwiic cables join the four boards, and seesaw `Vin` is open
+- [ ] Two Qwiic cables join the ESP32, the Qwiic Button, and the MicroPressure sensor
+- [ ] PCA9685 VCC is ESP32 3V3, SDA is GPIO 23, SCL is GPIO 22, and V+ and OE are open
 - [ ] Both `5V-EN` jumpers are installed, and the ENA and ENB caps are removed on both modules
-- [ ] Seesaw pin 4 is open, and L298N #2 ENA, IN1, IN2, OUT1, and OUT2 are open
-- [ ] The two modules' `+5 V` terminals are not connected to each other
+- [ ] Channel 11 is unwired, and the left OUT3/OUT4 pair is open
+- [ ] The two modules' `+5 V` terminals are not connected to each other or to the ESP32
 - [ ] USB is disconnected, the battery is disconnected, and the adapter is unplugged from the wall
 - [ ] The meter showed continuity on each listed pair
 
@@ -178,10 +188,10 @@ Port names are in [Tube ports](https://github.com/The-Hybrid-Atelier/RheoBoard/b
 
 *Lines show which ports join, not where the parts sit.*
 
-| Valve | Seesaw pin 5 | Common connects to |
+| Valve | PCA9685 channel 8 | Common connects to |
 |---|---|---|
-| Off | Low | Metal pole (PUMP1, vacuum) |
-| On | High | Plastic pole (PUMP2, pressure) |
+| Full-off | full-off | Metal pole (vacuum, PUMP1) |
+| Full-on | full-on | Plastic pole (pressure, PUMP2) |
 
 1. Connect each row.
 
@@ -195,8 +205,6 @@ Port names are in [Tube ports](https://github.com/The-Hybrid-Atelier/RheoBoard/b
 | One tee branch | MicroPressure sensor port |
 | Other tee branch | Sensing tube |
 
-<!-- VISUAL: finished-tubing -->
-
 **Check before continuing:**
 
 - [ ] USB is disconnected, the battery is disconnected, and the adapter is unplugged from the wall
@@ -209,7 +217,7 @@ Port names are in [Tube ports](https://github.com/The-Hybrid-Atelier/RheoBoard/b
 
 ## Step 04: Install firmware
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/step04-firmware.png" alt="Firmware workflow: open the 2P1V_Adafruit sketch, install the board package and libraries, select SparkFun ESP32 Thing Plus, upload, and confirm the startup line at 115200 baud." width="720">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/step04-firmware.png" alt="Firmware workflow: install the board package and libraries, select SparkFun ESP32 Thing Plus, upload, and confirm the startup line at 115200 baud." width="720">
 
 *Install and startup workflow.*
 
@@ -279,31 +287,31 @@ This test uses the sketch defaults on [Firmware](Firmware#defaults). The sensing
 REP
 ```
 
-3. Read the monitor while the REP runs.
+3. Wait until the REP finishes. The monitor then prints these lines. It does not print them while the REP is still running, and a `REP` does not print `#S` lines.
 
 | Output | Meaning |
 |---|---|
-| `#REP_START` | The REP has started. The line continues with a pressure reading in pascals. |
-| `#S,<ms>,<Pa>` | A pressure sample during the REP. `<ms>` is milliseconds since the REP started. `<Pa>` is pressure in pascals. That field must be a number. It is invalid when it is not numeric, `nan`, or empty. |
-| `#PH,<ms>,<phase>` | The phase changed. `<ms>` is milliseconds since the REP started. `<phase>` is the phase name. |
-| `#REP_END` | The REP has ended. |
+| `#REP_START` | The log of that REP is starting. |
+| `#PH,<ms>,<phase>` | One phase mark. `<ms>` is milliseconds since the REP started. With the factory defaults, `<phase>` is `BASELINE`, `RETRACT_VALVE`, `RETRACT_PUMP`, `EXTRUDE_VALVE`, `EXTRUDE_PUMP`, `RELAX`, or `STOP`. |
+| `#REP_SAMPLES,<count>` | How many 18 ms pressure samples were stored. `<count>` is a number. |
+| `#REP_END` | The log of that REP is done. |
 
-The sketch does not print `#S` lines while it is idle.
+Pressure samples for that REP go out over BLE as `/rheo/sense/air`. They are not printed on USB.
 
-4. After `#REP_END`, unplug the adapter from the wall, then disconnect USB.
+4. After `#REP_END`, unplug the adapter from the wall, then disconnect USB. A finished REP leaves the valve full-on until the sketch releases it. Unplugging the adapter removes coil power.
 
-Treat this as a first pressure reading. It is not a calibration, and it is not a validated material measurement.
+Treat this as a first reading of the REP log. It is not a calibration, and it is not a validated material measurement.
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/step06-pressure-output.png" alt="Serial output format after REP: #REP_START, #S lines with milliseconds and pascals, #PH phase lines, and #REP_END. The fields are symbolic, not a captured log." width="720">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/step06-pressure-output.png" alt="Symbolic serial-output figure kept with the pressure step. The lines this sketch prints after REP are in the table above." width="720">
 
-*Format guide. The fields are symbolic. This is not a Serial Monitor capture and not a measurement result.*
+*Symbolic figure. The lines this sketch prints after `REP` are in the table above.*
 
-If `#REP_START` is missing, no `#S` sample lines appear, an `#S` pressure field is not numeric, `nan`, or empty, or `#REP_END` does not appear, unplug the adapter from the wall, then disconnect USB, before any physical check. Then use the [RheoBoardOTS - DIY startup check](Firmware#diy-startup-check).
+If `#REP_START` is missing, no `#PH` line appears, `#REP_SAMPLES` has no number, or `#REP_END` does not appear, unplug the adapter from the wall, then disconnect USB, before any physical check. Then use the [RheoBoardOTS - DIY startup check](Firmware#diy-startup-check).
 
 **Check:**
 
-- [ ] The monitor showed `#REP_START`, `#S,<ms>,<Pa>` lines during the REP, `#PH,<ms>,<phase>` as the phase changed, and `#REP_END`
-- [ ] The last field of each `#S` line was numeric, and was not `nan` or empty
+- [ ] The monitor showed `#REP_START`, one or more `#PH,<ms>,<phase>` lines, `#REP_SAMPLES,<count>`, and `#REP_END`
+- [ ] `<count>` was a number
 - [ ] After the reading, the adapter is unplugged from the wall and USB is disconnected
 - [ ] The battery is disconnected
 
