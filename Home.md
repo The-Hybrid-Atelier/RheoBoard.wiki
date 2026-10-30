@@ -6,7 +6,7 @@
 
 **Welcome to the RheoBoard wiki.**
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/home-versions.png?v=f4d16deb2791" width="720" alt="RheoBoard versions">
+<a href="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/home-versions.png?v=f4d16deb2791"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/home-versions.png?v=f4d16deb2791" alt="RheoBoard versions"></a>
 
 RheoBoard is an open, low-cost rheology device. It reads how a soft or viscous sample responds when the sample is pulled into a tube and pushed back out. A digital pressure sensor on that air line sends the trace to a computer over Bluetooth or USB. Three builds share this measurement: RheoBoardOTS - DIY, RheoBoard_v1 - PCB, and RheoPipette - Portable. It is for teaching and research laboratories, not a medical or safety-critical device.
 
