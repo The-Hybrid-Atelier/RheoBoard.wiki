@@ -4,7 +4,7 @@ RheoData is working software. The sketch on [Firmware](Firmware) is the RheoBoar
 
 RheoData runs from another repository. The repository and download link are not supplied on this page yet.
 
-The first REP test is [Assembly Step 06: Run the first REP](Assembly-instructions#step-06-run-the-first-rep). It checks the REP log in USB Serial Monitor; pressure values are sent over BLE and are not displayed in that log.
+The [First REP test](Firmware#first-rep-test) is on the Firmware page. It checks the REP log in USB Serial Monitor; pressure values are sent over BLE and are not displayed in that log.
 
 ## Not written yet
 

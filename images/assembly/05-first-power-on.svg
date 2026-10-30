@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="660" viewBox="0 0 1100 660"><rect width="1100" height="660" fill="#F6FAFC"/>
-<text x="36" y="48" font-family="Arial, sans-serif" font-size="32" fill="#142B43" font-weight="bold">05  First power-on: keep the controls idle</text>
+<text x="36" y="48" font-family="Arial, sans-serif" font-size="32" fill="#142B43" font-weight="bold">First power-on: keep the controls idle</text>
 <text x="36" y="82" font-family="Arial, sans-serif" font-size="20" fill="#526779" font-weight="normal">After the firmware startup check  •  Send no command and do not press the Qwiic button</text>
 <rect x="36" y="115" width="1029" height="65" rx="14" fill="#FFF3E8" stroke="#B7CCD6" stroke-width="2"/>
 <text x="56" y="155" font-family="Arial, sans-serif" font-size="23" fill="#B45C10" font-weight="bold">Before plugging in: confirm jack fit and read the actuator-rating note below.</text>
@@ -28,6 +28,6 @@
 <text x="642" y="400" font-family="Arial, sans-serif" font-size="22" fill="#A32A32" font-weight="bold">12 V</text>
 <text x="36" y="511" font-family="Arial, sans-serif" font-size="23" fill="#142B43" font-weight="normal">Common GND: adapter −, both drivers, ESP32 and PCA9685.</text>
 <rect x="36" y="541" width="1029" height="85" rx="14" fill="#FFFFFF" stroke="#B7CCD6" stroke-width="2"/>
-<text x="56" y="575" font-family="Arial, sans-serif" font-size="24" fill="#007F80" font-weight="bold">STILL → continue to Step 06.</text>
+<text x="56" y="575" font-family="Arial, sans-serif" font-size="24" fill="#007F80" font-weight="bold">STILL → continue to the first REP test.</text>
 <text x="56" y="610" font-family="Arial, sans-serif" font-size="24" fill="#A32A32" font-weight="bold">UNEXPECTED MOVEMENT → unplug the adapter and stop.</text>
 </svg>

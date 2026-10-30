@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="765" viewBox="0 0 1100 765"><rect width="1100" height="765" fill="#F6FAFC"/>
-<text x="36" y="48" font-family="Arial, sans-serif" font-size="32" fill="#142B43" font-weight="bold">06  Run the first REP and inspect its log</text>
+<text x="36" y="48" font-family="Arial, sans-serif" font-size="32" fill="#142B43" font-weight="bold">Run the first REP and inspect its log</text>
 <text x="36" y="82" font-family="Arial, sans-serif" font-size="20" fill="#526779" font-weight="normal">Output-format reference from the firmware  •  Not a captured hardware test</text>
 <rect x="36" y="115" width="1029" height="67" rx="14" fill="#EAF5F2" stroke="#B7CCD6" stroke-width="2"/>
 <text x="56" y="156" font-family="Arial, sans-serif" font-size="25" fill="#007F80" font-weight="bold">115200 baud   |   Newline or carriage return   |   Send: REP</text>

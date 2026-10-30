@@ -13,5 +13,5 @@ This is the tool list for the DIY build.
 
 ## Also named for those steps
 
-- **Arduino IDE 2.x**, for [Install](Firmware#install) on the Firmware page. [Assembly Step 04](Assembly-instructions#step-04-install-firmware) sends the DIY build there.
+- **Arduino IDE 2.x**, for [Install](Firmware#install) on the Firmware page. [Assembly Step 06](Assembly-instructions#install-firmware) sends the DIY build there.
 - **git**, for the manual library install (`git clone` of ThingPlusBLEOSC) in that section.

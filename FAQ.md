@@ -18,19 +18,19 @@ See [Step 01: Mount the components](Assembly-instructions#step-01-mount-the-comp
 
 ## What has to be true before power is applied?
 
-See [Step 02: Connect electronics and check wiring](Assembly-instructions#step-02-connect-electronics-and-check-wiring) and [Step 03: Connect tubing](Assembly-instructions#step-03-connect-tubing). Both stay unpowered.
+See [Steps 02–04: Connect and check electronics](Assembly-instructions#connect-control-boards) and [Step 05: Connect tubing](Assembly-instructions#connect-tubing). Both stay unpowered.
 
 ## How does the power-on test proceed?
 
-See [Step 05: Check power and idle behavior](Assembly-instructions#step-05-check-power-and-idle-behavior).
+See [Step 07: Check power and idle behavior](Assembly-instructions#first-power-on).
 
 ## Which sketch is uploaded?
 
-See [Install](Firmware#install) on the Firmware page. [Assembly Step 04](Assembly-instructions#step-04-install-firmware) sends the RheoBoardOTS - DIY route there. RheoData is on [Software](Software).
+See [Install](Firmware#install) on the Firmware page. [Assembly Step 06](Assembly-instructions#install-firmware) sends the RheoBoardOTS - DIY route there. RheoData is on [Software](Software).
 
 ## How do I calibrate and measure?
 
-See [Calibration and measurement](Calibration-and-measurement). [Step 06: Run the first REP](Assembly-instructions#step-06-run-the-first-rep) checks the REP log in Serial Monitor; it does not display pressure values or calibrate the sensor. A defined pass/fail calibration is not in this guide yet.
+See [Calibration and measurement](Calibration-and-measurement). [First REP test](Firmware#first-rep-test) checks the REP log in Serial Monitor; it does not display pressure values or calibrate the sensor. A defined pass/fail calibration is not in this guide yet.
 
 ## What tools are required beyond the build guide?
 

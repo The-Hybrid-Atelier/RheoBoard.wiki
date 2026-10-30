@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="590" viewBox="0 0 1100 590"><rect width="1100" height="590" fill="#F6FAFC"/>
-<text x="36" y="48" font-family="Arial, sans-serif" font-size="32" fill="#142B43" font-weight="bold">04  Upload, then check startup</text>
+<text x="36" y="48" font-family="Arial, sans-serif" font-size="32" fill="#142B43" font-weight="bold">Upload, then check startup</text>
 <text x="36" y="82" font-family="Arial, sans-serif" font-size="20" fill="#526779" font-weight="normal">Arduino IDE 2.x  •  Setup reference, not a screenshot of a connected board</text>
 <rect x="36" y="115" width="1029" height="65" rx="14" fill="#FFF3E8" stroke="#B7CCD6" stroke-width="2"/>
 <text x="55" y="155" font-family="Arial, sans-serif" font-size="23" fill="#B45C10" font-weight="bold">USB connected   |   12 V adapter UNPLUGGED   |   Battery DISCONNECTED</text>

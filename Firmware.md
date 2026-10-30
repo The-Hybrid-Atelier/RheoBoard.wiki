@@ -2,7 +2,7 @@ The sketch is [`RheoBoardOTS.ino`](https://github.com/The-Hybrid-Atelier/RheoBoa
 
 The channel map is in [Firmware controls](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md). RheoData is on [Software](Software).
 
-RheoBoardOTS - DIY builders reach this page from [Assembly Step 04](Assembly-instructions#step-04-install-firmware).
+RheoBoardOTS - DIY builders reach this page from [Assembly Step 06](Assembly-instructions#install-firmware).
 
 <a id="install"></a>
 
@@ -113,7 +113,40 @@ If a startup line names a missing board, follow that row. Those actions remove p
 - [ ] The monitor does not show `PneumaticSystem: HAL init failed (PCA9685 and/or MPRLS not found).`
 - [ ] USB is connected, the battery is disconnected, and the adapter is unplugged from the wall
 
-When this startup check passes, return to [Assembly Step 05: Check power and idle behavior](Assembly-instructions#step-05-check-power-and-idle-behavior). Leave USB connected. Leave the adapter unplugged from the wall.
+When this startup check passes, return to [Assembly Step 07: Check power and idle behavior](Assembly-instructions#first-power-on). Leave USB connected. Leave the adapter unplugged from the wall.
+
+<a id="first-rep-test"></a>
+
+## First REP test
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/06-rep-log.png?v=97cccff1f5c2" alt="REP output-format reference, not a captured run: #REP_START, default phase marks, #REP_SAMPLES with a positive count, and #REP_END. Numeric values vary." width="800">
+
+1. Complete [Assembly Step 07: Check power and idle behavior](Assembly-instructions#first-power-on) first. Continue with USB and 12 V connected and the battery disconnected. Use the [firmware defaults](#defaults).
+2. Set Serial Monitor to **115200 baud** and Newline, Carriage return, or Both NL & CR. Send `REP`; **this operates the pumps and valve**.
+3. After the REP finishes, check the four highlighted parts of the log. `<ms>` and `<count>` in the image stand for numbers in your output.
+4. After `#REP_END`, **unplug the adapter, then disconnect USB**. The valve remains full-on after REP until the sketch releases it; unplugging the adapter removes coil power.
+
+<details>
+<summary>REP log checks in text</summary>
+
+| Output | Check |
+|---|---|
+| `#REP_START` | The REP log begins. |
+| `#PH,<ms>,<phase>` | Phase marks are present; time is in milliseconds since REP started. |
+| `#REP_SAMPLES,<count>` | Stored sample count is greater than zero. |
+| `#REP_END` | The log is complete. |
+
+The log prints after REP finishes. Pressure values go over BLE as `/rheo/sense/air`; USB does not show them or `#S` lines for REP.
+
+</details>
+
+If a required line is missing or the count is zero, unplug the adapter and disconnect USB before inspecting wiring. Return to the [DIY startup check](#diy-startup-check).
+
+- [ ] All four log checks pass; adapter, USB, and battery are disconnected
+
+This checks controller completion and a stored sample count. It does not verify tubing connections, actuator operation, or pressure accuracy, and it is not a calibration.
+
+Return to [Assembly Step 08: Complete the controller test](Assembly-instructions#complete-controller-test) to finish the build checklist.
 
 <a id="i2c-addresses"></a>
 
@@ -145,7 +178,9 @@ Serial `REP` runs one REP. The BLE address for one REP is `/rheo/rep`. The BLE a
 
 The default interval is 500 ms (`REP_INTERVAL_MS`). In a triad, that value is the gap after one REP finishes, before the next REP starts.
 
-## After the first measurement
+<a id="after-the-first-measurement"></a>
+
+## Other controller commands
 
 These commands run the pumps or the valve.
 
