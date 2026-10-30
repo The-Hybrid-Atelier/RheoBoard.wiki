@@ -32,9 +32,9 @@ Leave the adapter unplugged from the wall until [Step 05](#step-05-check-power-a
 
 ## Step 01: Mount the components
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-built-panel.jpg" alt="Assembled DIY panel with two pumps, valve, two L298N drivers, PCA9685, ESP32, button and pressure sensor" width="480">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-labeled-overview.png" alt="Labeled RheoBoardOTS panel overview with pumps, valve, drivers, controller, button and pressure sensor" width="480">
 
-*Assembled panel. Use Step 02 for connections.*
+*Labeled overview; wiring and tubing hidden for clarity. [Built panel photo](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-built-panel.jpg). Use Step 02 for connections.*
 
 1. Use the two-L298N plate, `part_01_large_two_L298N.stl` (218 × 208 × 3 mm). Put each pump in a printed holder and the valve on its bracket; zip-tie them to the plate.
 2. Seat the boards in their trays as shown below. Use two L298N trays. Put the Qwiic Button in its holder.

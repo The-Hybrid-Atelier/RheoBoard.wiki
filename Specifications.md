@@ -16,7 +16,7 @@ From [Parts to 3D print](Parts-to-3D-print):
 
 - The CAD design for RheoBoardOTS is [`RheoBoardOTS_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD): layout drawings, plates to print, the other parts to print, and a tray for each electronics board. Concept visuals are in [`concept`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/concept).
 - Current printable meshes and their dimensions are listed on [Parts to 3D print](Parts-to-3D-print). Dimensions from the former STEP geometry do not describe the current STL files.
-- Placement is the annotated panel photo. <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/panel/panel-annotated.jpg" width="480" alt="3D-printed panel"> The annotated panel file in the repository is `BuildYourOwn/RheoBoardOTS/cad/concept/panel-annotated.pdf`. The readable labels are in Step 01 of the [assembly instructions](Assembly-instructions).
+- The labeled overview identifies the panel components; wiring and tubing are hidden for clarity. <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-labeled-overview.png" width="480" alt="Labeled RheoBoardOTS panel overview"> The downloadable overview in the repository is `BuildYourOwn/RheoBoardOTS/cad/concept/panel-annotated.pdf`. The readable labels are in Step 01 of the [assembly instructions](Assembly-instructions).
 
 The GL45 cap and tube are on [Sensing Setup](Sensing-Setup). The CAD is in [`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup).
 
