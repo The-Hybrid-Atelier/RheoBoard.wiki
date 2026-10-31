@@ -130,7 +130,7 @@ Follow the [Fritzing-style wiring picture in Step 02](#connect-control-boards) f
 
 **Keep the two drivers' +5 V outputs separate from each other, the ESP32, and any other 5 V source.** `5V-EN` is the jumper; `+5 V` is the regulator output.
 
-Confirm the plug fits the jack before power-on: the [ALT-1202 plug and PRT-10288 jack](Parts-to-buy) are listed as 5.5 × 2.5 mm and 5.5 × 2.1 mm respectively; compatibility is unconfirmed. The adapter is center-positive.
+Confirm the plug fits the jack before power-on: the [ALT-1202 plug and PRT-10288 jack](Parts-to-buy) are listed as 5.5 × 2.5 mm and 5.5 × 2.1 mm respectively. The adapter is center-positive.
 
 <details>
 <summary>Pin-by-pin driver and power connections</summary>
@@ -254,7 +254,7 @@ The ZR370-02PM draws air through its side port and pushes it out its tubing port
 
 After the firmware startup check passes, leave USB connected to power the ESP32 and control boards. Connect the 12 V adapter below to power the drivers, pumps, and valve.
 
-The 12 V adapter feeds both L298N motor inputs directly, with no extra converters. The pumps are rated about 4.5 V and the valve about 6 V. This direct drive has been operated, including short REPs and continuous pumping. Whether that stays inside those ratings is still an open engineering question.
+The 12 V adapter feeds both L298N motor inputs directly, with no extra converters. The pumps are rated about 4.5 V and the valve about 6 V.
 
 Before switching on, confirm the plug-to-jack fit described in [Step 03](#connect-the-power-wiring).
 

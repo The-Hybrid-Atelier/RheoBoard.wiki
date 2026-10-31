@@ -1,13 +1,5 @@
-RheoData is working software. The sketch on [Firmware](Firmware) is the RheoBoardOTS DIY controller. It is not claimed ready for the v1.05 PCB, and it is not the RheoPipette program.
+RheoData software notes are in [`software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software).
 
-## Available now
+The sketch on [Firmware](Firmware) is the RheoBoardOTS DIY controller. Its pin mapping is incompatible with the v1.05 PCB, and it is not the RheoPipette program.
 
-RheoData runs from another repository. The repository and download link are not supplied on this page yet.
-
-The [First REP test](Firmware#first-rep-test) is on the Firmware page. It checks the REP log in USB Serial Monitor; pressure values are sent over BLE and are not displayed in that log.
-
-## Not written yet
-
-> **Guide to add:** RheoData setup, connection, recording, and export.
-
-Notes kept in this hardware repository are in [`software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software). Download, pairing, the connected indicator, and how to start and name a REP are not in that folder yet.
+The [First REP test](Firmware#first-rep-test) checks the REP log in USB Serial Monitor. Pressure values are sent over BLE and are not displayed in that log.

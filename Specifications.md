@@ -20,13 +20,13 @@ From [Parts to 3D print](Parts-to-3D-print):
 
 The GL45 cap and tube are on [Sensing Setup](Sensing-Setup). The CAD is in [`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup).
 
-Fasteners are 4 mm zip ties. A count is not stated.
+Fasteners are 4 mm zip ties.
 
 Component sizes, from the bill of materials and the component datasheets:
 
 - <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/air-pump-4699/air-pump-4699.jpg" width="384" alt="Adafruit 4699 air pump"> Pumps: Adafruit 4699 / ZR370-02PM, **58.2 × Ø27.0 mm nominal**
 - <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/air-valve-4663/air-valve-4663.jpg" width="384" alt="Adafruit 4663 air valve"> VALVE2: Adafruit 4663 / FA0520E, **36.02 × 14.5 mm** top-view envelope
-- Adafruit PCA9685 16-channel PWM/Servo driver, product 815. I2C `0x40`. No bare-board photo in this repository.
+- Adafruit PCA9685 16-channel PWM/Servo driver, product 815. I2C `0x40`.
 - <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/esp32-thing-plus/esp32-thing-plus.jpg" width="384" alt="ESP32 Thing Plus"> ESP32 Thing Plus WRL-15663: **64.77 × 22.86 mm**
 - <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/qwiic-micropressure/qwiic-micropressure.jpg" width="384" alt="Qwiic MicroPressure"> SparkFun MPRLS and <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/qwiic-button/qwiic-button.jpg" width="384" alt="Qwiic Button"> Qwiic Button: **25.4 × 25.4 mm** each
 - <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/l298n/l298n.jpg" width="198" alt="L298N"> L298N modules: generic module dimensions vary; check your exact boards
@@ -39,7 +39,7 @@ Pumps are rated ~4.5–5 V and the valve ~6 V. Adafruit's ~50% pump duty-cycle r
 
 ## DIY firmware
 
-From the firmware reference. This sketch is the RheoBoardOTS DIY controller. The sketch and BLE device name are `RheoBoardOTS`. Serial baud is 115200. It is not claimed ready for the v1.05 PCB.
+From the firmware reference. This sketch is the RheoBoardOTS DIY controller. The sketch and BLE device name are `RheoBoardOTS`. Serial baud is 115200. The DIY pin mapping is incompatible with the v1.05 PCB.
 
 I2C addresses:
 

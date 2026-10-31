@@ -73,7 +73,7 @@ The v1 board fits both U4 and U7. The v1.05 sheet removes U4. On that board, U7,
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-mprls-5de8b1fd.png" width="640" alt="Current v1.05 MPRLS U5 with U14 reset supervisor and C70">
 
-`5_Pressure Sensor`. U5 is the MPRLS pressure sensor. U14 (TLV803EA29DBZR) and C70 sit inside this block, above U5, on +3V3; U14 drives U5 RES to hold the sensor in reset during supply startup. Startup, brownout recovery, and pressure performance still require bench verification.
+`5_Pressure Sensor`. U5 is the MPRLS pressure sensor. U14 (TLV803EA29DBZR) and C70 sit inside this block, above U5, on +3V3; U14 drives U5 RES to hold the sensor in reset during supply startup.
 
 ## Power
 
@@ -84,7 +84,7 @@ The v1 board fits both U4 and U7. The v1.05 sheet removes U4. On that board, U7,
 | +5V4 | Current v1.05 valve rail, nominal 5.4 V; the earlier v1 design used +6V. |
 | +3V3 | Logic rail on the schematic. |
 
-These are nominal design rails, not measured results for an assembled board.
+Voltages in the table are nominal schematic values.
 
 ## Connectors
 

@@ -1,6 +1,6 @@
 This is the 3D-printed GL45 cap and the tube for that cap, used with a GL45 bottle. The bottle is not a printed part. The CAD is in [`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup): caps in `caps/`, tubes in `tubes/`, the photo in `images/`, and the DURAN catalog in [`references/DURAN_Caps_and_Connection_Systems.pdf`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/Sensing%20Setup/references/DURAN_Caps_and_Connection_Systems.pdf). That catalog stays under the publisher's terms.
 
-A slicer opens the STL files. Copy count, orientation, supports, and material are not stated.
+A slicer opens the STL files.
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/sensing/gl45-cap-and-tube.jpg" width="720" alt="Printed GL45 cap and tube on a GL45 bottle, side view on the left and top view on the right">
 

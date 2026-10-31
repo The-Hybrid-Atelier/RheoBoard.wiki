@@ -1,4 +1,4 @@
-The CAD is in [`RheoPipette_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoPipette/RheoPipette_CAD). RheoPipette needs trays for three boards: the ESP32 Thing Plus, the SparkFun Qwiic Button, and the SparkFun Qwiic MicroPressure. The button and the MicroPressure use the same file, [`MicroPressure_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoPipette/RheoPipette_CAD/MicroPressure_tray.stl), because the boards are the same size. A slicer opens the STL files. Copy count, orientation, supports, and material are not stated.
+The CAD is in [`RheoPipette_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoPipette/RheoPipette_CAD). RheoPipette needs trays for three boards: the ESP32 Thing Plus, the SparkFun Qwiic Button, and the SparkFun Qwiic MicroPressure. The button and the MicroPressure use the same file, [`MicroPressure_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoPipette/RheoPipette_CAD/MicroPressure_tray.stl), because the boards are the same size. A slicer opens the STL files.
 
 ### Trays
 
