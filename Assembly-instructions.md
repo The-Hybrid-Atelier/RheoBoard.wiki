@@ -29,12 +29,12 @@ Two pumps and one valve run a [REP](What-is-REP). The ESP32 controls them throug
 
 | Stage | USB | 12 V adapter |
 |---|---|---|
-| Steps 01–05: assemble, wire, check continuity, connect tubing | Disconnected | Unplugged from wall |
+| Steps 01–05: assemble, check wiring, connect tubing | Disconnected | Unplugged from wall |
 | Step 06: upload firmware and check startup | Connected | Unplugged from wall |
 | Steps 07–08: idle check and REP test | Connected | Connected and powered |
 | Finished testing | Disconnect after 12 V | Unplug first |
 
-Leave the battery disconnected throughout this guide. Continuity is an **unpowered wiring check**: the meter supplies its own test current. The powered tests begin in Step 07.
+Leave the battery disconnected throughout this guide. Step 04 checks the wiring; powered tests begin in Step 07.
 
 <a id="step-01-assemble-the-platform"></a>
 <a id="step-01-mount-the-components"></a>
@@ -200,32 +200,12 @@ Connect the barrel plug to the jack and wire the screw terminals below. The adap
 
 ## Step 04: Check wiring before power-on
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/04-continuity-detail.png" alt="Unpowered continuity example: meter probes touch the jack positive terminal and the left L298N motor-power screw, at opposite ends of the same supply path" width="800">
-
-**All power disconnected for this check.** Compare the wiring with the [Step 02 picture](#connect-control-boards), then check:
-
-- [ ] PCA9685 VCC goes to ESP32 3V3; V+ and OE are open
-- [ ] Both drivers have `5V-EN` installed and `ENA`/`ENB` caps removed
-- [ ] Jack polarity and common ground match the picture; the drivers' +5 V outputs stay separate
-- [ ] The meter shows continuity for every pair in the table below
-
-<details>
-<summary>Continuity: where to put the meter probes</summary>
-
-With all power disconnected, set the meter to continuity. Touch one probe to each point in a row; expect continuity for every pair. Keep the wiring in place. These checks cover the listed connections; do not probe between positive and ground for this check.
-
-| One probe | Other probe |
-|---|---|
-| PRT-10288 positive screw terminal | Left L298N motor-power screw |
-| PRT-10288 positive screw terminal | Right L298N motor-power screw |
-| PRT-10288 negative screw terminal | Left L298N GND screw |
-| PRT-10288 negative screw terminal | Right L298N GND screw |
-| PRT-10288 negative screw terminal | ESP32 GND pin |
-| PRT-10288 negative screw terminal | PCA9685 GND |
-
-[Meter reference: continuity measurements require power to be removed](https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-measure-resistance).
-
-</details>
+- With all power disconnected, compare the connections with the [Step 02 wiring picture](#connect-control-boards).
+- Check PCA9685 VCC connects to ESP32 3V3; leave V+ and OE open.
+- Check both drivers have `5V-EN` installed and `ENA`/`ENB` jumper caps removed.
+- Check jack positive connects to both motor-power inputs, and jack negative connects to the common ground.
+- Keep each driver's +5 V output separate from the other driver and the ESP32.
+- Check wires are secure and no loose strands bridge adjacent terminals.
 
 <a id="6-connect-the-tubing"></a>
 <a id="step-03-connect-tubing"></a>
