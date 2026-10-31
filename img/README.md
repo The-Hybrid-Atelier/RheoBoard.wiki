@@ -54,12 +54,12 @@ to the product page for authoritative specs.
 | `panel/encloser_pic2.jpg` | Enclosure concept view | Copied from `BuildYourOwn/RheoBoardOTS/cad/concept/encloser_pic2.jpg` and resaved as JPEG. That source file is PNG data with a `.jpg` name. Not fetched. |
 | `panel/encloser_pic3.jpg` | Enclosure concept view | Copied from `BuildYourOwn/RheoBoardOTS/cad/concept/encloser_pic3.jpg` and resaved as JPEG. That source file is PNG data with a `.jpg` name. Not fetched. |
 | `teaser/teaser.jpg` | Assembled bench prototype used as the project hero image | Copied from `BuildYourOwn/RheoBoardOTS/images/teaser.jpg`. User-provided project photo. |
-| `../images/rheoboardots-labeled-overview.png` | Labeled RheoBoardOTS component overview | AI-assisted render from the maintainer's built-panel reference, approved October 30, 2026. Wiring and tubing hidden for clarity. `../images/diy-annotated.jpg` and `../images/step01-component-overview.jpg` are JPEG aliases of this overview. |
+| `../images/rheoboardots-labeled-overview.png` | Labeled RheoBoardOTS component overview | AI-assisted render from the maintainer's built-panel reference. Wiring and tubing hidden for clarity. `../images/diy-annotated.jpg` and `../images/step01-component-overview.jpg` are JPEG aliases of this overview. |
 | `portable/rheopipette.jpg` | Current RheoPipette | Photo of a Socorex pipette with the inline adapter, Qwiic boards, clear tubing, and a disposable tip. Copied from `BuildYourOwn/RheoPipette/rheopipette.jpg`. |
 | `portable/thing_plus_tray.png` | CAD view of the former ESP32 Thing Plus tray | Rendered from the former `thing_plus_tray.stp`. That file is not in the repository. Not a photograph. |
 | `portable/micropressure_tray.png` | CAD view of the former Qwiic MicroPressure tray | Rendered from the former `micropressure_tray.stp`. That file is not in the repository. Not a photograph. |
 | `portable/battery_tray.png` | CAD view of the former battery tray | Rendered from the former `battery_tray.stp`. That file is not in the repository. Not a photograph. |
-| `../images/home-versions.png` | Four-panel Home figure | Approved AI-assisted collage updated October 30, 2026, with dark label boxes and white text. (a) Labeled RheoBoardOTS overview, wiring and tubing hidden for clarity. (b) Open gray enclosure concept. (c) Illustration of the v1.05 board; use the native renders and drawings linked from PCB Design for design details. (d) Current RheoPipette. |
+| `../images/home-versions.png` | Four-panel Home figure | (a) Labeled RheoBoardOTS overview, wiring and tubing hidden for clarity. (b) Open gray enclosure concept. (c) Illustration of the v1.05 board; use the native renders and drawings linked from PCB Design for design details. (d) Current RheoPipette. |
 
 ## Notes
 

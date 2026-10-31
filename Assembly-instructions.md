@@ -21,27 +21,14 @@ Two pumps and one valve run a [REP](What-is-REP). The ESP32 controls them throug
 - Wiring files: [`electronic-wiring`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring) and [`tube-wiring`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/hardware/tube-wiring).
 - Tools are on [Assembly tools](Assembly-tools).
 - Solder only if a board lacks headers or an actuator lead is not fitted.
-- Read [Safety](Safety) before you connect the adapter or USB.
-
-## Power
-
-**Powered operation needs both supplies:** USB powers the ESP32 and control boards; the [12 V adapter](Parts-to-buy) powers the drivers, pumps, and valve. Keep both connected throughout the idle check and REP test.
-
-| Stage | USB | 12 V adapter |
-|---|---|---|
-| Steps 01–05: assemble, check wiring, connect tubing | Disconnected | Unplugged from wall |
-| Step 06: upload firmware and check startup | Connected | Unplugged from wall |
-| Steps 07–08: idle check and REP test | Connected | Connected and powered |
-| Finished testing | Disconnect after 12 V | Unplug first |
-
-Step 04 checks the wiring; powered tests begin in Step 07.
+- Keep USB and the 12 V adapter disconnected while assembling and wiring. See [Safety](Safety).
 
 <a id="step-01-assemble-the-platform"></a>
 <a id="step-01-mount-the-components"></a>
 
 ## Step 01: Mount the components
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-labeled-overview.png" alt="Labeled RheoBoardOTS panel overview with pumps, valve, drivers, controller, button and pressure sensor" width="480">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-labeled-overview.png?v=b43b52849bda" alt="Labeled RheoBoardOTS panel overview with pumps, valve, drivers, controller, button and pressure sensor" width="480">
 
 *Labeled overview; wiring and tubing hidden for clarity. [Built panel photo](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-built-panel.jpg). Use Steps 02–04 for connections and wiring checks.*
 
@@ -184,7 +171,7 @@ Each 5 V connection below uses only that driver's own regulator output.
 
 **Power distribution**
 
-Connect the barrel plug to the jack and wire the screw terminals below. The adapter remains off during assembly (see [Power](#power)). Center contact is positive; outer sleeve is negative.
+Connect the barrel plug to the jack and wire the screw terminals below. Center contact is positive; outer sleeve is negative.
 
 | From | To |
 |---|---|
@@ -265,7 +252,7 @@ The ZR370-02PM draws air through its side port and pushes it out its tubing port
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/05-first-power-on.png?v=8957ad6e6dcc" alt="Photo power guide: computer USB to the ESP32 micro-USB socket, and 12 V adapter through barrel jack and breadboard to both L298N motor-power inputs; keep controls idle" width="900">
 
-Start after the firmware startup check passes, with USB still connected. This step turns on the actuator supply.
+After the firmware startup check passes, leave USB connected to power the ESP32 and control boards. Connect the 12 V adapter below to power the drivers, pumps, and valve.
 
 The 12 V adapter feeds both L298N motor inputs directly, with no extra converters. The pumps are rated about 4.5 V and the valve about 6 V. This direct drive has been operated, including short REPs and continuous pumping. Whether that stays inside those ratings is still an open engineering question.
 

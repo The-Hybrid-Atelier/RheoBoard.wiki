@@ -6,7 +6,7 @@ The current DIY hardware is the flat 3D-printed panel.
 
 RheoBoardOTS - DIY uses two air pumps, one valve, an ESP32 with BLE, and a Qwiic MicroPressure sensor. On command, it runs a REP (retraction-extrusion pulse) and streams the pressure trace.
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-labeled-overview.png" width="480" alt="Labeled overview of the RheoBoardOTS - DIY panel">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-labeled-overview.png?v=b43b52849bda" width="480" alt="Labeled overview of the RheoBoardOTS - DIY panel">
 
 **Next:** [Parts to buy](Parts-to-buy).
 
