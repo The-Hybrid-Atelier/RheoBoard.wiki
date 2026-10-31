@@ -56,9 +56,11 @@ Two pumps and one valve run a [REP](What-is-REP). The ESP32 controls them throug
 
 **Component wiring**
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/02-component-wiring.png?v=6546dba0b344" alt="RheoBoardOTS component wiring with the ESP32, PCA9685, two L298N modules, pumps, valve, and power distribution" width="900">
+Current panel connections.
 
-[Full-size image](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/02-component-wiring.png?v=6546dba0b344) · [Editable SVG](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/rheoboardots-fritzing.svg)
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/02-component-wiring.png?v=3b3a40abf3ba" alt="RheoBoardOTS component wiring with the ESP32, PCA9685, two L298N modules, pumps, valve, and power distribution" width="900">
+
+[Full-size image](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/02-component-wiring.png?v=3b3a40abf3ba) · [Editable SVG](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/rheoboardots-fritzing.svg)
 
 <a id="1-connect-the-qwiic-boards"></a>
 
@@ -101,9 +103,9 @@ Leave V+ and OE open.
 
 **Connection reference**
 
-<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/wiring-diagram.png?v=6550de6a5e23" alt="Electrical wiring diagram for the ESP32, PCA9685, two L298N modules, pumps, and valve" width="900">
+<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/wiring-diagram.png?v=2a2f03b8c41f" alt="Electrical wiring diagram for the ESP32, PCA9685, two L298N modules, pumps, and valve" width="900">
 
-[Open the full-size diagram](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/wiring-diagram.png?v=6550de6a5e23)
+[Open the full-size diagram](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/wiring-diagram.png?v=2a2f03b8c41f)
 
 </details>
 
@@ -126,7 +128,7 @@ Follow the [Fritzing-style wiring picture in Step 02](#connect-control-boards) f
 
 1. On **both L298N modules**, keep `5V-EN` installed and remove the `ENA` and `ENB` jumper caps.
 2. Connect the PCA9685, drivers, pumps, and valve as pictured. Use channels **10 → left ENA**, **9 → right ENB**, and **8 → right ENA**. Leave channel 11 unwired.
-3. Connect the jack's **positive** terminal through the breadboard to both motor-power inputs. Connect **negative** to the common ground shared by both drivers, ESP32, and PCA9685.
+3. Connect the jack's **positive** terminal through the breadboard to both motor-power inputs. Connect **negative** through the breadboard to both L298N GND terminals.
 
 **Keep the two drivers' +5 V outputs separate from each other, the ESP32, and any other 5 V source.** `5V-EN` is the jumper; `+5 V` is the regulator output.
 
@@ -176,7 +178,7 @@ Connect the barrel plug to the jack and wire the screw terminals below. Center c
 | From | To |
 |---|---|
 | PRT-10288 positive screw terminal, via a breadboard | Left L298N motor-power screw and right L298N motor-power screw |
-| PRT-10288 negative screw terminal, via a breadboard | Left L298N GND, right L298N GND, ESP32 GND, and PCA9685 GND |
+| PRT-10288 negative screw terminal, via a breadboard | Left L298N GND and right L298N GND |
 
 </details>
 
@@ -190,7 +192,7 @@ Connect the barrel plug to the jack and wire the screw terminals below. Center c
 - With all power disconnected, compare the connections with the [Step 02 wiring picture](#connect-control-boards).
 - Check the sensor’s Qwiic-to-jumper cable reaches PCA9685 GND, VCC (3.3 V), SDA, and SCL; leave V+ and OE open.
 - Check both drivers have `5V-EN` installed and `ENA`/`ENB` jumper caps removed.
-- Check jack positive connects to both motor-power inputs, and jack negative connects to the common ground.
+- Check jack positive connects to both motor-power inputs, and jack negative connects to both L298N GND terminals.
 - Keep each driver's +5 V output separate from the other driver and the ESP32.
 - Check wires are secure and no loose strands bridge adjacent terminals.
 

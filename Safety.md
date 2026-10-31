@@ -21,7 +21,7 @@ The pumps and the valve run from a mains-powered 12 V DC adapter. On the DIY pan
 
 Use a regulated, center-positive 12 V adapter with a barrel plug 5.5 mm outside and 2.5 mm inside.
 
-- On the DIY panel, use at least 2 A. The adapter on [Parts to buy](Parts-to-buy) is the Cysljoyful ALT-1202, 12 V at 2 A. Its barrel plug goes into the SparkFun PRT-10288 female jack. That jack is 5.5×2.1 mm. The ALT-1202 plug is 5.5 mm outside and 2.5 mm inside. Confirm this plug-to-jack fit before proceeding to power-on. From the PRT-10288 screw terminals, a breadboard feeds both L298N motor-power inputs. The outer sleeve is negative and goes into the common ground, including both L298N GND screws and the ESP32 GND pin. The adapter does not power the ESP32.
+- On the DIY panel, use at least 2 A. The adapter on [Parts to buy](Parts-to-buy) is the Cysljoyful ALT-1202, 12 V at 2 A. Its barrel plug goes into the SparkFun PRT-10288 female jack. That jack is 5.5×2.1 mm. The ALT-1202 plug is 5.5 mm outside and 2.5 mm inside. Confirm this plug-to-jack fit before proceeding to power-on. From the PRT-10288 screw terminals, a breadboard feeds both L298N motor-power inputs. The outer sleeve is negative and connects through the breadboard to both L298N GND screws. The adapter does not power the ESP32.
 - On the PCB, that plug fits the board's 12 V jack. The input fuse is 2 A. Start with a 12 V, 2 A adapter. A larger adapter does not increase the current the board is allowed to draw. The current v1.05 board has nominal 4.5 V pump and 5.4 V valve rails; the earlier v1 valve rail was nominally 6 V.
 
 Leave micro-USB, the battery, and the 12 V adapter disconnected while you connect electronics or tubing. Keep 12 V on the adapter input. Do not feed 12 V into the ESP32.
@@ -30,6 +30,8 @@ Leave micro-USB, the battery, and the 12 V adapter disconnected while you connec
 - On the PCB, apply 12 V the first time with the controller and the loads disconnected. Stop if the supply current-limits, a rail voltage is unexpected, or anything heats up.
 
 To stop the pumps and the valve, unplug the 12 V adapter from the wall. On the DIY panel, a double-click latches the vacuum pump in the sketch, so closing the app leaves it running. Double-click again to release it. On the PCB, a dropped controller link leaves the last command running, and the buttons do not cut 12 V.
+
+The [L298N input levels](https://www.st.com/resource/en/datasheet/l298.pdf) are referenced to driver GND. PWM control requires a shared signal-ground reference between the PCA9685 and L298N drivers.
 
 ## ESP32 5 V pin
 
