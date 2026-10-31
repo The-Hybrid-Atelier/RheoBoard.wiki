@@ -56,9 +56,9 @@ Two pumps and one valve run a [REP](What-is-REP). The ESP32 controls them throug
 
 **Component wiring**
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/02-component-wiring.png" alt="RheoBoardOTS component wiring with the ESP32, PCA9685, two L298N modules, pumps, valve, and power distribution" width="900">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/02-component-wiring.png?v=6546dba0b344" alt="RheoBoardOTS component wiring with the ESP32, PCA9685, two L298N modules, pumps, valve, and power distribution" width="900">
 
-[Full-size image](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/02-component-wiring.png) · [Editable SVG](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/rheoboardots-fritzing.svg)
+[Full-size image](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/02-component-wiring.png?v=6546dba0b344) · [Editable SVG](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/rheoboardots-fritzing.svg)
 
 <a id="1-connect-the-qwiic-boards"></a>
 
@@ -66,7 +66,7 @@ Two pumps and one valve run a [REP](What-is-REP). The ESP32 controls them throug
 
 ### Connect the Qwiic boards
 
-Join the ESP32 Thing Plus, Qwiic Button, and MicroPressure sensor with two Qwiic cables. The button and sensor can be in either order. The PCA9685 connects separately below.
+Connect ESP32 Thing Plus → Qwiic Button → MicroPressure with two Qwiic cables. Use the sensor’s spare Qwiic port for the PCA9685 connection below.
 
 <a id="2-connect-the-pca9685"></a>
 
@@ -74,36 +74,36 @@ Join the ESP32 Thing Plus, Qwiic Button, and MicroPressure sensor with two Qwiic
 
 ### Connect the PCA9685
 
-The PCA9685 (Adafruit product 815) has no Qwiic socket. Connect four header jumpers as shown below. Leave the address jumpers unset (`0x40`).
+Plug a Qwiic-to-jumper cable into the MicroPressure sensor’s spare Qwiic port. Connect its four jumper ends to the PCA9685 (Adafruit product 815) as listed below. Leave the address jumpers unset (`0x40`).
 
 <details>
 <summary>Pin-by-pin PCA9685 connections</summary>
 
-| ESP32 Thing Plus | PCA9685 |
+| Qwiic-to-jumper cable from MicroPressure | PCA9685 |
 |---|---|
-| 3V3 | VCC |
-| GND | GND |
-| SDA, GPIO 23 | SDA |
-| SCL, GPIO 22 | SCL |
+| Red · 3.3 V | VCC |
+| Black · GND | GND |
+| Blue · SDA | SDA |
+| Yellow · SCL | SCL |
 
 </details>
 
 Leave V+ and OE open.
 
-- [ ] Qwiic boards are connected; PCA9685 has four header jumpers, with V+ and OE open
+- [ ] Qwiic chain reaches the PCA9685 through the sensor’s breakout cable; V+ and OE are open
 
 <details>
 <summary>Technical wiring references</summary>
 
 **Control boards**
 
-<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/wiring-control-boards.png" alt="Qwiic chain and four separate ESP32-to-PCA9685 header connections" width="900">
+<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/wiring-control-boards.png?v=5152eb236746" alt="Qwiic chain with a sensor-to-PCA9685 Qwiic-to-jumper cable" width="900">
 
 **Connection reference**
 
-<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/wiring-diagram.png" alt="Electrical wiring diagram for the ESP32, PCA9685, two L298N modules, pumps, and valve" width="900">
+<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/wiring-diagram.png?v=6550de6a5e23" alt="Electrical wiring diagram for the ESP32, PCA9685, two L298N modules, pumps, and valve" width="900">
 
-[Open the full-size diagram](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/wiring-diagram.png)
+[Open the full-size diagram](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/wiring-diagram.png?v=6550de6a5e23)
 
 </details>
 
@@ -188,7 +188,7 @@ Connect the barrel plug to the jack and wire the screw terminals below. Center c
 ## Step 04: Check wiring before power-on
 
 - With all power disconnected, compare the connections with the [Step 02 wiring picture](#connect-control-boards).
-- Check PCA9685 VCC connects to ESP32 3V3; leave V+ and OE open.
+- Check the sensor’s Qwiic-to-jumper cable reaches PCA9685 GND, VCC (3.3 V), SDA, and SCL; leave V+ and OE open.
 - Check both drivers have `5V-EN` installed and `ENA`/`ENB` jumper caps removed.
 - Check jack positive connects to both motor-power inputs, and jack negative connects to the common ground.
 - Keep each driver's +5 V output separate from the other driver and the ESP32.

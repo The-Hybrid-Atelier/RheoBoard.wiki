@@ -57,7 +57,6 @@ When the PCA9685 answers, the monitor also prints these boot lines before that o
 
 ```text
 PneumaticSystem: PCA9685 addr 0x40, setPWMFreq(1000), totem-pole.
-PneumaticSystem: header jumpers SDA GPIO 23 / SCL GPIO 22 (not a Qwiic plug).
 PneumaticSystem: INA is ENA (OUT1/OUT2), INB is ENB (OUT3/OUT4).
 PneumaticSystem: ch 8 = RIGHT ENA valve, ch 9 = RIGHT ENB pressure pump.
 PneumaticSystem: ch 10 = LEFT ENA vacuum pump. LEFT ENB is tied to GND.
@@ -103,9 +102,9 @@ If a startup line names a missing board, follow that row. Those actions remove p
 | Message | Next action |
 |---|---|
 | `Qwiic button not found (optional, skipping).` | Recheck the Qwiic Button. The sketch continues. Unplug the adapter from the wall and disconnect USB before you change a wire. |
-| `PneumaticSystem: PCA9685 not found on I2C addr 0x40 (header SDA GPIO 23 / SCL GPIO 22).` | Stop. Unplug the adapter from the wall and disconnect USB. Recheck the four header jumpers: GND, 3V3 to VCC, SDA GPIO 23, SCL GPIO 22. |
+| `PneumaticSystem: PCA9685 not found on I2C addr 0x40 (header SDA GPIO 23 / SCL GPIO 22).` | Stop. Unplug the adapter from the wall and disconnect USB. Recheck the Qwiic-to-jumper cable from the MicroPressure sensor: black to GND, red to VCC, blue to SDA, yellow to SCL. |
 | `PneumaticSystem: MPRLS pressure sensor not found on Qwiic bus.` | Stop. Unplug the adapter from the wall and disconnect USB. Recheck the MicroPressure sensor on the Qwiic cables. |
-| `PneumaticSystem: HAL init failed (PCA9685 and/or MPRLS not found).` | Stop. The sketch does not continue. Unplug the adapter from the wall, disconnect USB, then recheck the header jumpers and the Qwiic cables. |
+| `PneumaticSystem: HAL init failed (PCA9685 and/or MPRLS not found).` | Stop. The sketch does not continue. Unplug the adapter from the wall, disconnect USB, then recheck the Qwiic cables and the sensor-to-PCA9685 breakout cable. |
 
 **Check:**
 
@@ -159,7 +158,7 @@ Return to [Assembly Step 08: Run one REP and finish](Assembly-instructions#run-o
 | SparkFun Qwiic MicroPressure | `0x18` |
 | Adafruit PCA9685, product 815 | `0x40` |
 
-The button and the sensor are on two Qwiic cables. The PCA9685 is four header jumpers, not a Qwiic cable. VCC is ESP32 3V3. V+ and OE stay open. Product 815 has 220 ohm resistors in series with its outputs.
+Two Qwiic cables connect the ESP32, button, and sensor. A Qwiic-to-jumper cable connects the sensor’s spare port to PCA9685 GND, VCC (3.3 V), SDA, and SCL. All three devices share the ESP32 I2C bus (SDA GPIO 23, SCL GPIO 22). V+ and OE stay open. Product 815 has 220 ohm resistors in series with its outputs.
 
 | Channel | Drives | Load |
 |---|---|---|
