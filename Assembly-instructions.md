@@ -62,7 +62,11 @@ Leave the adapter unplugged from the wall until [Step 07](#first-power-on). Afte
 
 Keep USB and the battery disconnected and the adapter unplugged while wiring and checking continuity.
 
-<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/wiring-control-boards.png" alt="Qwiic chain and four separate ESP32-to-PCA9685 header connections" width="900">
+**Component wiring**
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/02-component-wiring.png" alt="RheoBoardOTS component wiring with the ESP32, PCA9685, two L298N modules, pumps, valve, and power distribution" width="900">
+
+[Full-size image](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/02-component-wiring.png) · [Editable SVG](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/rheoboardots-fritzing.svg)
 
 <a id="1-connect-the-qwiic-boards"></a>
 
@@ -97,13 +101,11 @@ Leave V+ and OE open.
 - [ ] Qwiic boards are connected; PCA9685 has four header jumpers, with V+ and OE open
 
 <details>
-<summary>Full component wiring illustration and connection reference</summary>
+<summary>Technical wiring references</summary>
 
-**Component wiring**
+**Control boards**
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/02-component-wiring.png" alt="RheoBoardOTS component wiring with the ESP32, PCA9685, two L298N modules, pumps, valve, and power distribution" width="900">
-
-[Full-size image](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/02-component-wiring.png) · [Editable SVG](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/rheoboardots-fritzing.svg)
+<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/wiring-control-boards.png" alt="Qwiic chain and four separate ESP32-to-PCA9685 header connections" width="900">
 
 **Connection reference**
 
