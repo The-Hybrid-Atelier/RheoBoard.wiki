@@ -1,8 +1,12 @@
 The current DIY hardware is the flat 3D-printed panel. The CAD design is [`RheoBoardOTS_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD): layout drawings, plates to print, the other parts to print, and a tray for each electronics board. The GL45 cap and tube are on [Sensing Setup](Sensing-Setup). Print files and previews for the panel are on [Parts to 3D print](Parts-to-3D-print).
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/plate_two_L298N_top.png" width="720" alt="Top layout drawing of the two-L298N plate">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-labeled-overview.png?v=b43b52849bda" width="720" alt="Labeled RheoBoardOTS panel overview">
 
-Two-L298N plate for this build, 218 × 208 × 3 mm.
+RheoBoardOTS panel. Wiring and tubing hidden for clarity.
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/panel/assembly-open.jpg" width="720" alt="RheoBoardOTS enclosure with the lid off">
+
+Enclosure concept with the lid off.
 
 RheoBoardOTS - DIY uses two air pumps, one valve, an ESP32 with BLE, a PCA9685, and a Qwiic MicroPressure sensor. On command, it runs a REP ([What is REP?](What-is-REP)) and streams the pressure trace.
 
