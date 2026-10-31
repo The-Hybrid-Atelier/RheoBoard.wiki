@@ -214,10 +214,12 @@ Connect the barrel plug to the jack and wire the screw terminals below. The adap
 
 ## Step 05: Connect tubing
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/03-tubing-pca9685.png?v=70cfe6062158" alt="PUMP1 side port to valve metal pole; PUMP2 tubing port to plastic pole; common through a tee to sensor and sensing tube. PCA9685 channel 8 selects the valve path." width="800">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/03-tubing-pca9685.png?v=c0d103a2155a" alt="Photo tubing guide: PUMP1 side inlet to valve metal end, PUMP2 end outlet to valve plastic end, and flanged common port through a tee to the MicroPressure sensor and sensing tube; unused pump ports stay open" width="900">
+
+[Open full-size figure](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/03-tubing-pca9685.png?v=c0d103a2155a)
 
 1. Connect the two pumps to the valve ports shown. Leave the unused pump ports open to atmosphere.
-2. Connect the valve common through a tee to the MicroPressure sensor and the sensing tube.
+2. Connect the valve’s **middle, flanged common port** through a tee to the MicroPressure sensor and the sensing tube.
 
 The ZR370-02PM draws air through its side port and pushes it out its tubing port. Reversing motor wires does not reverse that airflow. See [Tube ports](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/hardware/tube-wiring/README.md) to identify them.
 
