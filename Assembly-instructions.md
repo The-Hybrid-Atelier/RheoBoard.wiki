@@ -25,9 +25,16 @@ Two pumps and one valve run a [REP](What-is-REP). The ESP32 controls them throug
 
 ## Power
 
-USB powers the ESP32. The [12 V adapter](Parts-to-buy) does not power the ESP32. These steps leave the battery disconnected.
+**Powered operation needs both supplies:** USB powers the ESP32 and control boards; the [12 V adapter](Parts-to-buy) powers the drivers, pumps, and valve. Keep both connected throughout the idle check and REP test.
 
-Leave the adapter unplugged from the wall until [Step 07](#first-power-on). After [Step 08](#run-one-rep-and-finish), unplug it from the wall, then disconnect USB.
+| Stage | USB | 12 V adapter |
+|---|---|---|
+| Steps 01–05: assemble, wire, check continuity, connect tubing | Disconnected | Unplugged from wall |
+| Step 06: upload firmware and check startup | Connected | Unplugged from wall |
+| Steps 07–08: idle check and REP test | Connected | Connected and powered |
+| Finished testing | Disconnect after 12 V | Unplug first |
+
+Leave the battery disconnected throughout this guide. Continuity is an **unpowered wiring check**: the meter supplies its own test current. The powered tests begin in Step 07.
 
 <a id="step-01-assemble-the-platform"></a>
 <a id="step-01-mount-the-components"></a>
@@ -59,8 +66,6 @@ Leave the adapter unplugged from the wall until [Step 07](#first-power-on). Afte
 <a id="connect-control-boards"></a>
 
 ## Step 02: Connect control boards
-
-Keep USB and the battery disconnected and the adapter unplugged while wiring and checking continuity.
 
 **Component wiring**
 
@@ -128,7 +133,9 @@ Leave V+ and OE open.
 
 ## Step 03: Connect drivers and power
 
-Follow the [Fritzing-style wiring picture in Step 02](#connect-control-boards). Keep USB and the battery disconnected and the adapter unplugged.
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/03-driver-detail.png" alt="PCA9685 channels 10, 9 and 8 connect to the left ENA, right ENB and right ENA; both drivers keep 5V-EN caps and remove ENA and ENB caps" width="800">
+
+Follow the [Fritzing-style wiring picture in Step 02](#connect-control-boards) for the full wiring layout.
 
 1. On **both L298N modules**, keep `5V-EN` installed and remove the `ENA` and `ENB` jumper caps.
 2. Connect the PCA9685, drivers, pumps, and valve as pictured. Use channels **10 → left ENA**, **9 → right ENB**, and **8 → right ENA**. Leave channel 11 unwired.
@@ -177,7 +184,7 @@ Each 5 V connection below uses only that driver's own regulator output.
 
 **Power distribution**
 
-With the adapter unplugged from the wall, connect its barrel plug to the jack, then wire the screw terminals as follows. Center contact is positive; outer sleeve is negative.
+Connect the barrel plug to the jack and wire the screw terminals below. The adapter remains off during assembly (see [Power](#power)). Center contact is positive; outer sleeve is negative.
 
 | From | To |
 |---|---|
@@ -193,7 +200,9 @@ With the adapter unplugged from the wall, connect its barrel plug to the jack, t
 
 ## Step 04: Check wiring before power-on
 
-Keep the **adapter unplugged, USB disconnected, and battery disconnected**. Compare the wiring with the [Step 02 picture](#connect-control-boards), then check:
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/04-continuity-detail.png" alt="Unpowered continuity example: meter probes touch the jack positive terminal and the left L298N motor-power screw, at opposite ends of the same supply path" width="800">
+
+**All power disconnected for this check.** Compare the wiring with the [Step 02 picture](#connect-control-boards), then check:
 
 - [ ] PCA9685 VCC goes to ESP32 3V3; V+ and OE are open
 - [ ] Both drivers have `5V-EN` installed and `ENA`/`ENB` caps removed
@@ -224,8 +233,6 @@ With all power disconnected, set the meter to continuity. Touch one probe to eac
 <a id="connect-tubing"></a>
 
 ## Step 05: Connect tubing
-
-Keep USB and the battery disconnected, and the adapter unplugged.
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/03-tubing-pca9685.png?v=70cfe6062158" alt="PUMP1 side port to valve metal pole; PUMP2 tubing port to plastic pole; common through a tee to sensor and sensing tube. PCA9685 channel 8 selects the valve path." width="800">
 
@@ -260,7 +267,7 @@ The ZR370-02PM draws air through its side port and pushes it out its tubing port
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/04-firmware-startup.png?v=bf487c6f5582" alt="Firmware setup reference: open RheoBoardOTS.ino, choose SparkFun ESP32 Thing Plus and its USB port, upload with 12 V off, and find the initialized line at 115200 baud." width="800">
 
-1. Keep the **12 V adapter unplugged and battery disconnected**. Follow [Install firmware](Firmware#install) for the board package and libraries, then upload over USB.
+1. **USB power only for this step.** Follow [Install firmware](Firmware#install) for the board package and libraries, then upload. The 12 V supply stays off because startup briefly pulses the actuator outputs.
 2. Open Serial Monitor at **115200 baud**. Complete the [DIY startup check](Firmware#diy-startup-check), looking for the exact initialized line in the image.
 
 - [ ] Startup check passed with no HAL initialization failure; USB stays connected
@@ -276,14 +283,14 @@ The ZR370-02PM draws air through its side port and pushes it out its tubing port
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/05-first-power-on.png?v=bb1627b23f2a" alt="First power-on reference: USB powers ESP32 logic; 12 V through the barrel jack and breadboard supplies both drivers. Battery remains disconnected. Stop if anything moves with no command." width="800">
 
-Start with the firmware startup check passed, USB connected, battery disconnected, and adapter unplugged.
+Start after the firmware startup check passes, with USB still connected. This step turns on the actuator supply.
 
 The 12 V adapter feeds both L298N motor inputs directly, with no extra converters. The pumps are rated about 4.5 V and the valve about 6 V. This direct drive has been operated, including short REPs and continuous pumping. Whether that stays inside those ratings is still an open engineering question.
 
-Keep the adapter unplugged until the plug-to-jack compatibility described in [Step 03](#connect-the-power-wiring) has been confirmed.
+Before switching on, confirm the plug-to-jack fit described in [Step 03](#connect-the-power-wiring).
 
 1. Set the panel on a stable surface with slack in its cables and tubing.
-2. Plug the adapter into the wall. Keep USB connected and the battery disconnected.
+2. Plug the adapter into the wall. **Keep USB and 12 V connected through Step 08.**
 3. Send no command and do not press the Qwiic Button. If either pump or the valve moves, **unplug the adapter and stop**.
 
 **Check before continuing:**
@@ -301,8 +308,8 @@ Keep the adapter unplugged until the plug-to-jack compatibility described in [St
 
 ## Step 08: Run one REP and finish
 
-1. Follow [Firmware → First REP test](Firmware#first-rep-test) to run one REP. The log should show `#REP_END` and a sample count greater than zero.
-2. Unplug the **12 V adapter**, then disconnect **USB**. Leave the battery disconnected.
+1. With **USB and 12 V connected**, follow [Firmware → First REP test](Firmware#first-rep-test) to run one REP. The log should show `#REP_END` and a sample count greater than zero.
+2. **When testing is finished**, unplug the **12 V adapter**, then disconnect **USB**.
 
 - [ ] REP log complete and power disconnected
 
