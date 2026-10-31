@@ -146,7 +146,7 @@ If a required line is missing or the count is zero, unplug the adapter and disco
 
 This checks controller completion and a stored sample count. It does not verify tubing connections, actuator operation, or pressure accuracy, and it is not a calibration.
 
-Return to [Assembly Step 08: Complete the controller test](Assembly-instructions#complete-controller-test) to finish the build checklist.
+Return to [Assembly Step 08: Run one REP and finish](Assembly-instructions#run-one-rep-and-finish) to finish.
 
 <a id="i2c-addresses"></a>
 

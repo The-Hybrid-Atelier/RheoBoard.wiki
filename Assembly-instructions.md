@@ -11,7 +11,7 @@ Two pumps and one valve run a [REP](What-is-REP). The ESP32 controls them throug
 5. [Connect tubing](#connect-tubing)
 6. [Install firmware](#install-firmware)
 7. [Check power and idle behavior](#first-power-on)
-8. [Complete the controller test](#complete-controller-test)
+8. [Run one REP and finish](#run-one-rep-and-finish)
 
 <a id="before-you-start"></a>
 
@@ -27,7 +27,7 @@ Two pumps and one valve run a [REP](What-is-REP). The ESP32 controls them throug
 
 USB powers the ESP32. The [12 V adapter](Parts-to-buy) does not power the ESP32. These steps leave the battery disconnected.
 
-Leave the adapter unplugged from the wall until [Step 07](#first-power-on). After the [controller test](#complete-controller-test), unplug it from the wall, then disconnect USB.
+Leave the adapter unplugged from the wall until [Step 07](#first-power-on). After [Step 08](#run-one-rep-and-finish), unplug it from the wall, then disconnect USB.
 
 <a id="step-01-assemble-the-platform"></a>
 <a id="step-01-mount-the-components"></a>
@@ -116,20 +116,32 @@ Leave V+ and OE open.
 </details>
 
 <a id="connect-drivers-and-power"></a>
+<a id="3-set-the-driver-jumpers"></a>
+<a id="2c-set-the-driver-jumpers"></a>
+<a id="set-the-driver-jumpers"></a>
+<a id="4-connect-the-control-and-load-wires"></a>
+<a id="2d-connect-the-control-and-load-wires"></a>
+<a id="connect-the-control-and-load-wires"></a>
+<a id="connect-the-power-wiring"></a>
+<a id="5-connect-the-power-wiring"></a>
+<a id="2e-connect-the-power-wiring"></a>
 
 ## Step 03: Connect drivers and power
 
-Keep all power disconnected. Set the jumpers before connecting the drivers, pumps, and valve.
+Follow the [Fritzing-style wiring picture in Step 02](#connect-control-boards). Keep USB and the battery disconnected and the adapter unplugged.
 
-<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/wiring-drivers.png" alt="PCA9685 channels 10, 9 and 8 connected to two L298N modules, two pumps and one valve" width="900">
+1. On **both L298N modules**, keep `5V-EN` installed and remove the `ENA` and `ENB` jumper caps.
+2. Connect the PCA9685, drivers, pumps, and valve as pictured. Use channels **10 → left ENA**, **9 → right ENB**, and **8 → right ENA**. Leave channel 11 unwired.
+3. Connect the jack's **positive** terminal through the breadboard to both motor-power inputs. Connect **negative** to the common ground shared by both drivers, ESP32, and PCA9685.
 
-<a id="3-set-the-driver-jumpers"></a>
+**Keep the two drivers' +5 V outputs separate from each other, the ESP32, and any other 5 V source.** `5V-EN` is the jumper; `+5 V` is the regulator output.
 
-<a id="2c-set-the-driver-jumpers"></a>
+Confirm the plug fits the jack before power-on: the [ALT-1202 plug and PRT-10288 jack](Parts-to-buy) are listed as 5.5 × 2.5 mm and 5.5 × 2.1 mm respectively; compatibility is unconfirmed. The adapter is center-positive.
 
-### Set the driver jumpers
+<details>
+<summary>Pin-by-pin driver and power connections</summary>
 
-Set these jumper caps on both L298N modules before connecting signal wires. Identify the jumpers by their board labels.
+**Jumper settings**
 
 | Jumper | Left L298N | Right L298N |
 |---|---|---|
@@ -137,22 +149,7 @@ Set these jumper caps on both L298N modules before connecting signal wires. Iden
 | ENA jumper cap | Removed | Removed |
 | ENB jumper cap | Removed | Removed |
 
-`5V-EN` is a jumper; the `+5 V` terminal is the module's regulator output. Keep the two modules' 5 V outputs separate from each other and from the ESP32.
-
-<a id="4-connect-the-control-and-load-wires"></a>
-
-<a id="2d-connect-the-control-and-load-wires"></a>
-
-### Connect the control and load wires
-
-Connect PCA9685 ch 10 to left ENA (PUMP1), ch 9 to right ENB (PUMP2), and ch 8 to right ENA (valve). Leave ch 11 unwired.
-
-**Keep each L298N +5 V output separate from the other module, the ESP32, and any other 5 V source.**
-
-<details>
-<summary>Control and load connection tables</summary>
-
-1. Connect each enable.
+**PCA9685 outputs**
 
 | From | To | Controls |
 |---|---|---|
@@ -160,9 +157,9 @@ Connect PCA9685 ch 10 to left ENA (PUMP1), ch 9 to right ENB (PUMP2), and ch 8 t
 | PCA9685 channel 9 | Right L298N ENB | PUMP2, OUT3/OUT4, PWM |
 | PCA9685 channel 8 | Right L298N ENA | Valve, OUT1/OUT2, full-on / full-off |
 
-Leave channel 11 unwired.
+**Driver inputs and actuator leads**
 
-2. Connect each row. Do not connect the two modules' `+5 V` outputs together. Do not connect either `+5 V` terminal to the ESP32 or to any other 5 V source.
+Each 5 V connection below uses only that driver's own regulator output.
 
 | From | To |
 |---|---|
@@ -178,48 +175,35 @@ Leave channel 11 unwired.
 | Right L298N OUT1 and OUT2 | Valve leads |
 | Right L298N OUT3 and OUT4 | PUMP2 leads |
 
-</details>
+**Power distribution**
 
-<a id="connect-the-power-wiring"></a>
-
-<a id="5-connect-the-power-wiring"></a>
-
-<a id="2e-connect-the-power-wiring"></a>
-
-### Connect the power wiring
-
-[Power distribution diagram](#check-wiring-before-power-on).
-
-The [adapter](Parts-to-buy) is center-positive: its center contact is positive and its outer sleeve is negative (common ground).
-
-**Confirm connector compatibility before power-on.** The ALT-1202 plug is documented as 5.5 × 2.5 mm; the SparkFun [PRT-10288](Parts-to-buy) female jack is 5.5 × 2.1 mm. Their fit is unconfirmed.
-
-With the adapter unplugged from the wall, connect its barrel plug to the PRT-10288 jack. Connect the jack's screw terminals through the breadboard as follows:
+With the adapter unplugged from the wall, connect its barrel plug to the jack, then wire the screw terminals as follows. Center contact is positive; outer sleeve is negative.
 
 | From | To |
 |---|---|
 | PRT-10288 positive screw terminal, via a breadboard | Left L298N motor-power screw and right L298N motor-power screw |
 | PRT-10288 negative screw terminal, via a breadboard | Left L298N GND, right L298N GND, ESP32 GND, and PCA9685 GND |
 
-- [ ] Jumpers, control wires, actuator leads, and power distribution match the diagrams and tables
+</details>
 
 <a id="check-wiring-before-power-on"></a>
+<a id="check-continuity"></a>
+<a id="6-check-continuity"></a>
+<a id="2f-check-continuity"></a>
 
 ## Step 04: Check wiring before power-on
 
-<img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring/wiring-power-check.png" alt="Power distribution through the barrel jack and breadboard to both L298N modules, with common ground and separate 5 V outputs" width="900">
+Keep the **adapter unplugged, USB disconnected, and battery disconnected**. Compare the wiring with the [Step 02 picture](#connect-control-boards), then check:
 
-<a id="check-continuity"></a>
+- [ ] PCA9685 VCC goes to ESP32 3V3; V+ and OE are open
+- [ ] Both drivers have `5V-EN` installed and `ENA`/`ENB` caps removed
+- [ ] Jack polarity and common ground match the picture; the drivers' +5 V outputs stay separate
+- [ ] The meter shows continuity for every pair in the table below
 
-<a id="6-check-continuity"></a>
+<details>
+<summary>Continuity: where to put the meter probes</summary>
 
-<a id="2f-check-continuity"></a>
-
-### Check continuity
-
-**Keep the adapter unplugged, USB disconnected, and battery disconnected.** Leave the wiring in place and set the meter to continuity. [Continuity measurements require power to be removed](https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-measure-resistance).
-
-Touch one probe to each point in a row; expect continuity for every pair. These checks cover only the listed connections. For this check, do not probe between the positive terminal and ground.
+With all power disconnected, set the meter to continuity. Touch one probe to each point in a row; expect continuity for every pair. Keep the wiring in place. These checks cover the listed connections; do not probe between positive and ground for this check.
 
 | One probe | Other probe |
 |---|---|
@@ -230,12 +214,9 @@ Touch one probe to each point in a row; expect continuity for every pair. These 
 | PRT-10288 negative screw terminal | ESP32 GND pin |
 | PRT-10288 negative screw terminal | PCA9685 GND |
 
-**Check before continuing:**
+[Meter reference: continuity measurements require power to be removed](https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-measure-resistance).
 
-- [ ] PCA9685 VCC is connected to ESP32 3V3; V+ and OE are open
-- [ ] Both `5V-EN` jumpers are installed, and the ENA and ENB caps are removed on both modules
-- [ ] The two modules' `+5 V` terminals are not connected to each other or to the ESP32
-- [ ] With all power disconnected, the meter showed continuity on every listed pair
+</details>
 
 <a id="6-connect-the-tubing"></a>
 <a id="step-03-connect-tubing"></a>
@@ -315,13 +296,14 @@ Keep the adapter unplugged until the plug-to-jack compatibility described in [St
 <a id="step-06-run-the-first-rep"></a>
 <a id="complete-controller-test"></a>
 
-## Step 08: Complete the controller test
+<a id="step-08-complete-the-controller-test"></a>
+<a id="run-one-rep-and-finish"></a>
 
-1. With the idle check passed, follow [Firmware → First REP test](Firmware#first-rep-test). It runs the pumps and valve and explains the expected Serial Monitor log.
-2. When the test finishes, **unplug the adapter, then disconnect USB**. Keep the battery disconnected. The valve can remain powered after REP until power is removed.
+## Step 08: Run one REP and finish
 
-- [ ] The linked controller test passed, and the adapter, USB, and battery are disconnected
+1. Follow [Firmware → First REP test](Firmware#first-rep-test) to run one REP. The log should show `#REP_END` and a sample count greater than zero.
+2. Unplug the **12 V adapter**, then disconnect **USB**. Leave the battery disconnected.
 
-This confirms controller completion and a stored sample count; it does not verify tubing, actuator operation, pressure accuracy, or calibration.
+- [ ] REP log complete and power disconnected
 
-**Next:** [Software](Software) covers RheoData documentation status. See [Calibration and measurement](Calibration-and-measurement) for measurement guidance and [Maintenance](Maintenance) for care of the panel.
+**Next:** See [Software](Software) for RheoData recording and export documentation status, or [Maintenance](Maintenance) for care of the panel.
