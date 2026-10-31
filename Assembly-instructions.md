@@ -34,7 +34,7 @@ Two pumps and one valve run a [REP](What-is-REP). The ESP32 controls them throug
 | Steps 07–08: idle check and REP test | Connected | Connected and powered |
 | Finished testing | Disconnect after 12 V | Unplug first |
 
-Leave the battery disconnected throughout this guide. Step 04 checks the wiring; powered tests begin in Step 07.
+Step 04 checks the wiring; powered tests begin in Step 07.
 
 <a id="step-01-assemble-the-platform"></a>
 <a id="step-01-mount-the-components"></a>
@@ -133,7 +133,7 @@ Leave V+ and OE open.
 
 ## Step 03: Connect drivers and power
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/03-driver-detail.png" alt="PCA9685 channels 10, 9 and 8 connect to the left ENA, right ENB and right ENA; both drivers keep 5V-EN caps and remove ENA and ENB caps" width="800">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/03-driver-detail.png?v=653e3e0d5b99" alt="Photo reference showing L298N 5V-EN cap to keep, ENA and ENB caps to remove, and PCA9685 PWM pins 8, 9 and 10" width="900">
 
 Follow the [Fritzing-style wiring picture in Step 02](#connect-control-boards) for the full wiring layout.
 
@@ -247,7 +247,7 @@ The ZR370-02PM draws air through its side port and pushes it out its tubing port
 
 ## Step 06: Install firmware
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/04-firmware-startup.png?v=bf487c6f5582" alt="Firmware setup reference: open RheoBoardOTS.ino, choose SparkFun ESP32 Thing Plus and its USB port, upload with 12 V off, and find the initialized line at 115200 baud." width="800">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/04-firmware-startup.png?v=1c1aec0d9db5" alt="Firmware setup reference: open RheoBoardOTS.ino, choose SparkFun ESP32 Thing Plus and its USB port, upload with 12 V off, and find the initialized line at 115200 baud." width="800">
 
 1. **USB power only for this step.** Follow [Install firmware](Firmware#install) for the board package and libraries, then upload. The 12 V supply stays off because startup briefly pulses the actuator outputs.
 2. Open Serial Monitor at **115200 baud**. Complete the [DIY startup check](Firmware#diy-startup-check), looking for the exact initialized line in the image.
@@ -263,7 +263,7 @@ The ZR370-02PM draws air through its side port and pushes it out its tubing port
 
 ## Step 07: Check power and idle behavior
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/05-first-power-on.png?v=bb1627b23f2a" alt="First power-on reference: USB powers ESP32 logic; 12 V through the barrel jack and breadboard supplies both drivers. Battery remains disconnected. Stop if anything moves with no command." width="800">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/05-first-power-on.png?v=8957ad6e6dcc" alt="Photo power guide: computer USB to the ESP32 micro-USB socket, and 12 V adapter through barrel jack and breadboard to both L298N motor-power inputs; keep controls idle" width="900">
 
 Start after the firmware startup check passes, with USB still connected. This step turns on the actuator supply.
 

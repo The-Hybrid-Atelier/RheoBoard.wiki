@@ -17,7 +17,7 @@ These are warning labels for this build. The sentence is how to read the mark.
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/safety/shock.png" width="72" alt="Shock. The 12 V adapter plugs into the wall.">
 
-The pumps and the valve run from a mains-powered 12 V DC adapter. On the DIY panel, USB powers the ESP32, and these assembly steps leave the battery disconnected. On the portable build, the battery powers the ESP32 only. A damaged mains cord, or a loose connection at the wall, can shock you.
+The pumps and the valve run from a mains-powered 12 V DC adapter. On the DIY panel, USB powers the ESP32. On the portable build, the battery powers the ESP32 only. A damaged mains cord, or a loose connection at the wall, can shock you.
 
 Use a regulated, center-positive 12 V adapter with a barrel plug 5.5 mm outside and 2.5 mm inside.
 

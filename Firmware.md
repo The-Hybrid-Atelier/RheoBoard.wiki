@@ -94,7 +94,7 @@ Continue at [RheoBoardOTS - DIY startup check](#diy-startup-check).
 
 ### RheoBoardOTS - DIY startup check
 
-Leave the battery disconnected. Leave the 12 V adapter unplugged from the wall. Leave USB connected. USB powers the ESP32. The 12 V adapter does not.
+Leave the 12 V adapter unplugged from the wall. Leave USB connected. USB powers the ESP32. The 12 V adapter does not.
 
 The startup line in [Install](#install) is the one successful check. When that line was already visible, the check is complete. When the startup output was missed, press the board reset button with Serial Monitor already open at 115200 and the 12 V adapter unplugged from the wall, and read the line once.
 
@@ -102,16 +102,16 @@ If a startup line names a missing board, follow that row. Those actions remove p
 
 | Message | Next action |
 |---|---|
-| `Qwiic button not found (optional, skipping).` | Recheck the Qwiic Button. The sketch continues. Unplug the adapter from the wall, disconnect USB, and leave the battery disconnected before you change a wire. |
-| `PneumaticSystem: PCA9685 not found on I2C addr 0x40 (header SDA GPIO 23 / SCL GPIO 22).` | Stop. Unplug the adapter from the wall, disconnect USB, and leave the battery disconnected. Recheck the four header jumpers: GND, 3V3 to VCC, SDA GPIO 23, SCL GPIO 22. |
-| `PneumaticSystem: MPRLS pressure sensor not found on Qwiic bus.` | Stop. Unplug the adapter from the wall, disconnect USB, and leave the battery disconnected. Recheck the MicroPressure sensor on the Qwiic cables. |
-| `PneumaticSystem: HAL init failed (PCA9685 and/or MPRLS not found).` | Stop. The sketch does not continue. Unplug the adapter from the wall, disconnect USB, and leave the battery disconnected, then recheck the header jumpers and the Qwiic cables. |
+| `Qwiic button not found (optional, skipping).` | Recheck the Qwiic Button. The sketch continues. Unplug the adapter from the wall and disconnect USB before you change a wire. |
+| `PneumaticSystem: PCA9685 not found on I2C addr 0x40 (header SDA GPIO 23 / SCL GPIO 22).` | Stop. Unplug the adapter from the wall and disconnect USB. Recheck the four header jumpers: GND, 3V3 to VCC, SDA GPIO 23, SCL GPIO 22. |
+| `PneumaticSystem: MPRLS pressure sensor not found on Qwiic bus.` | Stop. Unplug the adapter from the wall and disconnect USB. Recheck the MicroPressure sensor on the Qwiic cables. |
+| `PneumaticSystem: HAL init failed (PCA9685 and/or MPRLS not found).` | Stop. The sketch does not continue. Unplug the adapter from the wall, disconnect USB, then recheck the header jumpers and the Qwiic cables. |
 
 **Check:**
 
 - [ ] Serial Monitor showed `RheoBoardOTS initialized. Send rheo/api for supported commands.`
 - [ ] The monitor does not show `PneumaticSystem: HAL init failed (PCA9685 and/or MPRLS not found).`
-- [ ] USB is connected, the battery is disconnected, and the adapter is unplugged from the wall
+- [ ] USB is connected and the adapter is unplugged from the wall
 
 When this startup check passes, return to [Assembly Step 07: Check power and idle behavior](Assembly-instructions#first-power-on). Leave USB connected. Leave the adapter unplugged from the wall.
 
@@ -121,7 +121,7 @@ When this startup check passes, return to [Assembly Step 07: Check power and idl
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/06-rep-log.png?v=97cccff1f5c2" alt="REP output-format reference, not a captured run: #REP_START, default phase marks, #REP_SAMPLES with a positive count, and #REP_END. Numeric values vary." width="800">
 
-1. Complete [Assembly Step 07: Check power and idle behavior](Assembly-instructions#first-power-on) first. Continue with USB and 12 V connected and the battery disconnected. Use the [firmware defaults](#defaults).
+1. Complete [Assembly Step 07: Check power and idle behavior](Assembly-instructions#first-power-on) first. Continue with USB and 12 V connected. Use the [firmware defaults](#defaults).
 2. Set Serial Monitor to **115200 baud** and Newline, Carriage return, or Both NL & CR. Send `REP`; **this operates the pumps and valve**.
 3. After the REP finishes, check the four highlighted parts of the log. `<ms>` and `<count>` in the image stand for numbers in your output.
 4. After `#REP_END`, **unplug the adapter, then disconnect USB**. The valve remains full-on after REP until the sketch releases it; unplugging the adapter removes coil power.
@@ -142,7 +142,7 @@ The log prints after REP finishes. Pressure values go over BLE as `/rheo/sense/a
 
 If a required line is missing or the count is zero, unplug the adapter and disconnect USB before inspecting wiring. Return to the [DIY startup check](#diy-startup-check).
 
-- [ ] All four log checks pass; adapter, USB, and battery are disconnected
+- [ ] All four log checks pass; adapter and USB are disconnected
 
 This checks controller completion and a stored sample count. It does not verify tubing connections, actuator operation, or pressure accuracy, and it is not a calibration.
 
