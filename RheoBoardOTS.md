@@ -10,6 +10,10 @@ Enclosure concept with the lid off.
 
 RheoBoardOTS - DIY uses two air pumps, one valve, an ESP32 with BLE, a PCA9685, and a Qwiic MicroPressure sensor. On command, it runs a REP ([What is REP?](What-is-REP)) and streams the pressure trace.
 
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-built-panel.jpg" width="720" alt="Actual wired RheoBoardOTS panel">
+
+Actual wired panel.
+
 This route finishes with the panel assembled, the firmware started, and one pressure reading in USB Serial Monitor.
 
 1. Buy the parts on [Parts to buy](Parts-to-buy).
