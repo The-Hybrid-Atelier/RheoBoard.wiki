@@ -1,12 +1,12 @@
-**Reverse pipetting** draws extra liquid into the tip, dispenses using only the first-stop stroke, and deliberately leaves some liquid behind. It is useful for **viscous liquids**, such as glycerol solutions and oils, and **liquids that foam easily**. Retaining the excess avoids blowing air into the receiving sample.
+**Reverse pipetting** draws extra liquid into the tip using the second-stop stroke, then dispenses to the **first stop only**, leaving excess liquid in the tip. It is useful for **viscous liquids and liquids that foam easily**, including:
 
-Use samples compatible with the tip and setup. Very viscous liquids may need positive-displacement equipment; volatile liquids need their own preparation. For water-like liquids, see [forward pipetting](Protocol-Forward-Pipette).
-
-**Discard the excess only after recording stops.**
+- Glycerol solutions
+- Oils
+- Foaming solutions
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-reference.png" width="400" alt="Reverse pipetting plunger sequence, separated from Figure 1, showing ready position and the two stops.">
 
-**Reverse plunger sequence.** It omits the waste-disposal press. Follow steps 7–9 below: hold the first stop, stop recording, then discard the excess and return to rest.
+**Reverse plunger sequence:** second stop → rest → first stop. Hold until recording stops, then discard the excess into waste and return to rest.
 
 ## 1. Prepare the pipette and sample
 
