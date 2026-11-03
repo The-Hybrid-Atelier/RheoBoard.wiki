@@ -97,8 +97,6 @@ For repeats, keep the tip type, volume, temperature, stroke timing and pauses co
 |---|---|
 | <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/york-aspiration-detail.jpg" width="220" alt="Actual photograph of a conventional pipette tip submerged in liquid."> | <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/york-dispense-wall.jpg" width="220" alt="Actual photograph of a pipette tip touching the receiving vessel inner wall."> |
 
-These photos show placement, not the Socorex immersion depth; follow step 4.
-
 </details>
 
 ## References
