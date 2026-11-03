@@ -16,7 +16,7 @@
 - Check for leaks and keep the sensor connection dry.
 - Pre-wet the tip: fill and empty it with the sample **2–3 times before recording**.
 
-**Tip:** Choose the smallest compatible pipette for the volume.
+💡 **Tip:** Choose the smallest compatible pipette for the volume.
 
 ## 2. Start recording
 
@@ -32,7 +32,7 @@
 <li>Keep the tip outside the liquid.</li>
 <li>Press to the <strong>first stop only</strong> and hold.</li>
 </ul>
-<p><strong>Tip:</strong> The first stop is the first distinct increase in plunger resistance.</p>
+<p>💡 <strong>Tip:</strong> The first stop is the first distinct increase in plunger resistance.</p>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-press.png" width="560" alt="Rest → first stop. Tip outside the liquid"></p></td>
 </tr>
 </table>

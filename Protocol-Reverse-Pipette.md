@@ -21,7 +21,7 @@ For **volatile liquids**, confirm compatibility of the pipette, adapter, tubing 
 - Check for leaks and keep the sensor connection dry.
 - Pre-wet the tip: slowly fill and empty it with the sample **before recording**.
 
-**Tip:** Choose the smallest compatible pipette for the volume.
+💡 **Tip:** Choose the smallest compatible pipette for the volume.
 
 ## 2. Start recording
 
@@ -37,7 +37,7 @@ For **volatile liquids**, confirm compatibility of the pipette, adapter, tubing 
 <li>Keep the tip outside the liquid.</li>
 <li>Press past the first stop to the <strong>second stop</strong> and hold.</li>
 </ul>
-<p><strong>Tip:</strong> The first stop is the first distinct increase in plunger resistance.</p>
+<p>💡 <strong>Tip:</strong> The first stop is the first distinct increase in plunger resistance.</p>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-step-press.png" width="560" alt="Rest → second stop. Tip outside the liquid"></p></td>
 </tr>
 </table>
