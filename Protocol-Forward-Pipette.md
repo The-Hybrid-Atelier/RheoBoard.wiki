@@ -80,7 +80,12 @@ With the tip outside the liquid and the plunger at rest, start pressure recordin
 
 ## 9. Finish recording
 
-Press the **Qwiic button** to stop recording.
+<table>
+<tr>
+<td width="140"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/qwiic-button/qwiic-button.jpg" width="120" alt="Photograph of the SparkFun Qwiic Button board with its large round button."></td>
+<td>Press the <strong>Qwiic button</strong> to stop recording.</td>
+</tr>
+</table>
 
 ## 10. Remove the tip
 
@@ -99,6 +104,7 @@ Press the **Qwiic button** to stop recording.
 
 ## References
 
+- [SparkFun Qwiic Button](https://www.sparkfun.com/sparkfun-qwiic-button-red-led.html): product photograph.
 - [University of York, Micropipetting Technique](https://chemtl.york.ac.uk/techniques/quantification/micropipettes/micropipetting-technique): source of the tip-placement photographs.
 - [American Laboratory, Figure 1](https://www.americanlaboratory.com/914-Application-Notes/1133-Increasing-Precision-When-Pipetting-Protein-Samples-Assessing-Reliability-of-the-Reverse-Pipetting-Technique/): source for the adapted plunger-sequence diagrams.
 - [RheoPipette inline-adapter instructions](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoPipette/RheoPipette_CAD/inline_pipette_sensor_prototype.scad): assembly checks, dry sensor branch and manual tip removal.
