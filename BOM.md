@@ -12,6 +12,8 @@ Use the [JLCPCB order folder](https://github.com/The-Hybrid-Atelier/RheoBoard/tr
 
 The assembly BOM includes **142 positions per board**: 137 surface-mount parts and five through-hole connectors (`J2`, `J3`, `J19`, `U9`, `U10`). It contains 51 BOM groups and 46 distinct LCSC part codes. `U9` and `U10` are the valve connectors, not the external valves.
 
+For five assembled boards, set **both PCB quantity and assembly quantity to 5**, and choose **Standard PCBA, Top Side**, as specified in the order folder's guide.
+
 The two pumps (`U8`, `U11`) are excluded from the assembly package. Pumps, the external ESP32 controller, power supplies, valves, cables, and tubing are separate purchases. Review current part availability and placements before ordering; follow the order folder's component-handling instructions.
 
 ## Full component reference

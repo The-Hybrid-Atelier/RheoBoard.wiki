@@ -29,7 +29,7 @@ Leave micro-USB, the battery, and the 12 V adapter disconnected while you connec
 - On the DIY panel, leave the adapter unplugged from the wall while you wire, while you check continuity, and during upload and the controller-only startup in the [RheoBoardOTS - DIY startup check](Firmware#diy-startup-check). Power the ESP32 from micro-USB for those steps. The powered check in [Step 07](Assembly-instructions#first-power-on) applies 12 V only after the ALT-1202 plug-to-PRT-10288 jack fit is confirmed. The 12 V adapter feeds both L298N motor inputs directly, with no extra converters. The pumps are rated about 4.5 V and the valve about 6 V. Unplug the adapter from the wall if a pump or the valve moves while it should be idle, or if you see excess current or heat.
 - On the PCB, apply 12 V the first time with the controller and the loads disconnected. Stop if the supply current-limits, a rail voltage is unexpected, or anything heats up.
 
-To stop the pumps and the valve, unplug the 12 V adapter from the wall. On the DIY panel, a double-click latches the vacuum pump in the sketch, so closing the app leaves it running. Double-click again to release it. On the PCB, a dropped controller link leaves the last command running, and the buttons do not cut 12 V.
+To stop the pumps and the valve, unplug the 12 V adapter from the wall. On the DIY panel, a double-click latches the vacuum pump in the sketch, so closing the app leaves it running. Double-click again to release it. On the v1.05 PCB, a dropped controller link can leave previously commanded outputs on while the board remains powered. The buttons do not cut 12 V.
 
 The [L298N input levels](https://www.st.com/resource/en/datasheet/l298.pdf) are referenced to driver GND. PWM control requires a shared signal-ground reference between the PCA9685 and L298N drivers.
 
@@ -55,7 +55,7 @@ Use that socket for this pack, or for another single protected cell that stays a
 
 The iron can burn you. Unplug USB, the battery, and the 12 V adapter before you solder.
 
-On the DIY panel, solder only when a header or a wire lead is not already fitted. On the PCB, the connectors, headers, and pumps are soldered on by hand.
+On the DIY panel, solder only when a header or a wire lead is not already fitted. The current [v1.05 JLCPCB assembly package](BOM#v105-assembly-package) includes the five through-hole connectors J2, J3, J19, U9 and U10. The two pumps U8/U11 are excluded; buy and solder them separately. If ordering bare boards or using the older SMT-only exports, the through-hole connectors also need separate assembly.
 
 ## Air
 
