@@ -23,4 +23,4 @@ These pictures are the same CAD views used for the RheoBoardOTS trays. They are 
 - Printed parts are not medical-grade.
 - They are not pressure-rated or food-safe.
 
-**Next:** [Firmware](Firmware).
+**Next:** [Protocol](Protocol).
