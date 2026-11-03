@@ -4,11 +4,11 @@ Use samples compatible with the tip and setup. Very viscous liquids may need pos
 
 This protocol records **one reverse-pipetting pressure cycle with RheoPipette**. A pressure trace alone does not establish delivered-volume accuracy or sample viscosity. **The excess is discarded only after recording stops.**
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-reverse-stop-reference.jpg" width="400" alt="Plunger-motion overview: forward sequence on top and reverse sequence below, with ready position, first stop and second stop marked.">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-reference.png" width="400" alt="Reverse pipetting plunger sequence, separated from Figure 1, showing ready position and the two stops.">
 
-**Use the lower sequence for reverse pipetting.** It omits the waste-disposal press. Follow steps 7–9 below: hold the first stop, stop recording, then discard the excess and return to rest.
+**Reverse plunger sequence.** It omits the waste-disposal press. Follow steps 7–9 below: hold the first stop, stop recording, then discard the excess and return to rest.
 
-*Diagram numbers 1–4 describe plunger movements, not the protocol step numbers. [Source: Figure 1, American Laboratory](https://www.americanlaboratory.com/914-Application-Notes/1133-Increasing-Precision-When-Pipetting-Protein-Samples-Assessing-Reliability-of-the-Reverse-Pipetting-Technique/).*
+*Diagram numbers 1–4 describe plunger movements, not the protocol step numbers. [Adapted from Figure 1, American Laboratory](https://www.americanlaboratory.com/914-Application-Notes/1133-Increasing-Precision-When-Pipetting-Protein-Samples-Assessing-Reliability-of-the-Reverse-Pipetting-Technique/).*
 
 ## 1. Prepare the pipette and sample
 
