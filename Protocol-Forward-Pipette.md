@@ -8,7 +8,7 @@ This protocol records **one forward-pipetting pressure cycle with RheoPipette**.
 
 **Forward plunger sequence:** first stop → rest → first stop, then second stop → rest.
 
-*Diagram numbers 1–4 describe plunger movements, not the protocol step numbers. [Adapted from Figure 1, American Laboratory](https://www.americanlaboratory.com/914-Application-Notes/1133-Increasing-Precision-When-Pipetting-Protein-Samples-Assessing-Reliability-of-the-Reverse-Pipetting-Technique/).*
+*Each action below pairs its picture with a plunger close-up and an orange highlight for that movement or held position. Diagram numbers 1–4 describe plunger movements, not the protocol step numbers. [Adapted from Figure 1, American Laboratory](https://www.americanlaboratory.com/914-Application-Notes/1133-Increasing-Precision-When-Pipetting-Protein-Samples-Assessing-Reliability-of-the-Reverse-Pipetting-Technique/).*
 
 ## 1. Prepare the pipette and sample
 
@@ -27,7 +27,8 @@ With the tip outside the liquid and the plunger at rest, start pressure recordin
 <table>
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-press.png" width="180" alt="Press the plunger from rest to the first stop with the empty tip outside the liquid."></td>
-<td valign="top">Press to the <strong>first stop</strong> and hold. Keep the tip outside the liquid. Do not press to the second stop for aspiration.</td>
+<td valign="top"><p>Press to the <strong>first stop</strong> and hold. Keep the tip outside the liquid. Do not press to the second stop for aspiration.</p>
+<p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-press.png" width="560" alt="Rest → first stop. Tip outside the liquid"></p></td>
 </tr>
 </table>
 
@@ -36,7 +37,8 @@ With the tip outside the liquid and the plunger at rest, start pressure recordin
 <table>
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-immerse.png" width="180" alt="Hold the pipette upright with the tip immersed 2–3 mm below the liquid surface."></td>
-<td valign="top">Keep the plunger at the first stop. Hold the pipette <strong>upright</strong> and immerse the tip <strong>2–3 mm</strong> below the surface, clear of the bottom. Wait <strong>2 seconds</strong> before releasing the plunger.</td>
+<td valign="top"><p>Keep the plunger at the first stop. Hold the pipette <strong>upright</strong> and immerse the tip <strong>2–3 mm</strong> below the surface, clear of the bottom. Wait <strong>2 seconds</strong> before releasing the plunger.</p>
+<p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-immerse.png" width="560" alt="Hold the first stop. Immerse the tip; do not release yet"></p></td>
 </tr>
 </table>
 
@@ -45,7 +47,8 @@ With the tip outside the liquid and the plunger at rest, start pressure recordin
 <table>
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-aspirate.png" width="180" alt="Release the plunger upward to rest while liquid rises into the submerged tip."></td>
-<td valign="top">Release the plunger <strong>slowly to rest</strong>, keeping thumb contact and the tip submerged. Let uptake finish, then withdraw vertically without touching the source vessel wall. If bubbles enter, flag the attempt and prepare a fresh cycle.</td>
+<td valign="top"><p>Release the plunger <strong>slowly to rest</strong>, keeping thumb contact and the tip submerged. Let uptake finish, then withdraw vertically without touching the source vessel wall. If bubbles enter, flag the attempt and prepare a fresh cycle.</p>
+<p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-aspirate.png" width="560" alt="First stop → rest. Release slowly with the tip submerged"></p></td>
 </tr>
 </table>
 
@@ -54,7 +57,8 @@ With the tip outside the liquid and the plunger at rest, start pressure recordin
 <table>
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-dispense.png" width="180" alt="Dispense against the receiving vessel inner wall by pressing to the first stop."></td>
-<td valign="top">Place the tip against the receiving vessel’s <strong>inner wall</strong>, above the liquid surface. Press gently to the <strong>first stop</strong> and let the liquid flow out. Keep the plunger there; do not release it between this step and the blow-out.</td>
+<td valign="top"><p>Place the tip against the receiving vessel’s <strong>inner wall</strong>, above the liquid surface. Press gently to the <strong>first stop</strong> and let the liquid flow out. Keep the plunger there; do not release it between this step and the blow-out.</p>
+<p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-dispense.png" width="560" alt="Rest → first stop. Dispense against the receiving wall"></p></td>
 </tr>
 </table>
 
@@ -63,7 +67,8 @@ With the tip outside the liquid and the plunger at rest, start pressure recordin
 <table>
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-blowout.png" width="180" alt="Continue pressing from the first to the second stop while the tip stays at the vessel wall."></td>
-<td valign="top">With the tip still against the wall, continue pressing to the <strong>second stop</strong> to expel the remaining droplets. Hold the plunger down.</td>
+<td valign="top"><p>With the tip still against the wall, continue pressing to the <strong>second stop</strong> to expel the remaining droplets. Hold the plunger down.</p>
+<p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-blowout.png" width="560" alt="First → second stop. Continue pressing; do not release between stops"></p></td>
 </tr>
 </table>
 
@@ -72,7 +77,8 @@ With the tip outside the liquid and the plunger at rest, start pressure recordin
 <table>
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-withdraw.png" width="180" alt="With the empty tip clear of the receiving vessel, release the plunger upward to rest."></td>
-<td valign="top">Keep the plunger at the <strong>second stop</strong> while sliding the tip approximately <strong>10–15 mm</strong> along the wall and removing it. Only once the tip is clear, release slowly to rest. Do not pump repeatedly.</td>
+<td valign="top"><p>Keep the plunger at the <strong>second stop</strong> while sliding the tip approximately <strong>10–15 mm</strong> along the wall and removing it. Only once the tip is clear, release slowly to rest. Do not pump repeatedly.</p>
+<p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-withdraw.png" width="560" alt="Second stop → rest. Hold second while withdrawing; release only when clear"></p></td>
 </tr>
 </table>
 
@@ -104,6 +110,6 @@ Photos: [University of York](https://chemtl.york.ac.uk/techniques/quantification
 - [Finnpipette F1 instructions, Pipetting techniques, p. 7](https://documents.thermofisher.com/TFS-Assets/LCD/manuals/F1%20IFU%201508980-08.pdf): conditioning, temperature and controlled plunger movement. Socorex instructions determine the immersion depth here.
 - [IKA technique guide](https://www.ika.com/en/Knowledge-Center/Knowledge-Base-ckb/Correct-Pipetting-Techniques-for-Different-Sample-Types-ckbb-161.html) and [Eppendorf challenging-liquids poster](https://www.eppendorf.com/product-media/doc/en/336668/Liquid-Handling_Poster_Pipette_Multipette_Master-Your-Challenging-Liquids.pdf): method selection and illustration references.
 
-The six small illustrations are AI-assisted adaptations of the supplied IKA panels, checked against the handling sequence above. They depict a conventional pipette, not the actual RheoPipette. Recording controls and timing are RheoPipette-specific. [Image sources and adaptations](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/README.md).
+The orange step guides are vector schematics based on the stop sequence above; they are not travel scales. The six small action illustrations are AI-assisted adaptations of the supplied IKA panels, checked against the handling sequence above. They depict a conventional pipette, not the actual RheoPipette. Recording controls and timing are RheoPipette-specific. [Image sources and adaptations](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/README.md).
 
 [Plunger-stop overview](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/ika-forward-plunger-stops.webp) · [Original Izon illustration](https://support.izon.com/pipetting-techniques) · [RheoPipette controls](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/rheopipette-controls.png) · [Reverse protocol](Protocol-Reverse-Pipette)
