@@ -12,11 +12,9 @@ This protocol records **one forward-pipetting pressure cycle with RheoPipette**.
 
 ## 1. Prepare the pipette and sample
 
-- Use an assembled RheoPipette checked for leaks, with a dry sensor connection. Set a volume within the pipette's marked range and fit a clean, compatible tip to the adapter.
-- Let the pipette, tip and sample reach the same temperature. Pre-wet the tip by filling and emptying it **2–3 times before recording**.
-- Note the sample, temperature, tip type, volume setting and **forward** method. Keep liquid out of the sensor connection.
-
-The **first stop** is the first distinct increase in plunger resistance. Pressing farther reaches the **second stop**. Practise locating both with an empty tip; use the mechanical stops, not a guessed thumb force or the picture's plunger height.
+- Fit a clean, compatible tip and set the volume within the pipette's marked range.
+- Check for leaks and keep the sensor connection dry.
+- Pre-wet the tip: fill and empty it with the sample **2–3 times before recording**.
 
 ## 2. Start recording
 
