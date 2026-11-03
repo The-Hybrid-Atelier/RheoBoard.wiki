@@ -14,7 +14,7 @@ RheoBoardOTS - DIY uses two air pumps, one valve, an ESP32 with BLE, a PCA9685, 
 
 Actual wired panel.
 
-This route finishes with the panel assembled, the firmware started, and one pressure reading in USB Serial Monitor.
+This route finishes with the panel assembled, the firmware started, and one REP log checked in USB Serial Monitor. REP pressure samples are sent over BLE; they are not displayed in that USB log.
 
 1. Buy the parts on [Parts to buy](Parts-to-buy).
 2. Print the parts on [Parts to 3D print](Parts-to-3D-print).

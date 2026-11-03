@@ -1,37 +1,43 @@
-Answers for RheoBoardOTS - DIY point at the page that owns the step.
+Choose your hardware on [Build options](Build-options). The DIY panel, original v1 PCB, current v1.05 PCB, and portable pipette do not all use the same firmware or controls.
 
 ## Do I need soldering, CAD, or a custom PCB?
 
-See the [assembly instructions](Assembly-instructions). Basic soldering is not required if the boards already have headers and the actuator leads are prepared. You need Arduino IDE familiarity and the ability to read a wiring diagram. RheoBoardOTS - DIY does not require CAD or a custom PCB. RheoBoard_v1 - PCB is separate.
+The DIY panel does not require a custom PCB or CAD editing. Solder only if board headers or actuator leads are not fitted. Use a slicer or printing service for the supplied STL files. See [Assembly tools](Assembly-tools).
 
-## Where are the parts, design files, and software?
+## Where are the parts and design files?
 
-RheoBoardOTS - DIY parts are on [Parts to buy](Parts-to-buy) and [Parts to 3D print](Parts-to-3D-print). Firmware is on [Firmware](Firmware). RheoData is on [Software](Software).
+- **DIY:** [Parts to buy](Parts-to-buy), [Parts to 3D print](Parts-to-3D-print), and [Assembly instructions](Assembly-instructions).
+- **PCB:** [BOM](BOM) and [PCB Design](PCB-Design). The current revision is v1.05, within repository version 1.
+- **Portable:** [Portable parts to buy](Portable-parts-to-buy) and [Portable parts to 3D print](Portable-parts-to-3D-print).
 
-## What tools does the build guide name?
+## Which firmware should I upload?
 
-See [Tools you may need](Assembly-tools).
+Use [Firmware compatibility](Firmware#firmware-compatibility). `RheoBoardOTS` defaults to the DIY panel. `RheoBoardPCB` targets the original v1 PCB. Neither is the v1.05 or RheoPipette program.
 
-## How is the panel assembled?
+## What has to be checked before applying power?
 
-See [Step 01: Mount the components](Assembly-instructions#step-01-mount-the-components).
+For the DIY panel, follow [Steps 02–04](Assembly-instructions#connect-control-boards) and [Step 05](Assembly-instructions#connect-tubing) with power disconnected. Upload and check startup using USB only, then follow [Step 07](Assembly-instructions#first-power-on). Read [Safety](Safety) for adapter fit, power connections, and PCB-specific checks.
 
-## What has to be true before power is applied?
+## Why does Serial Monitor show a sample count but no REP pressure values?
 
-See [Steps 02–04: Connect and check electronics](Assembly-instructions#connect-control-boards) and [Step 05: Connect tubing](Assembly-instructions#connect-tubing). Both stay unpowered.
+The DIY REP log reports phase markers and the stored sample count. Pressure samples go over BLE as `/rheo/sense/air`; the REP does not print `#S` samples over USB. See [First REP test](Firmware#first-rep-test) and [Software](Software).
 
-## How does the power-on test proceed?
+## Does a successful REP test mean the sensor is calibrated?
 
-See [Step 07: Check power and idle behavior](Assembly-instructions#first-power-on).
+No. It checks controller completion and a stored sample count. See [Calibration and measurement](Calibration-and-measurement) for pressure and pipette-volume checks.
 
-## Which sketch is uploaded?
+## Which pipetting protocol should I use?
 
-See [Install](Firmware#install) on the Firmware page. [Assembly Step 06](Assembly-instructions#install-firmware) sends the RheoBoardOTS - DIY route there. RheoData is on [Software](Software).
+Use [forward pipetting](Protocol-Forward-Pipette) for water-like aqueous liquids, or [reverse pipetting](Protocol-Reverse-Pipette) for viscous or foaming liquids. Follow the selected page's preparation and recording steps.
 
-## How do I calibrate and measure?
+## How do I stop?
 
-See [Calibration and measurement](Calibration-and-measurement). [First REP test](Firmware#first-rep-test) checks the REP log in Serial Monitor; it does not display pressure values or calibrate the sensor.
+- **DIY pumps:** remove the 12 V supply. Double-clicking the Qwiic button latches vacuum; a second double-click releases it. Closing the app is not an independent power stop.
+- **PCB loads:** remove the 12 V supply. Button behavior depends on the board and firmware; software controls do not interrupt the supply.
+- **RheoPipette recording:** press the Qwiic button. In reverse pipetting, keep holding the first stop until recording ends, then discard the excess.
 
-## What tools are required beyond the build guide?
+See [Safety](Safety) for the full power-off instructions.
 
-See [Tools you may need](Assembly-tools).
+## Can I use the pipette's tip ejector with the printed adapter?
+
+No. Support the adapter and remove the disposable tip manually, then discard it appropriately. The ejector can push the adapter off.

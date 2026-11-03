@@ -1,17 +1,31 @@
-# Tools you may need
+Choose the tools for your build. Parts and consumables are listed on [Parts to buy](Parts-to-buy), [Portable parts to buy](Portable-parts-to-buy), and the PCB [BOM](BOM).
 
-This is the tool list for the DIY build.
+## RheoBoardOTS - DIY
 
-## Named in the build guide
+- A 3D printer and slicer, or access to a printing service, for [Parts to 3D print](Parts-to-3D-print).
+- Flush cutters for zip ties, wire strippers, and a small screwdriver for screw terminals.
+- A multimeter for continuity and voltage checks.
+- Soldering iron and solder only if headers or actuator leads are not already fitted.
+- A computer and data-capable micro-USB cable.
+- Arduino IDE 2.x and its Serial Monitor, plus git for the manual ThingPlusBLEOSC library install. Follow [Install firmware](Firmware#install).
 
-- A slicer, for the STL files in [Parts to 3D print](Parts-to-3D-print), including the plates. [`RheoBoardOTS_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD) is the CAD design for RheoBoardOTS. The GL45 cap and tube are on [Sensing Setup](Sensing-Setup). The CAD is in [`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup). The earlier panel STEP files are not in this repository. Portable adapter and tray files are in [`RheoPipette_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoPipette/RheoPipette_CAD); see [Portable parts to 3D print](Portable-parts-to-3D-print).
-- Flush cutters
-- Wire strippers, small screwdriver, and multimeter
-- Soldering iron and solder only if headers or wire leads are not already fitted
-- Computer with a data-capable micro-USB cable
-- Serial Monitor in Arduino IDE 2.x, for the first REP log check
+## RheoPipette - Portable
 
-## Also named for those steps
+- A printer and slicer, or printing service, for the adapter and three board trays on [Portable parts to 3D print](Portable-parts-to-3D-print).
+- OpenSCAD if adjusting the adapter fit; the source includes printable fit tests.
+- A computer and data-capable micro-USB cable for the ESP32.
+- For measurement: the pipette, compatible tips, sample and receiving vessels, and a waste container. Follow the [forward](Protocol-Forward-Pipette) or [reverse](Protocol-Reverse-Pipette) protocol.
+- For volume calibration: a suitable balance and the manufacturer's calibration procedure. See [Calibration and measurement](Calibration-and-measurement).
 
-- **Arduino IDE 2.x**, for [Install](Firmware#install) on the Firmware page. [Assembly Step 06](Assembly-instructions#install-firmware) sends the DIY build there.
-- **git**, for the manual library install (`git clone` of ThingPlusBLEOSC) in that section.
+## Custom PCB
+
+- KiCad 10 to inspect or edit the native files on [PCB Design](PCB-Design). The prepared [JLCPCB order package](BOM#v105-assembly-package) contains fabrication and assembly files.
+- A multimeter and a current-limited 12 V bench supply for initial unloaded checks.
+- A soldering iron and solder for separately fitted parts. The v1.05 assembly package includes five through-hole connectors but excludes the two pumps.
+- A computer and data-capable micro-USB cable for the external ESP32 controller. Check [firmware compatibility](Firmware#firmware-compatibility) for the board revision.
+
+## Print-file locations
+
+- [DIY panel](Parts-to-3D-print): plates, actuator holders, and board trays.
+- [Sensing Setup](Sensing-Setup): GL45 cap, sensing tube, and hose connector.
+- [Portable parts](Portable-parts-to-3D-print): inline pipette adapter and board trays.

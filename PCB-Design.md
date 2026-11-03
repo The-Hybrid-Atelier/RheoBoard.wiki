@@ -129,4 +129,4 @@ The v1.05 board does not include a J18 service header.
 
 After a v1.05 design change, refresh its manufacturing files from `RheoBoard_v1.05.kicad_pcb` after review, and retain the verified JLCPCB placement-rotation corrections when updating the CPL.
 
-**Next:** [Firmware](Firmware).
+**Next:** [Firmware compatibility](Firmware#firmware-compatibility). Check the board revision before selecting a sketch.

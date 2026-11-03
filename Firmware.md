@@ -1,5 +1,18 @@
 The sketch is [`RheoBoardOTS.ino`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/RheoBoardOTS/RheoBoardOTS.ino) in [`RheoBoardOTS`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware/RheoBoardOTS). It is the RheoBoardOTS DIY controller. Use Arduino IDE 2.x and the board **SparkFun ESP32 Thing Plus**. The DIY pin mapping is incompatible with the v1.05 PCB. That board's PCA9685 uses PWM0–PWM4 for pumps and PWM5–PWM6 for valves. PWM8–PWM10 on that board are unconnected.
 
+<a id="firmware-compatibility"></a>
+
+## Firmware compatibility
+
+| Hardware | Firmware |
+|---|---|
+| RheoBoardOTS - DIY | `code/firmware/RheoBoardOTS`; default DIY profile. Install instructions below. |
+| Original v1 PCB | Dedicated [`code/RheoBoardPCB`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/RheoBoardPCB), using both valves and four PCB buttons. Follow that folder's build and connection instructions. |
+| v1.05 PCB | Neither sketch above supports this revision's output mapping. |
+| RheoPipette | The DIY and PCB sketches are not the portable recording program. Use the [portable protocols](Protocol) for the measurement sequence. |
+
+The shared OTS sketch also retains an experimental original-v1 profile, documented in its repository README. It is separate from the dedicated two-valve `RheoBoardPCB` program. The instructions below apply to the default DIY build.
+
 The channel map is in [Firmware controls](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/README.md). RheoData is on [Software](Software).
 
 RheoBoardOTS - DIY builders reach this page from [Assembly Step 06](Assembly-instructions#install-firmware).
@@ -21,7 +34,7 @@ git clone https://github.com/The-Hybrid-Atelier/RheoBoard.git
 https://espressif.github.io/arduino-esp32/package_esp32_index.json
 ```
 
-4. Open Boards Manager. Install the `esp32` package by Espressif Systems.
+4. Open Boards Manager. Install the `esp32` package by Espressif Systems, version **2.0.11**, the verified core for this sketch.
 5. Install these libraries from Library Manager.
 
 | Library | Where |
@@ -85,7 +98,7 @@ The initialized line is the startup check. If that output was missed, press the 
 - [ ] The board is SparkFun ESP32 Thing Plus
 - [ ] Serial Monitor baud is 115200
 - [ ] The monitor shows `RheoBoardOTS initialized. Send rheo/api for supported commands.`
-- [ ] The monitor does not show `PneumaticSystem: HAL init failed (PCA9685 and/or MPRLS not found).`
+- [ ] The monitor does not show `PneumaticSystem: hardware initialization failed; actuation disabled. Check the selected hardware profile, supplies and I2C devices.`
 
 Continue at [RheoBoardOTS - DIY startup check](#diy-startup-check).
 
@@ -104,12 +117,12 @@ If a startup line names a missing board, follow that row. Those actions remove p
 | `Qwiic button not found (optional, skipping).` | Recheck the Qwiic Button. The sketch continues. Unplug the adapter from the wall and disconnect USB before you change a wire. |
 | `PneumaticSystem: PCA9685 not found on I2C addr 0x40 (header SDA GPIO 23 / SCL GPIO 22).` | Stop. Unplug the adapter from the wall and disconnect USB. Recheck the Qwiic-to-jumper cable from the MicroPressure sensor: black to GND, red to VCC, blue to SDA, yellow to SCL. |
 | `PneumaticSystem: MPRLS pressure sensor not found on Qwiic bus.` | Stop. Unplug the adapter from the wall and disconnect USB. Recheck the MicroPressure sensor on the Qwiic cables. |
-| `PneumaticSystem: HAL init failed (PCA9685 and/or MPRLS not found).` | Stop. The sketch does not continue. Unplug the adapter from the wall, disconnect USB, then recheck the Qwiic cables and the sensor-to-PCA9685 breakout cable. |
+| `PneumaticSystem: hardware initialization failed; actuation disabled. Check the selected hardware profile, supplies and I2C devices.` | Stop. The sketch does not continue. Unplug the adapter from the wall, disconnect USB, then recheck the Qwiic cables and the sensor-to-PCA9685 breakout cable. |
 
 **Check:**
 
 - [ ] Serial Monitor showed `RheoBoardOTS initialized. Send rheo/api for supported commands.`
-- [ ] The monitor does not show `PneumaticSystem: HAL init failed (PCA9685 and/or MPRLS not found).`
+- [ ] The monitor does not show `PneumaticSystem: hardware initialization failed; actuation disabled. Check the selected hardware profile, supplies and I2C devices.`
 - [ ] USB is connected and the adapter is unplugged from the wall
 
 When this startup check passes, return to [Assembly Step 07: Check power and idle behavior](Assembly-instructions#first-power-on). Leave USB connected. Leave the adapter unplugged from the wall.
