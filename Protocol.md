@@ -43,35 +43,41 @@ Reverse pipetting draws in more than the selected volume. Ensure the tip has suf
 
 Keep the tip outside the liquid and the plunger at rest. Begin the manual cycle only after recording has started.
 
-## 4. Aspirate
+## 4. Run one cycle: choose forward or reverse
 
-| Before immersion | While the tip is in the sample | Before withdrawal |
-|---|---|---|
-| **Forward: first stop.** Reverse: **second stop**. Hold the plunger there. | Keep the pipette upright and release slowly to **rest**. | Keep the tip submerged until uptake finishes. |
+Follow **one** complete method below for each recording. The photos show the same tip positions in both methods; the starting stop and dispensing endpoint differ.
 
-Hold the pipette upright. Immerse the tip opening just below the sample surface, using the pipette manufacturer's recommended depth and keeping it clear of the vessel bottom.
+The action photographs are from the [University of York Chemistry Teaching Labs](https://chemtl.york.ac.uk/techniques/quantification/micropipettes/micropipetting-technique). They show a conventional pipette, not the RheoPipette assembly. They illustrate posture, immersion and wall contact; they do not establish plunger-stop position or delivered volume. Labels and arrows have been added.
 
-Release the plunger slowly and smoothly to its resting position. Maintain thumb contact; do not let it snap upward. Keep the tip submerged briefly after release to allow liquid uptake to finish, then withdraw vertically.
-
-## 5. Dispense using the selected method
-
-The photo sequences below include preparation and aspiration for context. Continue from the released position reached in step 4.
+Use the immersion depth specified for your pipette. The [Socorex Acura instructions, Fig. 4–5](https://www.socorex.com/images/Documents/LAB/Operating%20Instructions/Acura%20manual/Acura_manual_815_825_835_855_Operating_Instructions_EN_DE_FR.pdf) specify **2–3 mm**. The teaching photo is a placement example, not a depth scale.
 
 ### Forward pipetting
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-photo-sequence.png" width="1000" alt="Forward pipetting photographic sequence: first stop before immersion, rest after aspiration, first stop for dispensing, then second stop for blow-out without releasing between the two dispensing strokes.">
+**First stop → release to rest → first stop → second-stop blow-out.**
 
-Place the tip against the receiving vessel's inner wall. Press smoothly to the first stop and allow liquid to flow out. **Without releasing**, continue gently to the second stop for the blow-out. Hold the plunger down while withdrawing the tip, then release it after the tip is clear.
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-action-photos.png" width="1000" alt="Forward method with actual reference photographs: upright aspiration, a close-up of the tip opening below the liquid surface, and dispensing with the tip against the vessel wall. Captions specify first stop before immersion, release to rest, then first followed by second for dispensing. Arrows identify the tip opening and wall contact.">
+
+1. **Prepare outside the liquid.** Press to the **first stop** and hold.
+2. **Aspirate.** Immerse the tip opening with the pipette upright, clear of the vessel bottom. Release slowly to rest with your thumb in contact; do not let the plunger snap up. Keep the opening submerged until uptake finishes, then withdraw vertically.
+3. **Dispense.** Touch the tip to the receiving vessel’s inner wall. Press smoothly to the **first stop** and let liquid flow out. **Without releasing**, continue to the **second stop** for blow-out. Hold the plunger down while withdrawing, then release once the tip is clear.
+
+[View the forward plunger-photo sequence](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-photo-sequence.png).
 
 ### Reverse pipetting
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-photo-sequence.png" width="1000" alt="Reverse pipetting photographic sequence: second stop before immersion, rest after aspiration, then first stop only for dispensing. Hold at first while withdrawing and retain the excess in the tip.">
+**Second stop → release to rest → first stop only. Keep the excess in the tip.**
 
-Place the tip against the receiving vessel's inner wall. Press smoothly to the first stop and allow liquid to flow out. Hold at that stop while withdrawing the tip. **Do not blow out the remaining excess into the receiving vessel.** Release the plunger after the tip is clear.
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-action-photos.png" width="1000" alt="Reverse method using the same reference photos to show tip placement: upright aspiration, immersed tip opening, and dispensing against the receiving wall. Captions specify second stop before immersion, release to rest, then first stop only for dispensing with excess retained. The photos do not verify a reverse cycle or the plunger endpoint.">
+
+1. **Prepare outside the liquid.** Press to the **second stop** and hold.
+2. **Aspirate.** Immerse the tip opening with the pipette upright, clear of the vessel bottom. Release slowly to rest with your thumb in contact. Keep the opening submerged until uptake finishes, then withdraw vertically. More than the selected volume is drawn in.
+3. **Dispense.** Touch the tip to the receiving vessel’s inner wall. Press smoothly to the **first stop only** and let liquid flow out. Hold there while withdrawing, then release once the tip is clear. **Do not blow the remaining excess into the receiving vessel.** Discard it after recording stops.
+
+[View the reverse plunger-photo sequence](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-photo-sequence.png).
 
 Avoid repeated pumping as a routine finishing action. It adds extra aspiration and dispensing events to the pressure trace.
 
-## 6. Finish recording
+## 5. Finish recording
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/recording-button-photo.png" width="1000" alt="Close-up of the actual installed RheoPipette Qwiic board, with an arrow pointing to its large round silver-looking recording-stop button.">
 
@@ -81,7 +87,7 @@ Hold the pipette still briefly after the final movement to capture the settling 
 
 For reverse pipetting, discard the remaining excess into an appropriate waste vessel **after recording has stopped**.
 
-## 7. Review and repeat
+## 6. Review and repeat
 
 | Check the cycle | Match across repeats | Label the record |
 |---|---|---|
@@ -102,7 +108,7 @@ The recording sequence is specific to RheoPipette; the references describe liqui
 
 For further photographic technique examples, see [Addgene’s pipetting protocol](https://www.addgene.org/protocols/pipetting/) and the [University of York’s micropipetting guide](https://chemtl.york.ac.uk/techniques/quantification/micropipettes/micropipetting-technique). This recording protocol uses a single controlled cycle; extra rinsing or pumping is a separate action.
 
-Photo sources and adaptations are documented in the [image catalog](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/README.md). Eppendorf and SparkFun images remain under their respective owners’ terms.
+Photo sources and adaptations are documented in the [image catalog](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/README.md). University of York, Eppendorf and SparkFun photographs remain under their respective owners’ terms.
 
 **Previous:** [Portable parts to 3D print](Portable-parts-to-3D-print).
 
