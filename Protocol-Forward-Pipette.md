@@ -6,8 +6,6 @@ Thick liquids such as concentrated glycerol, foaming samples and volatile solven
 
 **Forward plunger sequence:** first stop → rest → first stop, then second stop → rest.
 
-*Each action below pairs its picture with a plunger close-up and an orange highlight for that movement or held position. Diagram numbers 1–4 describe plunger movements, not the protocol step numbers. [Adapted from Figure 1, American Laboratory](https://www.americanlaboratory.com/914-Application-Notes/1133-Increasing-Precision-When-Pipetting-Protein-Samples-Assessing-Reliability-of-the-Reverse-Pipetting-Technique/).*
-
 ## 1. Prepare the pipette and sample
 
 - Fit a clean, compatible tip and set the volume within the pipette's marked range.
@@ -101,6 +99,7 @@ Photos: [University of York](https://chemtl.york.ac.uk/techniques/quantification
 
 ## References and pictures
 
+- [American Laboratory, Figure 1](https://www.americanlaboratory.com/914-Application-Notes/1133-Increasing-Precision-When-Pipetting-Protein-Samples-Assessing-Reliability-of-the-Reverse-Pipetting-Technique/): source for the adapted plunger-sequence diagrams.
 - [RheoPipette inline-adapter instructions](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoPipette/RheoPipette_CAD/inline_pipette_sensor_prototype.scad): assembly checks, dry sensor branch and manual tip removal.
 - [Socorex Acura instructions, Forward pipetting / Fig. 4](https://www.socorex.com/images/Documents/LAB/Operating%20Instructions/Acura%20manual/Acura_manual_815_825_835_855_Operating_Instructions_EN_DE_FR.pdf): stops, immersion depth, aspiration pause and wall withdrawal.
 - [Finnpipette F1 instructions, Pipetting techniques, p. 7](https://documents.thermofisher.com/TFS-Assets/LCD/manuals/F1%20IFU%201508980-08.pdf): conditioning, temperature and controlled plunger movement. Socorex instructions determine the immersion depth here.
