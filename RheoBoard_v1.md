@@ -10,4 +10,10 @@ The [v1.05 order folder](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/ma
 
 Angled view of the current v1.05 KiCad board with pump models U8/U11. The ESP32 Thing Plus and external valves are not pictured. Pumps are excluded from the 142-position assembly order package and are ordered separately. This is a design render, not a photograph of an assembled board; rail values are nominal schematic values. See [PCB Design](PCB-Design) for the schematic, copper layout, and board top view.
 
+## Schematic and board layout
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/pcb-v105-schematic-and-board.png" width="1200" alt="RheoBoard v1.05 schematic on the left and front-copper layout on the right">
+
+v1.05 schematic on the left and front-copper layout on the right. See [PCB Design](PCB-Design) for individual schematic blocks and layout details.
+
 **Next:** [BOM](BOM).
