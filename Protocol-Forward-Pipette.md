@@ -1,57 +1,103 @@
-Record one **forward pipetting** cycle with [RheoPipette](RheoPipette).
+**Forward pipetting** draws liquid into the tip using the first-stop stroke, then dispenses it and uses a second-stop **blow-out** to expel the remainder. It is the usual method for **water and low-viscosity aqueous solutions**, such as dilute saline and buffers that flow like water. [IKA's technique guide](https://www.ika.com/en/Knowledge-Center/Knowledge-Base-ckb/Correct-Pipetting-Techniques-for-Different-Sample-Types-ckbb-161.html) describes this use.
 
-## Before recording
+Thick liquids such as concentrated glycerol, foaming samples and volatile solvents need a different technique or preparation; this water-like-liquid procedure is not universal. See [reverse pipetting](Protocol-Reverse-Pipette) and the [challenging-liquids guide](https://www.eppendorf.com/product-media/doc/en/336668/Liquid-Handling_Poster_Pipette_Multipette_Master-Your-Challenging-Liquids.pdf).
 
-- Fit a compatible tip, set a volume within the pipette’s range, and pre-wet with the sample. Keep liquid out of the sensor connection.
-- Note the sample, temperature, tip, volume setting and **forward** method.
+This protocol records **one forward-pipetting pressure cycle with RheoPipette**. A pressure trace alone does not establish delivered-volume accuracy or sample viscosity.
 
-## Record one cycle
+## 1. Prepare the pipette and sample
 
-| Aspirate and dispense: panels 1–4 | Blow out and withdraw: panels 5–6 |
-|---|---|
-| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/ika-forward-actions-1-4.webp" width="350" alt="IKA forward technique: press to first stop, immerse tip, aspirate slowly, dispense against the vessel wall"> | <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/ika-forward-actions-5-7.webp" width="350" alt="IKA forward technique: blow out at second stop, withdraw and release; panel 7 shows tip ejection after recording"> |
+- Use an assembled RheoPipette checked for leaks, with a dry sensor connection. Set a volume within the pipette's marked range and fit a clean, compatible tip to the adapter.
+- Let the pipette, tip and sample reach the same temperature. Pre-wet the tip by filling and emptying it **2–3 times before recording**.
+- Note the sample, temperature, tip type, volume setting and **forward** method. Keep liquid out of the sensor connection.
 
-*Illustrations: [IKA](https://www.ika.com/en/Knowledge-Center/Knowledge-Base-ckb/Correct-Pipetting-Techniques-for-Different-Sample-Types-ckbb-161.html). Use **2–3 mm** immersion for the Socorex. Eject the tip (panel 7) **after recording stops**.*
+The **first stop** is the first distinct increase in plunger resistance. Pressing farther reaches the **second stop**. Practise locating both with an empty tip; use the mechanical stops, not a guessed thumb force or the picture's plunger height.
 
-- **Ready.** Start recording in **RheoData**, with the tip outside the liquid and the plunger at rest.
-- **Press.** With the tip outside the liquid, press to the **first stop**.
-- **Aspirate.** Hold upright and immerse the tip **2–3 mm**. Release slowly to rest. Wait until uptake finishes, then withdraw vertically.
-- **Dispense.** Place the tip against the receiving vessel’s inner wall. Press to the **first stop**, let liquid flow out, then continue to the **second stop without releasing**.
-- **Withdraw.** Hold at the **second stop** while removing the tip. Release slowly once the tip is clear.
+## 2. Start recording
 
-The first stop is the first distinct increase in resistance; pressing farther reaches the second. Keep thumb contact and avoid repeated pumping.
+With the tip outside the liquid and the plunger at rest, start pressure recording in **RheoData**.
 
-## Tip placement
+## 3. Press to the first stop
 
-| Aspiration: tip submerged | Dispensing: tip against inner wall |
-|---|---|
-| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/york-aspiration-detail.jpg" width="300" alt="Actual reference photograph: pipette tip opening submerged in liquid, clear of the vessel bottom"> | <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/york-dispense-wall.jpg" width="300" alt="Actual reference photograph: pipette angled with its tip against the inner wall of the receiving beaker"> |
+<table>
+<tr>
+<td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-press.png" width="180" alt="Press the plunger from rest to the first stop with the empty tip outside the liquid."></td>
+<td valign="top">Press to the <strong>first stop</strong> and hold. Keep the tip outside the liquid. Do not press to the second stop for aspiration.</td>
+</tr>
+</table>
 
-*Photos: [University of York](https://chemtl.york.ac.uk/techniques/quantification/micropipettes/micropipetting-technique), conventional pipette. Follow the Socorex depth above; the photo is not a scale.*
+## 4. Immerse the tip
 
-## Finish recording
+<table>
+<tr>
+<td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-immerse.png" width="180" alt="Hold the pipette upright with the tip immersed 2–3 mm below the liquid surface."></td>
+<td valign="top">Keep the plunger at the first stop. Hold the pipette <strong>upright</strong> and immerse the tip <strong>2–3 mm</strong> below the surface, clear of the bottom. Wait <strong>2 seconds</strong> before releasing the plunger.</td>
+</tr>
+</table>
+
+## 5. Aspirate slowly
+
+<table>
+<tr>
+<td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-aspirate.png" width="180" alt="Release the plunger upward to rest while liquid rises into the submerged tip."></td>
+<td valign="top">Release the plunger <strong>slowly to rest</strong>, keeping thumb contact and the tip submerged. Let uptake finish, then withdraw vertically without touching the source vessel wall. If bubbles enter, flag the attempt and prepare a fresh cycle.</td>
+</tr>
+</table>
+
+## 6. Dispense to the first stop
+
+<table>
+<tr>
+<td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-dispense.png" width="180" alt="Dispense against the receiving vessel inner wall by pressing to the first stop."></td>
+<td valign="top">Place the tip against the receiving vessel’s <strong>inner wall</strong>, above the liquid surface. Press gently to the <strong>first stop</strong> and let the liquid flow out. Keep the plunger there; do not release it between this step and the blow-out.</td>
+</tr>
+</table>
+
+## 7. Blow out at the second stop
+
+<table>
+<tr>
+<td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-blowout.png" width="180" alt="Continue pressing from the first to the second stop while the tip stays at the vessel wall."></td>
+<td valign="top">With the tip still against the wall, continue pressing to the <strong>second stop</strong> to expel the remaining droplets. Hold the plunger down.</td>
+</tr>
+</table>
+
+## 8. Withdraw, then release
+
+<table>
+<tr>
+<td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-withdraw.png" width="180" alt="With the empty tip clear of the receiving vessel, release the plunger upward to rest."></td>
+<td valign="top">Keep the plunger at the <strong>second stop</strong> while sliding the tip approximately <strong>10–15 mm</strong> along the wall and removing it. Only once the tip is clear, release slowly to rest. Do not pump repeatedly.</td>
+</tr>
+</table>
+
+## 9. Finish recording
 
 Press the **Qwiic button** to stop recording.
 
-## After recording
+## 10. Remove the tip
 
-Eject the tip (panel 7). Keep the tip type, volume, temperature, stroke timing and pauses consistent across repeats. Flag bubbles, leaks or extra strokes.
+Support the inline adapter and remove the used tip manually, using handling appropriate to the sample. Discard it into an appropriate waste container. **Do not use the pipette's tip-ejector button with this adapter**: it can push the adapter off.
+
+For repeats, keep the tip type, volume, temperature, stroke timing and pauses consistent. Flag bubbles, leaks or extra strokes when reviewing the record.
 
 <details>
-<summary>Izon forward technique reference</summary>
+<summary>Actual tip-placement photographs</summary>
 
-The source includes pumping 3–4 times. Omit those extra strokes from the RheoPipette recording.
+| Aspiration | Dispensing |
+|---|---|
+| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/york-aspiration-detail.jpg" width="220" alt="Actual photograph of a conventional pipette tip submerged in liquid."> | <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/york-dispense-wall.jpg" width="220" alt="Actual photograph of a pipette tip touching the receiving vessel inner wall."> |
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/izon-forward-reference.webp" width="550" alt="Original Izon forward pipetting reference illustration; follow the RheoPipette recording instructions above">
-
-*Source: [Izon — Pipetting Techniques](https://support.izon.com/pipetting-techniques). Original illustration, unchanged.*
+Photos: [University of York](https://chemtl.york.ac.uk/techniques/quantification/micropipettes/micropipetting-technique). These show placement, not the Socorex immersion depth; follow step 4.
 
 </details>
 
-## References
+## References and pictures
 
-[Socorex instructions](https://www.socorex.com/images/Documents/LAB/Operating%20Instructions/Acura%20manual/Acura_manual_815_825_835_855_Operating_Instructions_EN_DE_FR.pdf) · [Izon](https://support.izon.com/pipetting-techniques) · [IKA](https://www.ika.com/en/Knowledge-Center/Knowledge-Base-ckb/Correct-Pipetting-Techniques-for-Different-Sample-Types-ckbb-161.html) · [Stop-sequence reference, Figure 1](https://www.americanlaboratory.com/914-Application-Notes/1133-Increasing-Precision-When-Pipetting-Protein-Samples-Assessing-Reliability-of-the-Reverse-Pipetting-Technique/)
+- [RheoPipette inline-adapter instructions](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoPipette/RheoPipette_CAD/inline_pipette_sensor_prototype.scad): assembly checks, dry sensor branch and manual tip removal.
+- [Socorex Acura instructions, Forward pipetting / Fig. 4](https://www.socorex.com/images/Documents/LAB/Operating%20Instructions/Acura%20manual/Acura_manual_815_825_835_855_Operating_Instructions_EN_DE_FR.pdf): stops, immersion depth, aspiration pause and wall withdrawal.
+- [Finnpipette F1 instructions, Pipetting techniques, p. 7](https://documents.thermofisher.com/TFS-Assets/LCD/manuals/F1%20IFU%201508980-08.pdf): conditioning, temperature and controlled plunger movement. Socorex instructions determine the immersion depth here.
+- [IKA technique guide](https://www.ika.com/en/Knowledge-Center/Knowledge-Base-ckb/Correct-Pipetting-Techniques-for-Different-Sample-Types-ckbb-161.html) and [Eppendorf challenging-liquids poster](https://www.eppendorf.com/product-media/doc/en/336668/Liquid-Handling_Poster_Pipette_Multipette_Master-Your-Challenging-Liquids.pdf): method selection and illustration references.
 
-References cover liquid handling; recording controls are RheoPipette-specific. Pressure recording alone does not validate volume or viscosity.
+The six small illustrations are AI-assisted adaptations of the supplied IKA panels, checked against the handling sequence above. They depict a conventional pipette, not the actual RheoPipette. Recording controls and timing are RheoPipette-specific. [Image sources and adaptations](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/README.md).
 
-[Other method: Protocol Reverse Pipette](Protocol-Reverse-Pipette) · [Plunger stops](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/ika-forward-plunger-stops.webp) · [Hardware controls](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/rheopipette-controls.png) · [Image sources](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/README.md)
+[Plunger-stop overview](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/ika-forward-plunger-stops.webp) · [Original Izon illustration](https://support.izon.com/pipetting-techniques) · [RheoPipette controls](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/rheopipette-controls.png) · [Reverse protocol](Protocol-Reverse-Pipette)
