@@ -6,4 +6,6 @@ Upload firmware to the SparkFun ESP32 Thing Plus over USB. For portable power, u
 
 Print files: [Portable parts to 3D print](Portable-parts-to-3D-print).
 
+Pressure recording: [Protocol Forward Pipette](Protocol-Forward-Pipette) or [Protocol Reverse Pipette](Protocol-Reverse-Pipette).
+
 **Next:** [Portable parts to buy](Portable-parts-to-buy).

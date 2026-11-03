@@ -24,7 +24,8 @@
 - [RheoPipette](RheoPipette)
 - [Portable parts to buy](Portable-parts-to-buy)
 - [Portable parts to 3D print](Portable-parts-to-3D-print)
-- [Protocol](Protocol)
+- [Protocol Forward Pipette](Protocol-Forward-Pipette)
+- [Protocol Reverse Pipette](Protocol-Reverse-Pipette)
 
 ### Code
 
