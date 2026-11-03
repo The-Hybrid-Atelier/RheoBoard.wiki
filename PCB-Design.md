@@ -25,7 +25,15 @@ This picture uses the earlier v1 circuit labels. In v1.05, the PCA9685 drives bo
 
 ## Schematic
 
-These blocks are exported directly from the RheoBoard v1.05 KiCad schematic, including the 5.4 V valve rail and U14/C70 sensor reset. For the full sheet, use the [current schematic PDF](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/Drawings/RheoBoard_v1.05_schematic.pdf) or the editable sheet, [RheoBoard_v1.05.kicad_sch](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_sch). The project has one schematic sheet.
+The detailed circuit blocks below are exported directly from the RheoBoard v1.05 KiCad schematic, including the 5.4 V valve rail and U14/C70 sensor reset. For the full sheet, use the [current schematic PDF](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/Drawings/RheoBoard_v1.05_schematic.pdf) or the editable sheet, [RheoBoard_v1.05.kicad_sch](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_sch). The project has one schematic sheet.
+
+### Schematic overview
+
+This block diagram summarizes the v1.05 power rails, host interface, actuator drivers, pressure sensor, and button connections.
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/custom-pcb-block-diagram-v105.png" width="900" alt="RheoBoard v1.05 schematic overview showing regulated power rails, external ESP32 host, PCA9685 pump and valve control, MPRLS sensor, and J19 button connections">
+
+[Editable overview diagram (SVG)](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/images/custom-pcb-block-diagram-v105.svg).
 
 ### Power
 
