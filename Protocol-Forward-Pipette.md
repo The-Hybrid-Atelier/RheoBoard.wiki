@@ -4,8 +4,6 @@
 - Dilute saline
 - Dilute buffers
 
-Thick liquids such as concentrated glycerol, foaming samples and volatile solvents need a different technique or preparation. See [reverse pipetting](Protocol-Reverse-Pipette).
-
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-reference.png" width="400" alt="Forward pipetting plunger sequence, separated from Figure 1, showing ready position and the two stops.">
 
 **Forward plunger sequence:** first stop → rest → first stop, then second stop → rest.
