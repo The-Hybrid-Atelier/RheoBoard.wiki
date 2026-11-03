@@ -12,12 +12,10 @@ Use samples compatible with the tip and setup. Very viscous liquids may need pos
 
 ## 1. Prepare the pipette and sample
 
-- Use an assembled RheoPipette checked for leaks, with a dry sensor connection. Set a volume within the pipette's marked range and fit a clean, compatible tip to the adapter.
-- Allow tip capacity for the **extra aspirated liquid**. Keep all liquid in the disposable tip, out of the adapter and sensor branch.
-- Let the pipette, tip and sample reach the same temperature. Pre-wet the tip slowly with the sample before recording; keep conditioning consistent across repeats.
-- Note the sample, temperature, tip type, volume setting and **reverse** method.
-
-The **first stop** is the first distinct increase in plunger resistance. Pressing farther reaches the **second stop**. Practise locating both with an empty tip; use the mechanical stops, not a guessed thumb force or the picture's plunger height.
+- Fit a clean, compatible tip and set the volume within the pipette's marked range.
+- Leave room in the tip for the **extra aspirated liquid**; keep liquid out of the adapter.
+- Check for leaks and keep the sensor connection dry.
+- Pre-wet the tip: slowly fill and empty it with the sample **before recording**.
 
 ## 2. Start recording
 
