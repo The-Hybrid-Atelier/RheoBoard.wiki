@@ -2,7 +2,7 @@
 
 - Glycerol solutions
 - Oils
-- Foaming solutions
+- Foaming protein or serum solutions
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-recording-sequence.png" width="560" alt="Reverse sequence: press to second stop, aspirate to rest, dispense to first stop and hold; after recording stops, expel excess to second stop and release once clear.">
 
@@ -11,6 +11,7 @@
 ## 1. Prepare the pipette and sample
 
 - Fit a clean, compatible tip and set the volume within the pipette's marked range.
+- For viscous samples, use a compatible **wide-bore tip** and pipette slowly.
 - Leave room in the tip for the **extra aspirated liquid**; keep liquid out of the adapter.
 - Check for leaks and keep the sensor connection dry.
 - Pre-wet the tip: slowly fill and empty it with the sample **before recording**.

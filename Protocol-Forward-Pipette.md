@@ -3,6 +3,7 @@
 - Water
 - Dilute saline
 - Dilute buffers
+- Nucleotide solutions that flow like water
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-recording-sequence.png" width="560" alt="Forward sequence: press to first stop, aspirate to rest, dispense to first stop, blow out to second stop, withdraw and release to rest before stopping recording.">
 
@@ -11,6 +12,7 @@
 ## 1. Prepare the pipette and sample
 
 - Fit a clean, compatible tip and set the volume within the pipette's marked range.
+- For nucleotide samples, use a compatible **filtered tip**.
 - Check for leaks and keep the sensor connection dry.
 - Pre-wet the tip: fill and empty it with the sample **2–3 times before recording**.
 
