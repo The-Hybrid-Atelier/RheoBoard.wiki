@@ -1,14 +1,19 @@
 The current custom PCB revision is v1.05, within repository version 1: a prototype, 1.6 mm thick, with two copper layers. The board carries the power supply, two pumps, two valves, an MPRLS pressure sensor, and Qwiic connectors. The ESP32 Thing Plus is the master controller, and it connects over Qwiic.
 
-## Which project to open
+## v1.05 files and libraries
 
-Open these in KiCad 10.
+Open `RheoBoard_v1.05.kicad_pro` in KiCad 10. The project uses one schematic sheet.
 
-| Version | File | Use |
-|---|---|---|
-| v0.05 | [RheoBoard_Altium_Reimport.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v0.05-altium/RheoBoard_Altium_Reimport.kicad_pro) | KiCad import of Altium. Old version. |
-| v1 | [RheoBoard_v1.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1/RheoboardV1/RheoBoard_v1.kicad_pro) | Earlier native KiCad design. |
-| v1.05 | [RheoBoard_v1.05.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_pro) | Current prototype revision. |
+| Item | File or folder |
+|---|---|
+| KiCad project | [RheoBoard_v1.05.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_pro) |
+| Schematic | [RheoBoard_v1.05.kicad_sch](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_sch) |
+| PCB layout | [RheoBoard_v1.05.kicad_pcb](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_pcb) |
+| Symbol library | [Symbol/](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1.05/Symbol) |
+| Footprint library | [Footprint/](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1.05/Footprint) |
+| 3D models | [3D/](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1.05/3D) |
+
+[Earlier revisions](Versions).
 
 ## Overview
 
@@ -22,7 +27,7 @@ The diagrams show the ESP32 controller, pressure sensing, Qwiic devices, pumps, 
 
 ## Schematic
 
-These blocks are exported directly from the RheoBoard v1.05 KiCad schematic, including the 5.4 V valve rail and U14/C70 sensor reset. For the full sheet, use the [current schematic PDF](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/Drawings/RheoBoard_v1.05_schematic.pdf) or the editable sheet, [RheoBoard_v1.05.kicad_sch](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_sch). That project has one sheet. The v1 folder still has older standalone drawings. Those are not the pictures on this page.
+These blocks are exported directly from the RheoBoard v1.05 KiCad schematic, including the 5.4 V valve rail and U14/C70 sensor reset. For the full sheet, use the [current schematic PDF](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/Drawings/RheoBoard_v1.05_schematic.pdf) or the editable sheet, [RheoBoard_v1.05.kicad_sch](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_sch). The project has one schematic sheet.
 
 ### Power
 
@@ -50,12 +55,7 @@ These blocks are exported directly from the RheoBoard v1.05 KiCad schematic, inc
 
 J1, J12, and J17 share the local I2C bus and onboard +3V3 supply with the sensor. J9 is the host-side port across U13; it carries HOST_3V3, HOST_SDA, and HOST_SCL and is not interchangeable with the local sensor ports.
 
-The v1 board fits both U4 and U7. The v1.05 sheet removes U4. On that board, U7, the PCA9685, drives the pumps and the valves.
-
-| Board | U4 | U7 |
-|---|---|---|
-| v1 | TCA9534APWR | PCA9685 |
-| v1.05 | Removed | PCA9685; valve outputs on PWM5/PWM6 |
+U7, the PCA9685, drives the pumps and valves; the valve outputs use PWM5/PWM6.
 
 ### Qwiic master interface
 
@@ -91,62 +91,35 @@ The v1.05 component layout rendered with its 3D models. The ESP32 Thing Plus and
 
 | Rail | Use |
 |---|---|
-| +12V | 12 V wall plug. Enters at J2, a PJ-082BH jack, on the v1 board and the v1.05 board. |
+| +12V | Regulated 12 V input at J2, a PJ-082BH jack. |
 | +4V5 | Pump rail. |
-| +5V4 | Current v1.05 valve rail, nominal 5.4 V; the earlier v1 design used +6V. |
+| +5V4 | Valve rail, nominal 5.4 V. |
 | +3V3 | Logic rail on the schematic. |
 
 Voltages in the table are nominal schematic values.
 
 ## Connectors
 
-| Ref | Boards | Connector | Role |
-|---|---|---|---|
-| J2 | v1 and v1.05 | PJ-082BH jack | 12 V jack |
-| J1 | v1 and v1.05 | four-pin JST SH | On v1.05, powered Qwiic sensor port |
-| J9 | v1 and v1.05 | four-pin JST SH | On v1.05, Qwiic master port to the ESP32 Thing Plus |
-| J12 | v1 and v1.05 | four-pin JST SH | On v1.05, powered Qwiic sensor port |
-| J17 | v1 and v1.05 | four-pin JST SH | On v1.05, powered Qwiic sensor port |
-| J3 | v1 and v1.05 | four-pin JST EH header | On the v1.05 sheet, local debug bus: GND, onboard 3.3 V, SDA, and SCL |
-| J19 | v1.05 only | five-pin button header | Pin 1 is GND. Pins 2 through 5 are SW1, SW2, SW3, and SW4. |
+| Ref | Connector | Role |
+|---|---|---|
+| J2 | PJ-082BH jack | 12 V jack |
+| J1 | four-pin JST SH | Powered Qwiic sensor port |
+| J9 | four-pin JST SH | Qwiic master port to the ESP32 Thing Plus |
+| J12 | four-pin JST SH | Powered Qwiic sensor port |
+| J17 | four-pin JST SH | Powered Qwiic sensor port |
+| J3 | four-pin JST EH header | Local debug bus: GND, onboard 3.3 V, SDA, and SCL |
+| J19 | five-pin button header | Pin 1 is GND. Pins 2 through 5 are SW1, SW2, SW3, and SW4. |
 
-The saved v1 and v1.05 boards do not include a J18 service header.
-
-## Which project to open
-
-| Version | Project | Root schematic | Board |
-|---|---|---|---|
-| v1 | [RheoBoard_v1.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1/RheoboardV1/RheoBoard_v1.kicad_pro) | [RheoBoard_v1.kicad_sch](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1/RheoboardV1/RheoBoard_v1.kicad_sch) | [RheoBoard_v1.kicad_pcb](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1/RheoboardV1/RheoBoard_v1.kicad_pcb) |
-| v1.05 | [RheoBoard_v1.05.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_pro) | [RheoBoard_v1.05.kicad_sch](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_sch) | [RheoBoard_v1.05.kicad_pcb](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/RheoBoard_v1.05/RheoBoard_v1.05.kicad_pcb) |
-
-The other `.kicad_sch` files in the v1 `RheoboardV1` folder are not hierarchical sheets of that project. v1.05 has only `RheoBoard_v1.05.kicad_sch`.
-
-| File | What it is |
-|---|---|
-| `1_Power` | Standalone block drawing |
-| `2_MCU` | I2C-controller drawing (TCA9534 and PCA9685) |
-| `3_PERIPHERAL` | Standalone block drawing |
-| `4_MPRLS0025PA00001A` | Standalone block drawing |
-| `5_Switch TCA9534` | Standalone block drawing |
-| `3_MICROPROCESSOR.kicad_sch` | Empty stub |
-| `Switch TCA9534.kicad_sch` | Empty stub |
-
-- Symbol, footprint, and 3D libraries sit beside the v1 project in [Symbol](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1/Symbol), [Footprint](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1/Footprint), and [3D](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1/3D).
-- [RheoBoard_v1.05](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1.05) has those same three folders.
-- The earlier v1 footprint library includes [DBV0006A_N.kicad_mod](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1/Footprint/DBV0006A_N.kicad_mod). That file is not in the current v1.05 footprint library.
+The v1.05 board does not include a J18 service header.
 
 ## Outline and fabrication
 
 | Item | Detail |
 |---|---|
-| Outline on the saved v1 board and the saved v1.05 board | 109 × 126.4 mm |
-| Each board file | 1.6 mm thick, copper on F.Cu and B.Cu |
-| v1 Gerbers | [Gerber](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1/Gerber) |
-| v1 drills | [Drill](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1/Drill) |
-| v1 pick-and-place | [CPL.csv](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1/CPL/CPL.csv) |
-| v1 assembly workbook | The v1 file named on the [BOM](BOM) page |
+| Board outline | 109 × 126.4 mm |
+| Board stackup | 1.6 mm thick, copper on F.Cu and B.Cu |
 | v1.05 fabrication files | [Manufacturing](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing) |
 
-After a v1.05 design change, refresh its manufacturing files from `RheoBoard_v1.05.kicad_pcb` after review, and retain the verified JLCPCB placement-rotation corrections when updating the CPL. The earlier v1 outputs belong to the earlier design.
+After a v1.05 design change, refresh its manufacturing files from `RheoBoard_v1.05.kicad_pcb` after review, and retain the verified JLCPCB placement-rotation corrections when updating the CPL.
 
 **Next:** [Firmware](Firmware).
