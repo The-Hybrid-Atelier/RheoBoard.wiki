@@ -97,4 +97,20 @@ All three JPEGs are byte-for-byte copies of the source downloads. `forward-actio
 - [Forward source image](https://www.ika.com/ikainfo/wysiwyg/image/20250211_Forward%20pipetting_illustration_1.jpg)
 - [Reverse source image](https://www.ika.com/ikainfo/wysiwyg/image/20250212_Reverse%20pipetting_illustration_1%281%29.jpg)
 
-Izon remains a linked technique reference. Its complete forward graphic includes repeated pumping, which is not part of the RheoPipette single-cycle recording sequence.
+Izon figures are included as expandable references with explicit RheoPipette instructions. Their repeated-pumping and disposal instructions do not define the pressure-recording sequence.
+
+
+## Manufacturer action panels supplied by the maintainer
+
+The six WebP files below are byte-for-byte copies of the maintainer's supplied downloads. No cropping, generated content, retouching, or relabelling was applied. Copyright remains with the respective source rights holders; these images are excluded from the project's CC BY-SA documentation license. The depicted pipettes are conventional instruments, not RheoPipette.
+
+| File | Supplied filename | Source |
+|---|---|---|
+| `portable/protocol/izon-forward-reference.webp` | `Forward Pipetting.png.webp` | [Izon](https://support.izon.com/pipetting-techniques) |
+| `portable/protocol/izon-reverse-reference.webp` | `Reverse Pipetting.png.webp` | [Izon](https://support.izon.com/pipetting-techniques) |
+| `portable/protocol/ika-forward-actions-1-4.webp` | `Pipetting1.png.webp` | [IKA](https://www.ika.com/en/Knowledge-Center/Knowledge-Base-ckb/Correct-Pipetting-Techniques-for-Different-Sample-Types-ckbb-161.html) |
+| `portable/protocol/ika-forward-actions-5-7.webp` | `pipetting2.png.webp` | [IKA](https://www.ika.com/en/Knowledge-Center/Knowledge-Base-ckb/Correct-Pipetting-Techniques-for-Different-Sample-Types-ckbb-161.html) |
+| `portable/protocol/ika-reverse-actions-1-4.webp` | `Pipetting3.png.webp` | [IKA](https://www.ika.com/en/Knowledge-Center/Knowledge-Base-ckb/Correct-Pipetting-Techniques-for-Different-Sample-Types-ckbb-161.html) |
+| `portable/protocol/ika-reverse-actions-5-7.webp` | `Pipetting4.png.webp` | [IKA](https://www.ika.com/en/Knowledge-Center/Knowledge-Base-ckb/Correct-Pipetting-Techniques-for-Different-Sample-Types-ckbb-161.html) |
+
+IKA picture numbers are separate from the named RheoPipette actions. Forward panel 7 (tip ejection) follows recording stop. Reverse panels 5–7 (excess disposal and tip ejection) follow recording stop; the receiving vessel in panel 5 is treated as waste. The protocol retains the Socorex 2–3 mm immersion depth despite the generic 2–5 mm shown in these illustrations. Izon originals are expandable references; extra pumping is excluded from the recording, and withdrawal-before-release remains explicit.
