@@ -85,9 +85,9 @@ Press the **Qwiic button** to stop recording.
 
 ## 10. Remove the tip
 
-Support the inline adapter and remove the used tip manually, using handling appropriate to the sample. Discard it into an appropriate waste container. **Do not use the pipette's tip-ejector button with this adapter**: it can push the adapter off.
-
-For repeats, keep the tip type, volume, temperature, conditioning, stroke timing and pauses consistent. Flag bubbles, leaks or extra strokes when reviewing the record.
+- Support the inline adapter and remove the used tip manually.
+- Discard the tip into an appropriate waste container.
+- **Do not use the pipette’s tip-ejector button with this adapter.**
 
 <details>
 <summary>Actual tip-placement photographs</summary>
