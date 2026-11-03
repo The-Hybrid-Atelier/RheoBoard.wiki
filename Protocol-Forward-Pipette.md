@@ -1,4 +1,4 @@
-**Forward pipetting** draws liquid into the tip using the first-stop stroke, then dispenses it and uses a second-stop **blow-out** to expel the remainder. It is the usual method for **water and low-viscosity aqueous solutions that flow like water**, including:
+**Forward pipetting** draws liquid into the tip using the first-stop stroke, then dispenses it and uses a second-stop **blow-out** to expel the remainder. It is the usual method for **water-like, low-viscosity aqueous solutions**, including:
 
 - Water
 - Dilute saline
@@ -16,7 +16,7 @@
 - Check for leaks and keep the sensor connection dry.
 - Pre-wet the tip: fill and empty it with the sample **2–3 times before recording**.
 
-**Tip:** Choose the smallest compatible pipette covering the required volume. For quantitative transfers, check [complete-assembly calibration](Calibration-and-measurement).
+**Tip:** Choose the smallest compatible pipette for the volume. For volume accuracy, check [assembly calibration](Calibration-and-measurement).
 
 ## 2. Start recording
 
@@ -62,7 +62,6 @@
 <li>Withdraw vertically without touching the source vessel wall.</li>
 <li>If bubbles enter, stop recording and restart the cycle.</li>
 </ul>
-<p><strong>Tip:</strong> Do not let the plunger spring back.</p>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-aspirate.png" width="560" alt="First stop → rest. Release slowly with the tip submerged"></p></td>
 </tr>
 </table>
@@ -74,10 +73,9 @@
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-dispense.png" width="180" alt="Dispense against the receiving vessel inner wall by pressing to the first stop."></td>
 <td valign="top"><ul>
 <li>Place the tip against the receiving vessel’s <strong>inner wall</strong>, above the liquid.</li>
-<li>Press gently to the <strong>first stop</strong>; let the liquid drain.</li>
+<li>Press gently to the <strong>first stop</strong>; pause to let the liquid drain.</li>
 <li>Hold there without releasing before the next step.</li>
 </ul>
-<p><strong>Tip:</strong> Pause briefly at the first stop before continuing to blow-out.</p>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-dispense.png" width="560" alt="Rest → first stop. Dispense against the receiving wall"></p></td>
 </tr>
 </table>

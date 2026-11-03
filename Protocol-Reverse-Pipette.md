@@ -21,7 +21,7 @@ For **volatile liquids**, confirm compatibility of the pipette, adapter, tubing 
 - Check for leaks and keep the sensor connection dry.
 - Pre-wet the tip: slowly fill and empty it with the sample **before recording**.
 
-**Tip:** Choose the smallest compatible pipette covering the required volume. For quantitative transfers, check [complete-assembly calibration](Calibration-and-measurement).
+**Tip:** Choose the smallest compatible pipette for the volume. For volume accuracy, check [assembly calibration](Calibration-and-measurement).
 
 ## 2. Start recording
 
@@ -37,7 +37,7 @@ For **volatile liquids**, confirm compatibility of the pipette, adapter, tubing 
 <li>Keep the tip outside the liquid.</li>
 <li>Press past the first stop to the <strong>second stop</strong> and hold.</li>
 </ul>
-<p><strong>Tip:</strong> The second stop is beyond the first resistance point; press through to the end of the stroke.</p>
+<p><strong>Tip:</strong> The first stop is the first distinct increase in plunger resistance.</p>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-step-press.png" width="560" alt="Rest → second stop. Tip outside the liquid"></p></td>
 </tr>
 </table>
@@ -63,11 +63,10 @@ For **volatile liquids**, confirm compatibility of the pipette, adapter, tubing 
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-step-aspirate.png" width="180" alt="Release from the second stop to rest while liquid rises inside the submerged tip."></td>
 <td valign="top"><ul>
 <li>Keep the tip submerged and thumb on the plunger; release <strong>slowly to rest</strong>.</li>
-<li>Wait until liquid uptake finishes.</li>
+<li>Wait until liquid uptake finishes; allow extra time for viscous samples.</li>
 <li>Withdraw vertically without touching the source vessel wall.</li>
 <li>Stop recording if bubbles or dripping appear.</li>
 </ul>
-<p><strong>Tip:</strong> Viscous liquids need more time to fill the tip; do not let the plunger spring back.</p>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-step-aspirate.png" width="560" alt="Second stop → rest. Release slowly with the tip submerged"></p></td>
 </tr>
 </table>
@@ -82,7 +81,6 @@ For **volatile liquids**, confirm compatibility of the pipette, adapter, tubing 
 <li>Press slowly to the <strong>first stop only</strong>; let the liquid drain.</li>
 <li><strong>Leave the excess in the tip. Do not blow out.</strong></li>
 </ul>
-<p><strong>Tip:</strong> For viscous samples, allow extra time for liquid to drain while holding the first stop.</p>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-step-dispense.png" width="560" alt="Rest → first stop. Leave the excess in the tip; no blow-out"></p></td>
 </tr>
 </table>
