@@ -8,14 +8,15 @@ Record one **reverse pipetting** cycle with [RheoPipette](RheoPipette).
 
 ## Record one cycle
 
-Start recording in **RheoData**, with the tip outside the liquid and the plunger at rest.
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/ika-reverse-plunger-stops.webp" width="1000" alt="IKA reverse pipetting illustration: rest, second stop, rest, first stop only after dispensing.">
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-sequence.png" width="1000" alt="Reverse plunger sequence: 1 press from rest to second stop; 2 release to rest with tip submerged; 3 press to first stop only at the receiving wall; 4 withdraw while holding at first, then release to rest.">
+*Illustration: [IKA](https://www.ika.com/en/Knowledge-Center/Knowledge-Base-ckb/Correct-Pipetting-Techniques-for-Different-Sample-Types-ckbb-161.html). Conventional pipette; plunger heights are illustrative.*
 
-1. **Press.** With the tip outside the liquid, press to the **second stop**.
-2. **Aspirate.** Hold upright and immerse the tip **2–3 mm**. Release slowly to rest. Wait until uptake finishes, then withdraw vertically.
-3. **Dispense.** Place the tip against the receiving vessel’s inner wall. Press to the **first stop only**. Let liquid flow out; leave the excess in the tip.
-4. **Withdraw.** Hold at the **first stop** while removing the tip. Release slowly once the tip is clear.
+1. **Ready.** Start recording in **RheoData**, with the tip outside the liquid and the plunger at rest.
+2. **Press.** With the tip outside the liquid, press to the **second stop**.
+3. **Aspirate.** Hold upright and immerse the tip **2–3 mm**. Release slowly to rest. Wait until uptake finishes, then withdraw vertically.
+4. **Dispense.** Place the tip against the receiving vessel’s inner wall. Press to the **first stop only**. Let liquid flow out; leave the excess in the tip.
+5. **Withdraw.** Hold at the **first stop** while removing the tip. Release slowly once the tip is clear.
 
 The first stop is the first distinct increase in resistance; pressing farther reaches the second. Keep thumb contact and avoid repeated pumping.
 
