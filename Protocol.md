@@ -2,13 +2,11 @@ Record pressure during a controlled aspiration and dispensing cycle with [RheoPi
 
 The **plunger** is the pipette's mechanical push button. The **Qwiic button** is the separate electronic button used to stop recording.
 
-The photos identify the actual RheoPipette and its components. The motion diagrams explain technique; adapter and electronics are omitted where noted. Plunger travel is exaggerated for clarity. Software views and pressure graphics are conceptual, not screenshots or measured results.
+The labeled device photo shows the actual RheoPipette. The plunger sequences use photographs of an **Eppendorf Research plus** from the manufacturer’s poster; they explain the two-stop action. RheoPipette uses a **Socorex** pipette, so follow its tactile stops rather than copying a photographed height.
 
 ## 1. Prepare the measurement
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/rheopipette.jpg" width="360" alt="Actual RheoPipette: Socorex mechanical plunger at the top, electronics mounted below the handle, and disposable tip at the bottom">
-
-*Actual RheoPipette. The mechanical plunger is at the top. The large round button on the upper mounted board is the separate Qwiic recording button.*
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/rheopipette-controls.png" width="1000" alt="Actual RheoPipette with arrows identifying the top mechanical plunger, separate mounted Qwiic recording button, lower pressure sensor and tubing, and disposable tip">
 
 | ESP32 Thing Plus — controller | Qwiic Button — stop recording | Qwiic MicroPressure — pressure sensor |
 |---|---|---|
@@ -24,9 +22,13 @@ The photos identify the actual RheoPipette and its components. The motion diagra
 
 ## 2. Choose the pipetting method
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/02-method.png" width="1000" alt="Step 2: thumb and plunger close-ups at rest, first stop and second stop; forward dispensing continues from first to second without release, while reverse dispensing ends at first">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/plunger-photo-stops.png" width="1000" alt="Three actual Eppendorf plunger photographs aligned at the same body height: cap raised at rest, lowered to first stop, and lowered farther to second stop. Arrows point to the blue cap in each position.">
 
-**Finding the first stop:** press gently until the resistance increases. This is the end of the normal pipetting stroke, not a guessed halfway position. Pressing farther reaches the second stop. For forward dispensing, move from the first stop to the second **without releasing the plunger between them**.
+*Photographic excerpts from [Eppendorf’s challenging-liquids poster](https://www.eppendorf.com/product-media/doc/en/336668/Liquid-Handling_Poster_Pipette_Multipette_Master-Your-Challenging-Liquids.pdf), © 2017 Eppendorf. Frames reordered and labels/arrows added. Dotted guides are from the original figure; these are model-specific reference positions.*
+
+**Find the stops before entering the sample.** Press gently: the first distinct increase in resistance marks the **first stop**, the end of the normal pipetting stroke. Pause there. Pressing farther through the extra stroke reaches the **second stop**. Release slowly and practice recognizing the two positions. Do not estimate “halfway down” or force the plunger.
+
+The mechanism sets the stroke endpoint; your thumb controls how quickly you get there. A consistent endpoint alone does not make the pressure waveform repeatable.
 
 | Method | Before aspiration | During dispensing | Remaining liquid |
 |---|---|---|---|
@@ -37,15 +39,15 @@ Reverse pipetting draws in more than the selected volume. Ensure the tip has suf
 
 ## 3. Start recording
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/03-start.png" width="1000" alt="Step 3: conceptual RheoData start-recording control and brief pressure baseline, with the pipette tip outside the liquid">
+**RheoData: start recording → confirm recording → hold still for the starting baseline.**
 
-In the RheoData web app, start pressure recording and confirm that recording has begun. Hold the pipette still, with the tip outside the liquid and the plunger at rest, to capture a brief starting baseline.
+Keep the tip outside the liquid and the plunger at rest. Begin the manual cycle only after recording has started.
 
 ## 4. Aspirate
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/04-aspirate.png" width="1000" alt="Step 4: thumb presses the plunger outside the sample, releases it smoothly while the tip is submerged, then lifts the pipette after uptake finishes">
-
-With the tip outside the sample, press and hold the plunger at the stop required for the selected method.
+| Before immersion | While the tip is in the sample | Before withdrawal |
+|---|---|---|
+| **Forward: first stop.** Reverse: **second stop**. Hold the plunger there. | Keep the pipette upright and release slowly to **rest**. | Keep the tip submerged until uptake finishes. |
 
 Hold the pipette upright. Immerse the tip opening just below the sample surface, using the pipette manufacturer's recommended depth and keeping it clear of the vessel bottom.
 
@@ -53,25 +55,25 @@ Release the plunger slowly and smoothly to its resting position. Maintain thumb 
 
 ## 5. Dispense using the selected method
 
+The photo sequences below include preparation and aspiration for context. Continue from the released position reached in step 4.
+
 ### Forward pipetting
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/05-forward.png" width="1000" alt="Step 5 forward: dispense slowly to the first stop against the receiver wall, continue to the second stop for blow-out, and hold the plunger down while withdrawing">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-photo-sequence.png" width="1000" alt="Forward pipetting photographic sequence: first stop before immersion, rest after aspiration, first stop for dispensing, then second stop for blow-out without releasing between the two dispensing strokes.">
 
-Place the tip against the receiving vessel's inner wall. Press smoothly to the first stop and allow liquid to flow out. Without releasing, continue gently to the second stop for the blow-out. Hold the plunger down while withdrawing the tip, then release it after the tip is clear.
+Place the tip against the receiving vessel's inner wall. Press smoothly to the first stop and allow liquid to flow out. **Without releasing**, continue gently to the second stop for the blow-out. Hold the plunger down while withdrawing the tip, then release it after the tip is clear.
 
 ### Reverse pipetting
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/05-reverse.png" width="1000" alt="Step 5 reverse: dispense slowly to the first stop against the receiver wall, hold that stop while withdrawing, and leave excess liquid in the tip without blowing it into the receiver">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-photo-sequence.png" width="1000" alt="Reverse pipetting photographic sequence: second stop before immersion, rest after aspiration, then first stop only for dispensing. Hold at first while withdrawing and retain the excess in the tip.">
 
-Place the tip against the receiving vessel's inner wall. Press smoothly to the first stop and allow liquid to flow out. Hold at that stop while withdrawing the tip. Do not blow out the remaining excess into the receiving vessel. Release the plunger after the tip is clear.
+Place the tip against the receiving vessel's inner wall. Press smoothly to the first stop and allow liquid to flow out. Hold at that stop while withdrawing the tip. **Do not blow out the remaining excess into the receiving vessel.** Release the plunger after the tip is clear.
 
 Avoid repeated pumping as a routine finishing action. It adds extra aspiration and dispensing events to the pressure trace.
 
 ## 6. Finish recording
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/06-finish.png" width="1000" alt="Step 6: allow pressure to settle, press the large electronic Qwiic button, confirm recording is stopped and retained, then discard reverse excess">
-
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/qwiic-button/qwiic-button.jpg" width="220" alt="Qwiic Button reference photo: press the large central button to stop recording">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/recording-button-photo.png" width="1000" alt="Close-up of the actual installed RheoPipette Qwiic board, with an arrow pointing to its large round silver-looking recording-stop button.">
 
 *Press the Qwiic button, not the pipette plunger or the small buttons on the ESP32 Thing Plus.*
 
@@ -81,11 +83,11 @@ For reverse pipetting, discard the remaining excess into an appropriate waste ve
 
 ## 7. Review and repeat
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/07-review.png" width="1000" alt="Step 7: illustrative plunger-travel graph shows two strokes reaching the same first stop in different times; match movement timing and conditions, and flag irregularities">
+| Check the cycle | Match across repeats | Label the record |
+|---|---|---|
+| Bubbles, leaks, interrupted motion, unexpected retained liquid, extra strokes | Tip, volume, temperature, immersion depth, stroke timing and pauses | Forward or reverse; identify forward blow-out; flag irregular cycles |
 
-Note bubbles, leakage, interrupted motion, unexpected retained liquid, or additional plunger strokes. Flag affected recordings for review.
-
-The first stop defines the end of the normal stroke; it does not control thumb speed. For comparisons, keep the method, tip, volume setting, temperature, immersion depth, stroke durations, and pauses consistent. Record forward and reverse cycles as different methods, and identify forward blow-out as a separate phase.
+Compare recordings made with the same method and conditions. Reaching the same stop with a different thumb speed can produce a different pressure trace.
 
 This procedure records pressure; it does not by itself establish delivered-volume accuracy or viscosity. The modified RheoPipette assembly requires its own validation for those measurements.
 
@@ -97,6 +99,10 @@ This procedure records pressure; it does not by itself establish delivered-volum
 - [Eppendorf Application Note 376: ViscoTip — Optimized Performance for Highly Viscous Liquids](https://www.eppendorf.com/product-media/doc/en/340779/Liquid-Handling_Application-Note_376_ViscoTip_ViscoTip-Optimized-Performance-Highly-Viscous-Liquids.pdf): positive-displacement equipment study. Its viscosity limits and accuracy results are not RheoPipette operating limits.
 
 The recording sequence is specific to RheoPipette; the references describe liquid handling.
+
+For further photographic technique examples, see [Addgene’s pipetting protocol](https://www.addgene.org/protocols/pipetting/) and the [University of York’s micropipetting guide](https://chemtl.york.ac.uk/techniques/quantification/micropipettes/micropipetting-technique). This recording protocol uses a single controlled cycle; extra rinsing or pumping is a separate action.
+
+Photo sources and adaptations are documented in the [image catalog](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/README.md). Eppendorf and SparkFun images remain under their respective owners’ terms.
 
 **Previous:** [Portable parts to 3D print](Portable-parts-to-3D-print).
 

@@ -66,3 +66,9 @@ to the product page for authoritative specs.
 - Originals in `BuildYourOwn/RheoBoardOTS/images/` and `BuildYourOwn/RheoBoardOTS/cad/concept/` are left in place.
 - If a part is substituted, replace the photo here and update the Parts to buy page.
 - The sensing setup CAD, using a GL45 bottle and a tube, is in `Sensing Setup/`. This image folder does not include a photo of those printed parts. The GL45 bottle photo is an example of the bottle, not one of those printed parts.
+
+## RheoPipette protocol photographs
+
+- `portable/protocol/rheopipette-controls.png` and `recording-button-photo.png` (with editable SVG counterparts): existing project photograph `portable/rheopipette.jpg`, laid out with labels and arrows. The button detail is a crop of the same photograph; no hardware is synthesized or retouched.
+- `portable/protocol/plunger-photo-stops.png`, `forward-photo-sequence.png`, and `reverse-photo-sequence.png` (with editable SVG counterparts): photographic excerpts from the maintainer-supplied [Eppendorf *Master Your Challenging Liquids* poster](https://www.eppendorf.com/product-media/doc/en/336668/Liquid-Handling_Poster_Pipette_Multipette_Master-Your-Challenging-Liquids.pdf), © 2017 Eppendorf AG, all rights reserved including graphics and images. These manufacturer photographs are not covered by the project's CC BY-SA documentation license. The photographed instrument is an Eppendorf Research plus, not RheoPipette's Socorex.
+- Adaptations: extracted the three existing photographic positions at matching scale; omitted the original overlaid text labels; retained the original dotted position guides; reordered/repeated frames for the stated method and added explanatory labels/arrows. Plunger geometry and positions were not generated or retouched. Technique order follows the linked Socorex and Finnpipette instructions. Photo heights are illustrative model-specific references, not dimensions or calibration marks for RheoPipette.
