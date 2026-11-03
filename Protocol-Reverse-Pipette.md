@@ -21,7 +21,7 @@ For **volatile liquids**, confirm compatibility of the pipette, adapter, tubing 
 - Check for leaks and keep the sensor connection dry.
 - Pre-wet the tip: slowly fill and empty it with the sample **before recording**.
 
-**Tip:** Choose the smallest compatible pipette for the volume. For volume accuracy, check [assembly calibration](Calibration-and-measurement).
+**Tip:** Choose the smallest compatible pipette for the volume.
 
 ## 2. Start recording
 

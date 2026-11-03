@@ -16,7 +16,7 @@
 - Check for leaks and keep the sensor connection dry.
 - Pre-wet the tip: fill and empty it with the sample **2–3 times before recording**.
 
-**Tip:** Choose the smallest compatible pipette for the volume. For volume accuracy, check [assembly calibration](Calibration-and-measurement).
+**Tip:** Choose the smallest compatible pipette for the volume.
 
 ## 2. Start recording
 
