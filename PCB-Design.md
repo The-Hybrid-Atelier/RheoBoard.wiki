@@ -17,11 +17,11 @@ Open `RheoBoard_v1.05.kicad_pro` in KiCad 10. The project uses one schematic she
 
 ## Overview
 
-The v1.05 diagram shows the external ESP32 controller, pressure sensing, Qwiic interfaces, pump and valve drivers, buttons, and power supplies.
+The original system overview shows the ESP32 controller, pressure sensing, Qwiic devices, pumps, valves, and power supplies.
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/custom-pcb-block-diagram-v105.png" width="900" alt="RheoBoard block diagram showing power supplies, controller interface, sensor, pumps, valves, and buttons">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/custom-pcb-block-diagram.png" width="900" alt="Original RheoBoard system overview with ESP32 Thing Plus, pressure sensor, Qwiic devices, pumps, valves, and power supplies">
 
-[Editable diagram (SVG)](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/images/custom-pcb-block-diagram-v105.svg).
+This picture uses the earlier v1 circuit labels. In v1.05, the PCA9685 drives both pumps and valves, the valve rail is nominally 5.4 V, and all three regulators are TPS563203 devices. The schematic below shows the current circuit.
 
 ## Schematic
 
