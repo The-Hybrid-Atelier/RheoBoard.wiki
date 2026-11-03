@@ -1,4 +1,8 @@
-**Forward pipetting** draws liquid into the tip using the first-stop stroke, then dispenses it and uses a second-stop **blow-out** to expel the remainder. It is the usual method for **water and low-viscosity aqueous solutions**, such as dilute saline and buffers that flow like water.
+**Forward pipetting** draws liquid into the tip using the first-stop stroke, then dispenses it and uses a second-stop **blow-out** to expel the remainder. It is the usual method for **water and low-viscosity aqueous solutions that flow like water**, including:
+
+- Water
+- Dilute saline
+- Dilute buffers
 
 Thick liquids such as concentrated glycerol, foaming samples and volatile solvents need a different technique or preparation. See [reverse pipetting](Protocol-Reverse-Pipette).
 
