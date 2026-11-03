@@ -20,7 +20,7 @@ Disconnect USB, battery, and 12 V before wiring, soldering, or changing tubing.
 
 - First check unloaded rails with the controller and loads disconnected, using a current-limited supply.
 - **v1.05:** connect the host at **J9**, not the local powered sensor ports. See [PCB connections and rails](PCB-Design).
-- **Original v1:** follow its [host-power instructions](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/RheoBoardPCB#pcb-connections-and-configuration) to avoid tying regulator outputs together. Do not hot-plug.
+- **Original v1:** follow its host-power instructions listed in References to avoid tying regulator outputs together. Do not hot-plug.
 
 ## Battery
 
@@ -44,10 +44,12 @@ Disconnect USB, battery, and 12 V before wiring, soldering, or changing tubing.
 - Keep tubing, nozzles, and open ports away from your eyes.
 - Keep liquid out of air pumps and the sensor branch.
 - Printed caps, tubes, and adapters are **not pressure-rated**; sensor ratings do not rate the assembly.
-- Give pumps at least as much **rest time as run time**. This is intermittent use, not a PWM limit. See [pump guidance](https://www.adafruit.com/product/4699).
+- Give pumps at least as much **rest time as run time**. This is intermittent use, not a PWM limit.
 
 ## RheoPipette
 
 - Keep liquid in the tip and the sensor connection dry; allow room for reverse-pipetting excess.
 - Support the adapter and remove tips manually. **Do not use the tip ejector.**
 - Follow the [forward](Protocol-Forward-Pipette) or [reverse](Protocol-Reverse-Pipette) protocol for recording and disposal.
+
+[References](Citation-and-Acknowledgements#support-page-references)

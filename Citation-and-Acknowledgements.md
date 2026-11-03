@@ -5,8 +5,8 @@ Hoang Vuong and Cesar Torres describe this routine in [RheoMap: Mapping Inks, Ge
 - [SparkFun Qwiic Button](https://www.sparkfun.com/sparkfun-qwiic-button-red-led.html): product photograph.
 - [University of York, Micropipetting Technique](https://chemtl.york.ac.uk/techniques/quantification/micropipettes/micropipetting-technique): source of the tip-placement photographs.
 - [American Laboratory, Figure 1](https://www.americanlaboratory.com/914-Application-Notes/1133-Increasing-Precision-When-Pipetting-Protein-Samples-Assessing-Reliability-of-the-Reverse-Pipetting-Technique/): source for the adapted plunger-sequence diagrams.
-- [RheoPipette inline-adapter instructions](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoPipette/RheoPipette_CAD/inline_pipette_sensor_prototype.scad): assembly checks, dry sensor branch and manual tip removal.
-- [Socorex Acura instructions, Forward / Fig. 4 and Reverse / Fig. 5](https://www.socorex.com/images/Documents/LAB/Operating%20Instructions/Acura%20manual/Acura_manual_815_825_835_855_Operating_Instructions_EN_DE_FR.pdf): stops, immersion depth, aspiration pause, wall withdrawal and excess disposal.
+- [RheoPipette inline-adapter instructions](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoPipette/RheoPipette_CAD/inline_pipette_sensor_prototype.scad): assembly checks, dry sensor branch, manual tip removal, and complete-assembly volume-calibration notes.
+- [Socorex Acura instructions, Forward / Fig. 4 and Reverse / Fig. 5](https://www.socorex.com/images/Documents/LAB/Operating%20Instructions/Acura%20manual/Acura_manual_815_825_835_855_Operating_Instructions_EN_DE_FR.pdf): stops, immersion depth, aspiration pause, wall withdrawal, excess disposal, and manufacturer calibration instructions.
 - [Finnpipette F1 instructions, Pipetting techniques, p. 7](https://documents.thermofisher.com/TFS-Assets/LCD/manuals/F1%20IFU%201508980-08.pdf): conditioning, controlled plunger movement and retaining excess during reverse pipetting. Socorex instructions determine the immersion depth in these protocols.
 - [IKA technique guide and sample-selection table](https://www.ika.com/en/Knowledge-Center/Knowledge-Base-ckb/Correct-Pipetting-Techniques-for-Different-Sample-Types-ckbb-161.html): water-like solutions, filtered tips for nucleotide samples, wide-bore tips and slow handling for viscous samples, and illustration references.
 - [Eppendorf challenging-liquids poster](https://www.eppendorf.com/product-media/doc/en/336668/Liquid-Handling_Poster_Pipette_Multipette_Master-Your-Challenging-Liquids.pdf): reverse pipetting for viscous liquids, aerosol protection and liquid-specific preparation.
@@ -17,3 +17,12 @@ Hoang Vuong and Cesar Torres describe this routine in [RheoMap: Mapping Inks, Ge
 - [RheoPipette controls](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/rheopipette-controls.png).
 
 **Protocols:** [Forward pipetting](Protocol-Forward-Pipette) · [Reverse pipetting](Protocol-Reverse-Pipette)
+
+## Support page references
+
+Sources for [Safety](Safety), [Calibration and measurement](Calibration-and-measurement), [Assembly tools](Assembly-tools), [Specifications](Specifications), and [FAQ](FAQ).
+
+- [Adafruit ZR370-02PM pump guidance](https://www.adafruit.com/product/4699): voltage, air-only use, and intermittent operation.
+- [SparkFun Qwiic MicroPressure](https://www.sparkfun.com/sparkfun-qwiic-micropressure-sensor.html): absolute-pressure sensing and sensor datasheet.
+- Original-v1 RheoBoardPCB firmware: [host-power connections](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/RheoBoardPCB#pcb-connections-and-configuration) and [controls](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/RheoBoardPCB#controls), including the `PRESSURE` command.
+- [RheoPipette sources above](#rheopipette-protocol-references): inline-adapter fit and calibration notes, Socorex instructions, and pipetting-method references.

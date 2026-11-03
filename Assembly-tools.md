@@ -23,3 +23,5 @@
 - Soldering iron and solder for separately fitted parts: [assembly scope](BOM#v105-assembly-package).
 
 [Safety](Safety) · [Firmware compatibility](Firmware#firmware-compatibility)
+
+[References](Citation-and-Acknowledgements#support-page-references)

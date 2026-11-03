@@ -31,3 +31,5 @@ Repository **version 1**; current PCB revision **v1.05**.
 [Portable parts](Portable-parts-to-buy) · [Print files](Portable-parts-to-3D-print) · [Protocols](Protocol)
 
 Check [firmware compatibility](Firmware#firmware-compatibility) for the exact build; DIY controls and timing do not apply to every version.
+
+[References](Citation-and-Acknowledgements#support-page-references)
