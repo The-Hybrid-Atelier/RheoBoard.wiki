@@ -16,14 +16,18 @@
 
 ## 2. Start recording
 
-With the tip outside the liquid and the plunger at rest, start pressure recording in **RheoData**.
+- Keep the tip outside the liquid and the plunger at rest.
+- Start pressure recording in **RheoData**.
 
 ## 3. Press to the first stop
 
 <table>
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-press.png" width="180" alt="Press the plunger from rest to the first stop with the empty tip outside the liquid."></td>
-<td valign="top"><p>Press to the <strong>first stop</strong> and hold. Keep the tip outside the liquid. Do not press to the second stop for aspiration.</p>
+<td valign="top"><ul>
+<li>Keep the tip outside the liquid.</li>
+<li>Press to the <strong>first stop only</strong> and hold.</li>
+</ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-press.png" width="560" alt="Rest → first stop. Tip outside the liquid"></p></td>
 </tr>
 </table>
@@ -33,7 +37,11 @@ With the tip outside the liquid and the plunger at rest, start pressure recordin
 <table>
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-immerse.png" width="180" alt="Hold the pipette upright with the tip immersed 2–3 mm below the liquid surface."></td>
-<td valign="top"><p>Keep the plunger at the first stop. Hold the pipette <strong>upright</strong> and immerse the tip <strong>2–3 mm</strong> below the surface, clear of the bottom. Wait <strong>2 seconds</strong> before releasing the plunger.</p>
+<td valign="top"><ul>
+<li>Hold the plunger at the <strong>first stop</strong>.</li>
+<li>Keep the pipette upright; immerse the tip <strong>2–3 mm</strong>, clear of the bottom.</li>
+<li>Wait <strong>2 seconds</strong> before releasing.</li>
+</ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-immerse.png" width="560" alt="Hold the first stop. Immerse the tip; do not release yet"></p></td>
 </tr>
 </table>
@@ -43,7 +51,12 @@ With the tip outside the liquid and the plunger at rest, start pressure recordin
 <table>
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-aspirate.png" width="180" alt="Release the plunger upward to rest while liquid rises into the submerged tip."></td>
-<td valign="top"><p>Release the plunger <strong>slowly to rest</strong>, keeping thumb contact and the tip submerged. Let uptake finish, then withdraw vertically without touching the source vessel wall. If bubbles enter, flag the attempt and prepare a fresh cycle.</p>
+<td valign="top"><ul>
+<li>Keep the tip submerged and thumb on the plunger; release <strong>slowly to rest</strong>.</li>
+<li>Wait until liquid uptake finishes.</li>
+<li>Withdraw vertically without touching the source vessel wall.</li>
+<li>If bubbles enter, flag the attempt and start a fresh cycle.</li>
+</ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-aspirate.png" width="560" alt="First stop → rest. Release slowly with the tip submerged"></p></td>
 </tr>
 </table>
@@ -53,7 +66,11 @@ With the tip outside the liquid and the plunger at rest, start pressure recordin
 <table>
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-dispense.png" width="180" alt="Dispense against the receiving vessel inner wall by pressing to the first stop."></td>
-<td valign="top"><p>Place the tip against the receiving vessel’s <strong>inner wall</strong>, above the liquid surface. Press gently to the <strong>first stop</strong> and let the liquid flow out. Keep the plunger there; do not release it between this step and the blow-out.</p>
+<td valign="top"><ul>
+<li>Place the tip against the receiving vessel’s <strong>inner wall</strong>, above the liquid.</li>
+<li>Press gently to the <strong>first stop</strong>; let the liquid drain.</li>
+<li>Hold there without releasing before the next step.</li>
+</ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-dispense.png" width="560" alt="Rest → first stop. Dispense against the receiving wall"></p></td>
 </tr>
 </table>
@@ -63,7 +80,10 @@ With the tip outside the liquid and the plunger at rest, start pressure recordin
 <table>
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-blowout.png" width="180" alt="Continue pressing from the first to the second stop while the tip stays at the vessel wall."></td>
-<td valign="top"><p>With the tip still against the wall, continue pressing to the <strong>second stop</strong> to expel the remaining droplets. Hold the plunger down.</p>
+<td valign="top"><ul>
+<li>Keep the tip against the wall.</li>
+<li>Continue pressing to the <strong>second stop</strong> and hold.</li>
+</ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-blowout.png" width="560" alt="First → second stop. Continue pressing; do not release between stops"></p></td>
 </tr>
 </table>
@@ -73,7 +93,10 @@ With the tip outside the liquid and the plunger at rest, start pressure recordin
 <table>
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-withdraw.png" width="180" alt="With the empty tip clear of the receiving vessel, release the plunger upward to rest."></td>
-<td valign="top"><p>Keep the plunger at the <strong>second stop</strong> while sliding the tip approximately <strong>10–15 mm</strong> along the wall and removing it. Only once the tip is clear, release slowly to rest. Do not pump repeatedly.</p>
+<td valign="top"><ul>
+<li>Hold the <strong>second stop</strong>; slide the tip about <strong>10–15 mm</strong> along the wall and withdraw.</li>
+<li>Once clear, release slowly to rest.</li>
+</ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-withdraw.png" width="560" alt="Second stop → rest. Hold second while withdrawing; release only when clear"></p></td>
 </tr>
 </table>
@@ -83,7 +106,7 @@ With the tip outside the liquid and the plunger at rest, start pressure recordin
 <table>
 <tr>
 <td width="140"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/qwiic-button/qwiic-button.jpg" width="120" alt="Photograph of the SparkFun Qwiic Button board with its large round button."></td>
-<td>Press the <strong>Qwiic button</strong> to stop recording.</td>
+<td><ul><li>Press the <strong>Qwiic button</strong> to stop recording.</li></ul></td>
 </tr>
 </table>
 
