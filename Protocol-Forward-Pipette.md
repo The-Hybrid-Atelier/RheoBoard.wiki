@@ -4,7 +4,7 @@
 - Dilute saline
 - Dilute buffers
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-reference.png" width="400" alt="Forward pipetting plunger sequence, separated from Figure 1, showing ready position and the two stops.">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-recording-sequence.png" width="560" alt="Forward sequence: press to first stop, aspirate to rest, dispense to first stop, blow out to second stop, withdraw and release to rest before stopping recording.">
 
 **Forward plunger sequence:** first stop → rest → first stop, then second stop → rest.
 
