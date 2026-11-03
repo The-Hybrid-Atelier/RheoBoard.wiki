@@ -79,13 +79,7 @@ Avoid repeated pumping as a routine finishing action. It adds extra aspiration a
 
 ## 5. Finish recording
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/recording-button-photo.png" width="1000" alt="Close-up of the actual installed RheoPipette Qwiic board, with an arrow pointing to its large round silver-looking recording-stop button.">
-
-*Press the Qwiic button, not the pipette plunger or the small buttons on the ESP32 Thing Plus.*
-
-Hold the pipette still briefly after the final movement to capture the settling pressure. Press the RheoPipette's **Qwiic button** to stop recording. Confirm in RheoData that recording has stopped and the record is retained.
-
-For reverse pipetting, discard the remaining excess into an appropriate waste vessel **after recording has stopped**.
+Press the **Qwiic button** to stop recording.
 
 ## 6. Review and repeat
 
