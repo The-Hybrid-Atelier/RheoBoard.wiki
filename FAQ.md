@@ -1,43 +1,36 @@
-Choose your hardware on [Build options](Build-options). The DIY panel, original v1 PCB, current v1.05 PCB, and portable pipette do not all use the same firmware or controls.
+## Which build and parts do I need?
 
-## Do I need soldering, CAD, or a custom PCB?
+Start with [Build options](Build-options), then follow its parts and assembly links.
 
-The DIY panel does not require a custom PCB or CAD editing. Solder only if board headers or actuator leads are not fitted. Use a slicer or printing service for the supplied STL files. See [Assembly tools](Assembly-tools).
+## Do I need soldering or CAD?
 
-## Where are the parts and design files?
-
-- **DIY:** [Parts to buy](Parts-to-buy), [Parts to 3D print](Parts-to-3D-print), and [Assembly instructions](Assembly-instructions).
-- **PCB:** [BOM](BOM) and [PCB Design](PCB-Design). The current revision is v1.05, within repository version 1.
-- **Portable:** [Portable parts to buy](Portable-parts-to-buy) and [Portable parts to 3D print](Portable-parts-to-3D-print).
+DIY needs soldering only for missing headers or actuator leads. Supplied STL files need a slicer, not CAD editing. See [Assembly tools](Assembly-tools).
 
 ## Which firmware should I upload?
 
-Use [Firmware compatibility](Firmware#firmware-compatibility). `RheoBoardOTS` defaults to the DIY panel. `RheoBoardPCB` targets the original v1 PCB. Neither is the v1.05 or RheoPipette program.
+Check [Firmware compatibility](Firmware#firmware-compatibility) for your exact board revision.
 
-## What has to be checked before applying power?
+## What should I check before power-on?
 
-For the DIY panel, follow [Steps 02–04](Assembly-instructions#connect-control-boards) and [Step 05](Assembly-instructions#connect-tubing) with power disconnected. Upload and check startup using USB only, then follow [Step 07](Assembly-instructions#first-power-on). Read [Safety](Safety) for adapter fit, power connections, and PCB-specific checks.
+Follow [Safety](Safety) and the DIY [wiring checks](Assembly-instructions#check-wiring-before-power-on), [USB-only startup](Firmware#diy-startup-check), and [first power-on](Assembly-instructions#first-power-on).
 
-## Why does Serial Monitor show a sample count but no REP pressure values?
+## Why are REP pressure values missing from Serial Monitor?
 
-The DIY REP log reports phase markers and the stored sample count. Pressure samples go over BLE as `/rheo/sense/air`; the REP does not print `#S` samples over USB. See [First REP test](Firmware#first-rep-test) and [Software](Software).
+DIY REP samples go over BLE; USB shows phases and sample count. See [First REP test](Firmware#first-rep-test).
 
-## Does a successful REP test mean the sensor is calibrated?
+## Does a successful REP test mean it is calibrated?
 
-No. It checks controller completion and a stored sample count. See [Calibration and measurement](Calibration-and-measurement) for pressure and pipette-volume checks.
+No. See [Calibration and measurement](Calibration-and-measurement).
 
-## Which pipetting protocol should I use?
+## Which pipetting method should I use?
 
-Use [forward pipetting](Protocol-Forward-Pipette) for water-like aqueous liquids, or [reverse pipetting](Protocol-Reverse-Pipette) for viscous or foaming liquids. Follow the selected page's preparation and recording steps.
+[Forward](Protocol-Forward-Pipette) for water-like liquids; [reverse](Protocol-Reverse-Pipette) for viscous or foaming liquids.
 
 ## How do I stop?
 
-- **DIY pumps:** remove the 12 V supply. Double-clicking the Qwiic button latches vacuum; a second double-click releases it. Closing the app is not an independent power stop.
-- **PCB loads:** remove the 12 V supply. Button behavior depends on the board and firmware; software controls do not interrupt the supply.
-- **RheoPipette recording:** press the Qwiic button. In reverse pipetting, keep holding the first stop until recording ends, then discard the excess.
+- **Pumps and valves:** remove 12 V. See [Safety](Safety#power-and-stopping).
+- **RheoPipette recording:** press the Qwiic button. In reverse pipetting, hold the first stop until recording ends.
 
-See [Safety](Safety) for the full power-off instructions.
+## Can I use the pipette's tip ejector?
 
-## Can I use the pipette's tip ejector with the printed adapter?
-
-No. Support the adapter and remove the disposable tip manually, then discard it appropriately. The ejector can push the adapter off.
+No. Support the adapter and remove the tip manually.
