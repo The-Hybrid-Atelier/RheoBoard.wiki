@@ -4,6 +4,12 @@ Thick liquids such as concentrated glycerol, foaming samples and volatile solven
 
 This protocol records **one forward-pipetting pressure cycle with RheoPipette**. A pressure trace alone does not establish delivered-volume accuracy or sample viscosity.
 
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-reverse-stop-reference.jpg" width="400" alt="Plunger-motion overview: forward sequence on top and reverse sequence below, with ready position, first stop and second stop marked.">
+
+**Use the upper sequence for forward pipetting:** first stop → rest → first stop, then second stop → rest.
+
+*Diagram numbers 1–4 describe plunger movements, not the protocol step numbers. [Source: Figure 1, American Laboratory](https://www.americanlaboratory.com/914-Application-Notes/1133-Increasing-Precision-When-Pipetting-Protein-Samples-Assessing-Reliability-of-the-Reverse-Pipetting-Technique/).*
+
 ## 1. Prepare the pipette and sample
 
 - Use an assembled RheoPipette checked for leaks, with a dry sensor connection. Set a volume within the pipette's marked range and fit a clean, compatible tip to the adapter.
