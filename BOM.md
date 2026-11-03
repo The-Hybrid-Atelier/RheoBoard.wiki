@@ -1,11 +1,25 @@
-| Version | File | Use |
+This page covers the current **RheoBoard v1.05 PCB**. For the DIY panel, use [Parts to buy](Parts-to-buy); for RheoPipette, use [Portable parts to buy](Portable-parts-to-buy).
+
+## v1.05 assembly package
+
+Use the [JLCPCB order folder](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/JLCPCB) and its ordering guide. Upload these three matching files together:
+
+| Item | File | Use |
 |---|---|---|
-| v0.05 | [RheoBoard_Altium_Reimport.kicad_pro](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v0.05-altium/RheoBoard_Altium_Reimport.kicad_pro) | KiCad import of Altium. Old version. |
-| v1 | [BOM_RheoboardV1_JLCSMT.xlsx](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1/BOM/BOM_RheoboardV1_JLCSMT.xlsx) | Earlier native KiCad design. |
-| v1.05 | [BOM_RheoBoard_v1.05.xlsx](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/BOM/BOM_RheoBoard_v1.05.xlsx) | Current prototype revision. |
+| Fabrication ZIP | [RheoBoard_v1.05_fabrication.zip](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/JLCPCB/RheoBoard_v1.05_fabrication.zip) | PCB fabrication upload |
+| Assembly BOM | [BOM_RheoBoard_v1.05_no_pumps.csv](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/JLCPCB/BOM_RheoBoard_v1.05_no_pumps.csv) | 142 component positions; pumps excluded |
+| Placement file (CPL) | [CPL_RheoBoard_v1.05_no_pumps.csv](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/JLCPCB/CPL_RheoBoard_v1.05_no_pumps.csv) | Matching positions and rotations for those 142 parts |
 
-## Submitted v1 placement
+The assembly BOM includes **142 positions per board**: 137 surface-mount parts and five through-hole connectors (`J2`, `J3`, `J19`, `U9`, `U10`). It contains 51 BOM groups and 46 distinct LCSC part codes. `U9` and `U10` are the valve connectors, not the external valves.
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/pcb-v1-corrected-placement.png" width="480" alt="JLCPCB corrected top placement for Rheoboard V1">
+The two pumps (`U8`, `U11`) are excluded from the assembly package. Pumps, the external ESP32 controller, power supplies, valves, cables, and tubing are separate purchases. Review current part availability and placements before ordering; follow the order folder's component-handling instructions.
+
+## Full component reference
+
+The [full BOM workbook](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/BOM/BOM_RheoBoard_v1.05.xlsx) contains the component reference and substitution requirements. Use it when sourcing parts; use the matching assembly CSV files above for the complete no-pump order.
+
+The older SMT-only BOM and CPL outside the JLCPCB order folder omit the five through-hole connectors. Do not mix those exports with the 142-position package.
+
+[Earlier revisions](Versions).
 
 **Next:** [PCB Design](PCB-Design).

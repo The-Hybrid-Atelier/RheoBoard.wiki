@@ -1,4 +1,4 @@
-The current custom PCB revision is v1.05, within repository version 1: a prototype, 1.6 mm thick, with two copper layers. The board carries the power supply, two pumps, two valves, an MPRLS pressure sensor, and Qwiic connectors. The ESP32 Thing Plus is the master controller, and it connects over Qwiic.
+The current custom PCB revision is v1.05, within repository version 1: a prototype, 1.6 mm thick, with two copper layers. The board carries power regulation, drivers for two pumps and two external valves, an MPRLS pressure sensor, and Qwiic connectors. The ESP32 Thing Plus is the master controller, and it connects over Qwiic.
 
 ## v1.05 files and libraries
 
@@ -17,11 +17,9 @@ Open `RheoBoard_v1.05.kicad_pro` in KiCad 10. The project uses one schematic she
 
 ## Overview
 
-The diagrams show the ESP32 controller, pressure sensing, Qwiic devices, pumps, valves, and power supplies.
+The v1.05 diagram shows the external ESP32 controller, pressure sensing, Qwiic interfaces, pump and valve drivers, buttons, and power supplies.
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/custom-pcb-block-diagram.png" width="576" alt="RheoBoard system overview with the ESP32 Thing Plus, pressure sensor, Qwiic devices, pumps, and valves">
-
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/custom-pcb-block-diagram-v105.png" width="576" alt="RheoBoard block diagram showing power supplies, controller interface, sensor, pumps, valves, and buttons">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/custom-pcb-block-diagram-v105.png" width="900" alt="RheoBoard block diagram showing power supplies, controller interface, sensor, pumps, valves, and buttons">
 
 [Editable diagram (SVG)](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/images/custom-pcb-block-diagram-v105.svg).
 
@@ -119,6 +117,7 @@ The v1.05 board does not include a J18 service header.
 | Board outline | 109 × 126.4 mm |
 | Board stackup | 1.6 mm thick, copper on F.Cu and B.Cu |
 | v1.05 fabrication files | [Manufacturing](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing) |
+| Complete assembly order package | [JLCPCB order folder](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/JLCPCB): matching fabrication ZIP and 142-position BOM/CPL; pumps excluded |
 
 After a v1.05 design change, refresh its manufacturing files from `RheoBoard_v1.05.kicad_pcb` after review, and retain the verified JLCPCB placement-rotation corrections when updating the CPL.
 
