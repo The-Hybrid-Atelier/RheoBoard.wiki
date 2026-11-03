@@ -1,8 +1,6 @@
 **Forward pipetting** draws liquid into the tip using the first-stop stroke, then dispenses it and uses a second-stop **blow-out** to expel the remainder. It is the usual method for **water and low-viscosity aqueous solutions**, such as dilute saline and buffers that flow like water. [IKA's technique guide](https://www.ika.com/en/Knowledge-Center/Knowledge-Base-ckb/Correct-Pipetting-Techniques-for-Different-Sample-Types-ckbb-161.html) describes this use.
 
-Thick liquids such as concentrated glycerol, foaming samples and volatile solvents need a different technique or preparation; this water-like-liquid procedure is not universal. See [reverse pipetting](Protocol-Reverse-Pipette) and the [challenging-liquids guide](https://www.eppendorf.com/product-media/doc/en/336668/Liquid-Handling_Poster_Pipette_Multipette_Master-Your-Challenging-Liquids.pdf).
-
-This protocol records **one forward-pipetting pressure cycle with RheoPipette**. A pressure trace alone does not establish delivered-volume accuracy or sample viscosity.
+Thick liquids such as concentrated glycerol, foaming samples and volatile solvents need a different technique or preparation. See [reverse pipetting](Protocol-Reverse-Pipette) and the [challenging-liquids guide](https://www.eppendorf.com/product-media/doc/en/336668/Liquid-Handling_Poster_Pipette_Multipette_Master-Your-Challenging-Liquids.pdf).
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-reference.png" width="400" alt="Forward pipetting plunger sequence, separated from Figure 1, showing ready position and the two stops.">
 

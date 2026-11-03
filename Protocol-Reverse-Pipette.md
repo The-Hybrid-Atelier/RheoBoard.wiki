@@ -1,8 +1,8 @@
 **Reverse pipetting** draws extra liquid into the tip, dispenses using only the first-stop stroke, and deliberately leaves some liquid behind. It is useful for **viscous liquids**, such as glycerol solutions and oils, and **liquids that foam easily**. Retaining the excess avoids blowing air into the receiving sample. See the [Finnpipette instructions](https://documents.thermofisher.com/TFS-Assets/LCD/manuals/F1%20IFU%201508980-08.pdf) and [Eppendorf liquid-handling guide](https://www.eppendorf.com/product-media/doc/en/336668/Liquid-Handling_Poster_Pipette_Multipette_Master-Your-Challenging-Liquids.pdf).
 
-Use samples compatible with the tip and setup. Very viscous liquids may need positive-displacement equipment; volatile liquids need their own preparation. These recommendations do not establish a viscosity limit for RheoPipette. For water-like liquids, see [forward pipetting](Protocol-Forward-Pipette).
+Use samples compatible with the tip and setup. Very viscous liquids may need positive-displacement equipment; volatile liquids need their own preparation. For water-like liquids, see [forward pipetting](Protocol-Forward-Pipette).
 
-This protocol records **one reverse-pipetting pressure cycle with RheoPipette**. A pressure trace alone does not establish delivered-volume accuracy or sample viscosity. **The excess is discarded only after recording stops.**
+**Discard the excess only after recording stops.**
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-reference.png" width="400" alt="Reverse pipetting plunger sequence, separated from Figure 1, showing ready position and the two stops.">
 
