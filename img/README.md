@@ -11,7 +11,7 @@ to the product page for authoritative specs.
 
 | File | Part | Source |
 |---|---|---|
-| `esp32-thing-plus/esp32-thing-plus.jpg` | SparkFun ESP32 Thing Plus (micro-USB), WRL-15663 | Copied from `BuildYourOwn/RheoBoardOTS/images/esp32-thing-plus.jpg`. [SparkFun product page](https://www.sparkfun.com/sparkfun-esp32-thing-plus.html) |
+| `esp32-thing-plus/esp32-thing-plus.jpg` | SparkFun ESP32 Thing Plus (micro-USB), WRL-15663 | Copied from `BuildYourOwn/RheoBoardOTS/images/esp32-thing-plus.jpg`. [SparkFun product page](https://www.sparkfun.com/sparkfun-thing-plus-esp32-wroom-micro-b.html) |
 | `qwiic-micropressure/qwiic-micropressure.jpg` | SparkFun Qwiic MicroPressure Sensor, SEN-16476 | Copied from `BuildYourOwn/RheoBoardOTS/images/qwiic-micropressure.jpg`. [SparkFun product page](https://www.sparkfun.com/sparkfun-qwiic-micropressure-sensor.html) |
 | `qwiic-button/qwiic-button.jpg` | SparkFun Qwiic Button, red, BOB-15932 | Copied from `BuildYourOwn/RheoBoardOTS/images/qwiic-button.jpg`. [SparkFun product page](https://www.sparkfun.com/sparkfun-qwiic-button-red-led.html) |
 | `air-pump-4699/air-pump-4699.jpg` | Adafruit 4699 — Air Pump and Vacuum DC Motor (ZR370-02PM) | Copied from `BuildYourOwn/RheoBoardOTS/images/adafruit-4699-air-pump.jpg`. [Adafruit product page](https://www.adafruit.com/product/4699) |
