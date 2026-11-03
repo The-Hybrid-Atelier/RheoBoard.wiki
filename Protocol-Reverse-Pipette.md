@@ -3,6 +3,11 @@
 - Glycerol solutions
 - Oils
 - Foaming protein or serum solutions
+- Foaming detergent solutions
+
+Leaving excess in the tip avoids blowing air into the receiving sample and helps reduce foaming.
+
+For **volatile liquids**, confirm compatibility of the pipette, adapter, tubing and sensor, and follow liquid-specific pre-wetting and timing guidance.
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-recording-sequence.png" width="560" alt="Reverse sequence: press to second stop, aspirate to rest, dispense to first stop and hold; after recording stops, expel excess to second stop and release once clear.">
 
@@ -15,6 +20,8 @@
 - Leave room in the tip for the **extra aspirated liquid**; keep liquid out of the adapter.
 - Check for leaks and keep the sensor connection dry.
 - Pre-wet the tip: slowly fill and empty it with the sample **before recording**.
+
+**Tip:** Choose the smallest compatible pipette covering the required volume. For quantitative transfers, check [complete-assembly calibration](Calibration-and-measurement).
 
 ## 2. Start recording
 
@@ -30,6 +37,7 @@
 <li>Keep the tip outside the liquid.</li>
 <li>Press past the first stop to the <strong>second stop</strong> and hold.</li>
 </ul>
+<p><strong>Tip:</strong> The second stop is beyond the first resistance point; press through to the end of the stroke.</p>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-step-press.png" width="560" alt="Rest → second stop. Tip outside the liquid"></p></td>
 </tr>
 </table>
@@ -59,6 +67,7 @@
 <li>Withdraw vertically without touching the source vessel wall.</li>
 <li>Stop recording if bubbles or dripping appear.</li>
 </ul>
+<p><strong>Tip:</strong> Viscous liquids need more time to fill the tip; do not let the plunger spring back.</p>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-step-aspirate.png" width="560" alt="Second stop → rest. Release slowly with the tip submerged"></p></td>
 </tr>
 </table>
@@ -73,6 +82,7 @@
 <li>Press slowly to the <strong>first stop only</strong>; let the liquid drain.</li>
 <li><strong>Leave the excess in the tip. Do not blow out.</strong></li>
 </ul>
+<p><strong>Tip:</strong> For viscous samples, allow extra time for liquid to drain while holding the first stop.</p>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-step-dispense.png" width="560" alt="Rest → first stop. Leave the excess in the tip; no blow-out"></p></td>
 </tr>
 </table>

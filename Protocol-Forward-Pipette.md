@@ -16,6 +16,8 @@
 - Check for leaks and keep the sensor connection dry.
 - Pre-wet the tip: fill and empty it with the sample **2–3 times before recording**.
 
+**Tip:** Choose the smallest compatible pipette covering the required volume. For quantitative transfers, check [complete-assembly calibration](Calibration-and-measurement).
+
 ## 2. Start recording
 
 - Keep the tip outside the liquid and the plunger at rest.
@@ -30,6 +32,7 @@
 <li>Keep the tip outside the liquid.</li>
 <li>Press to the <strong>first stop only</strong> and hold.</li>
 </ul>
+<p><strong>Tip:</strong> The first stop is the first distinct increase in plunger resistance.</p>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-press.png" width="560" alt="Rest → first stop. Tip outside the liquid"></p></td>
 </tr>
 </table>
@@ -59,6 +62,7 @@
 <li>Withdraw vertically without touching the source vessel wall.</li>
 <li>If bubbles enter, stop recording and restart the cycle.</li>
 </ul>
+<p><strong>Tip:</strong> Do not let the plunger spring back.</p>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-aspirate.png" width="560" alt="First stop → rest. Release slowly with the tip submerged"></p></td>
 </tr>
 </table>
@@ -73,6 +77,7 @@
 <li>Press gently to the <strong>first stop</strong>; let the liquid drain.</li>
 <li>Hold there without releasing before the next step.</li>
 </ul>
+<p><strong>Tip:</strong> Pause briefly at the first stop before continuing to blow-out.</p>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-dispense.png" width="560" alt="Rest → first stop. Dispense against the receiving wall"></p></td>
 </tr>
 </table>

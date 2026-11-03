@@ -16,9 +16,9 @@ Pressure recording: [Protocol Forward Pipette](Protocol-Forward-Pipette) or [Pro
 |---|---|---|
 | Water-like solutions: water, dilute saline and buffers | Forward | Pre-wet the tip 2–3 times. |
 | Viscous solutions: glycerol and oils | Reverse | Use a compatible wide-bore tip; aspirate and dispense slowly. |
-| Foaming solutions: protein or serum samples | Reverse | Leave excess in the tip; do not blow out into the receiving sample. |
+| Foaming solutions: protein, serum or detergent samples | Reverse | Leave excess in the tip; do not blow out into the receiving sample. |
 | Water-like nucleotide solutions | Forward | Use a compatible filtered tip. |
-| Volatile compounds | Liquid-specific procedure | Follow the manufacturer's pre-wetting and timing guidance. |
+| Volatile compounds | Reverse with liquid-specific preparation | Confirm chemical compatibility of the pipette, adapter, tubing and sensor; follow the manufacturer's pre-wetting and timing guidance. |
 | Acids and bases | Chemical-specific procedure | Use a chemically compatible pipette, adapter, tubing and sensor. |
 | Radioactive compounds | Radiation-safety procedure | Use approved equipment and contamination controls. |
 
