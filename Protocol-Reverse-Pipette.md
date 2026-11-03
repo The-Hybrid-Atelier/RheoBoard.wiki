@@ -4,7 +4,7 @@
 - Oils
 - Foaming solutions
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-reference.png" width="400" alt="Reverse pipetting plunger sequence, separated from Figure 1, showing ready position and the two stops.">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-recording-sequence.png" width="560" alt="Reverse sequence: press to second stop, aspirate to rest, dispense to first stop and hold; after recording stops, expel excess to second stop and release once clear.">
 
 **Reverse plunger sequence:** second stop → rest → first stop. Hold until recording stops, then discard the excess into waste and return to rest.
 
@@ -56,7 +56,7 @@
 <li>Keep the tip submerged and thumb on the plunger; release <strong>slowly to rest</strong>.</li>
 <li>Wait until liquid uptake finishes.</li>
 <li>Withdraw vertically without touching the source vessel wall.</li>
-<li>Stop and flag the cycle if bubbles or dripping appear.</li>
+<li>Stop recording if bubbles or dripping appear.</li>
 </ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-step-aspirate.png" width="560" alt="Second stop → rest. Release slowly with the tip submerged"></p></td>
 </tr>

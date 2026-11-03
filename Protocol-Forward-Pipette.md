@@ -55,7 +55,7 @@
 <li>Keep the tip submerged and thumb on the plunger; release <strong>slowly to rest</strong>.</li>
 <li>Wait until liquid uptake finishes.</li>
 <li>Withdraw vertically without touching the source vessel wall.</li>
-<li>If bubbles enter, flag the attempt and start a fresh cycle.</li>
+<li>If bubbles enter, stop recording and restart the cycle.</li>
 </ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-aspirate.png" width="560" alt="First stop → rest. Release slowly with the tip submerged"></p></td>
 </tr>
