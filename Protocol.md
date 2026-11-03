@@ -2,11 +2,19 @@ Record pressure during a controlled aspiration and dispensing cycle with [RheoPi
 
 The **plunger** is the pipette's mechanical push button. The **Qwiic button** is the separate electronic button used to stop recording.
 
-The diagrams below are instructional illustrations. Device geometry is simplified; software views and pressure graphics are conceptual, not screenshots or measured results.
+The photos identify the actual RheoPipette and its components. The motion diagrams explain technique; adapter and electronics are omitted where noted. Plunger travel is exaggerated for clarity. Software views and pressure graphics are conceptual, not screenshots or measured results.
 
 ## 1. Prepare the measurement
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/01-prepare.png" width="1000" alt="Step 1: simplified RheoPipette identifying the plunger, volume setting, Qwiic button, sensor connection and disposable tip, beside a list of measurement conditions">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/rheopipette.jpg" width="360" alt="Actual RheoPipette: Socorex mechanical plunger at the top, electronics mounted below the handle, and disposable tip at the bottom">
+
+*Actual RheoPipette. The mechanical plunger is at the top. The large round button on the upper mounted board is the separate Qwiic recording button.*
+
+| ESP32 Thing Plus — controller | Qwiic Button — stop recording | Qwiic MicroPressure — pressure sensor |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/esp32-thing-plus/esp32-thing-plus.jpg" width="230" alt="SparkFun ESP32 Thing Plus reference product photo, with metal ESP32 module and micro-USB connector"> | <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/qwiic-button/qwiic-button.jpg" width="230" alt="SparkFun Qwiic Button reference product photo, showing its large central press button"> | <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/qwiic-micropressure/qwiic-micropressure.jpg" width="230" alt="SparkFun Qwiic MicroPressure reference product photo, showing its metal pressure port"> |
+
+*Component reference photos. Button appearance differs from the installed unit pictured above. The sensor's metal port is not a push button. Photo sources are listed in the [image catalog](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/README.md).*
 
 - Fit a clean, compatible tip securely. Check the adapter and sensor connections. Keep sample liquid out of the sensor connection.
 - Select a volume within the pipette's operating range.
@@ -16,7 +24,9 @@ The diagrams below are instructional illustrations. Device geometry is simplifie
 
 ## 2. Choose the pipetting method
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/02-method.png" width="1000" alt="Step 2: forward pipetting starts at the first plunger stop; reverse pipetting starts at the second stop and leaves excess liquid after delivery">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/02-method.png" width="1000" alt="Step 2: thumb and plunger close-ups at rest, first stop and second stop; forward dispensing continues from first to second without release, while reverse dispensing ends at first">
+
+**Finding the first stop:** press gently until the resistance increases. This is the end of the normal pipetting stroke, not a guessed halfway position. Pressing farther reaches the second stop. For forward dispensing, move from the first stop to the second **without releasing the plunger between them**.
 
 | Method | Before aspiration | During dispensing | Remaining liquid |
 |---|---|---|---|
@@ -33,7 +43,7 @@ In the RheoData web app, start pressure recording and confirm that recording has
 
 ## 4. Aspirate
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/04-aspirate.png" width="1000" alt="Step 4: press and hold the selected stop before immersion, immerse the tip upright just below the surface, then release slowly to draw liquid up; pause before withdrawing">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/04-aspirate.png" width="1000" alt="Step 4: thumb presses the plunger outside the sample, releases it smoothly while the tip is submerged, then lifts the pipette after uptake finishes">
 
 With the tip outside the sample, press and hold the plunger at the stop required for the selected method.
 
@@ -59,7 +69,11 @@ Avoid repeated pumping as a routine finishing action. It adds extra aspiration a
 
 ## 6. Finish recording
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/06-finish.png" width="1000" alt="Step 6: press the separate Qwiic button, confirm recording has stopped and the record is retained, then discard reverse-pipetting excess after recording">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/06-finish.png" width="1000" alt="Step 6: allow pressure to settle, press the large electronic Qwiic button, confirm recording is stopped and retained, then discard reverse excess">
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/qwiic-button/qwiic-button.jpg" width="220" alt="Qwiic Button reference photo: press the large central button to stop recording">
+
+*Press the Qwiic button, not the pipette plunger or the small buttons on the ESP32 Thing Plus.*
 
 Hold the pipette still briefly after the final movement to capture the settling pressure. Press the RheoPipette's **Qwiic button** to stop recording. Confirm in RheoData that recording has stopped and the record is retained.
 
@@ -67,11 +81,11 @@ For reverse pipetting, discard the remaining excess into an appropriate waste ve
 
 ## 7. Review and repeat
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/07-review.png" width="1000" alt="Step 7: identify baseline, aspiration, dispensing, forward-only blow-out and settling phases; match conditions and flag bubbles, leakage, interrupted motion or extra strokes">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/07-review.png" width="1000" alt="Step 7: illustrative plunger-travel graph shows two strokes reaching the same first stop in different times; match movement timing and conditions, and flag irregularities">
 
 Note bubbles, leakage, interrupted motion, unexpected retained liquid, or additional plunger strokes. Flag affected recordings for review.
 
-For comparisons, keep the method, tip, volume setting, temperature, immersion depth, stroke durations, and pauses consistent. Record forward and reverse cycles as different methods, and identify forward blow-out as a separate phase.
+The first stop defines the end of the normal stroke; it does not control thumb speed. For comparisons, keep the method, tip, volume setting, temperature, immersion depth, stroke durations, and pauses consistent. Record forward and reverse cycles as different methods, and identify forward blow-out as a separate phase.
 
 This procedure records pressure; it does not by itself establish delivered-volume accuracy or viscosity. The modified RheoPipette assembly requires its own validation for those measurements.
 
