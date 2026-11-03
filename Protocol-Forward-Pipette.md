@@ -1,6 +1,6 @@
-**Forward pipetting** draws liquid into the tip using the first-stop stroke, then dispenses it and uses a second-stop **blow-out** to expel the remainder. It is the usual method for **water and low-viscosity aqueous solutions**, such as dilute saline and buffers that flow like water. [IKA's technique guide](https://www.ika.com/en/Knowledge-Center/Knowledge-Base-ckb/Correct-Pipetting-Techniques-for-Different-Sample-Types-ckbb-161.html) describes this use.
+**Forward pipetting** draws liquid into the tip using the first-stop stroke, then dispenses it and uses a second-stop **blow-out** to expel the remainder. It is the usual method for **water and low-viscosity aqueous solutions**, such as dilute saline and buffers that flow like water.
 
-Thick liquids such as concentrated glycerol, foaming samples and volatile solvents need a different technique or preparation. See [reverse pipetting](Protocol-Reverse-Pipette) and the [challenging-liquids guide](https://www.eppendorf.com/product-media/doc/en/336668/Liquid-Handling_Poster_Pipette_Multipette_Master-Your-Challenging-Liquids.pdf).
+Thick liquids such as concentrated glycerol, foaming samples and volatile solvents need a different technique or preparation. See [reverse pipetting](Protocol-Reverse-Pipette).
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-reference.png" width="400" alt="Forward pipetting plunger sequence, separated from Figure 1, showing ready position and the two stops.">
 
@@ -93,12 +93,13 @@ For repeats, keep the tip type, volume, temperature, stroke timing and pauses co
 |---|---|
 | <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/york-aspiration-detail.jpg" width="220" alt="Actual photograph of a conventional pipette tip submerged in liquid."> | <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/york-dispense-wall.jpg" width="220" alt="Actual photograph of a pipette tip touching the receiving vessel inner wall."> |
 
-Photos: [University of York](https://chemtl.york.ac.uk/techniques/quantification/micropipettes/micropipetting-technique). These show placement, not the Socorex immersion depth; follow step 4.
+These photos show placement, not the Socorex immersion depth; follow step 4.
 
 </details>
 
-## References and pictures
+## References
 
+- [University of York, Micropipetting Technique](https://chemtl.york.ac.uk/techniques/quantification/micropipettes/micropipetting-technique): source of the tip-placement photographs.
 - [American Laboratory, Figure 1](https://www.americanlaboratory.com/914-Application-Notes/1133-Increasing-Precision-When-Pipetting-Protein-Samples-Assessing-Reliability-of-the-Reverse-Pipetting-Technique/): source for the adapted plunger-sequence diagrams.
 - [RheoPipette inline-adapter instructions](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoPipette/RheoPipette_CAD/inline_pipette_sensor_prototype.scad): assembly checks, dry sensor branch and manual tip removal.
 - [Socorex Acura instructions, Forward pipetting / Fig. 4](https://www.socorex.com/images/Documents/LAB/Operating%20Instructions/Acura%20manual/Acura_manual_815_825_835_855_Operating_Instructions_EN_DE_FR.pdf): stops, immersion depth, aspiration pause and wall withdrawal.
