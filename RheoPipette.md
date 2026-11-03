@@ -2,7 +2,7 @@
 
 - Socorex pipette, inline adapter, Qwiic boards, and disposable tip.
 - Upload firmware to the ESP32 Thing Plus over USB.
-- For portable power, connect the [SparkFun 1500 mAh battery (PRT-26059)](https://www.sparkfun.com/lithium-ion-battery-1500mah-iec62133-certified.html) to JST and disconnect USB: **3.7 V nominal, 4.2 V maximum**.
+- For portable power, connect the SparkFun 1500 mAh battery (PRT-26059) to JST and disconnect USB: **3.7 V nominal, 4.2 V maximum**.
 
 Print files: [Portable parts to 3D print](Portable-parts-to-3D-print).
 
