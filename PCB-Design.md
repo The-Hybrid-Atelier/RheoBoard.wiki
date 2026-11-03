@@ -1,5 +1,17 @@
 The current custom PCB revision is v1.05, within repository version 1: a prototype, 1.6 mm thick, with two copper layers. The board carries the power supply, two pumps, two valves, an MPRLS pressure sensor, and Qwiic connectors. The ESP32 Thing Plus is the master controller, and it connects over Qwiic.
 
+## v1.05 board visuals
+
+These views are generated from the current v1.05 KiCad board and its 3D models. The top view shows the component layout; the angled view shows the board with pump models U8/U11. The ESP32 Thing Plus and external valves are not pictured. Pumps are excluded from the 142-position assembly order package and are ordered separately.
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-board-overview.png" width="900" alt="RheoBoard v1.05 top view: 109 by 126.4 mm, two copper layers, 1.6 mm thickness and regulated 12 V input">
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-board-perspective.png" width="1000" alt="Angled KiCad render of RheoBoard v1.05 with pump models, PCA9685 control, MPRLS pressure sensing and Qwiic host interface">
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-copper-routing.png" width="1000" alt="RheoBoard v1.05 front copper in red and back copper in blue, shown separately from the top with copper fills, traces, pads and drill openings">
+
+The copper views use the same top-facing orientation; the back layer is not mirrored. These are design renders, not photographs of an assembled board. Rail values are nominal schematic values.
+
 ## Which project to open
 
 Open these in KiCad 10.
