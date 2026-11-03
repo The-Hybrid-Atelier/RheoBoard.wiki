@@ -1,1 +1,18 @@
 Hoang Vuong and Cesar Torres describe this routine in [RheoMap: Mapping Inks, Gels, Pastes, and Slurries within a Rheological Embedding Space using Retraction-Extrusion Pressure Sensor Vectors](https://doi.org/10.1145/3706598.3713835) (CHI 2025, Yokohama). In that work, each pulse is kept as a sensor vector so materials can be compared, watched as they change, and told apart by concentration. RheoBoard is open hardware for running the pulse and streaming the pressure trace.
+
+## RheoPipette protocol references
+
+- [SparkFun Qwiic Button](https://www.sparkfun.com/sparkfun-qwiic-button-red-led.html): product photograph.
+- [University of York, Micropipetting Technique](https://chemtl.york.ac.uk/techniques/quantification/micropipettes/micropipetting-technique): source of the tip-placement photographs.
+- [American Laboratory, Figure 1](https://www.americanlaboratory.com/914-Application-Notes/1133-Increasing-Precision-When-Pipetting-Protein-Samples-Assessing-Reliability-of-the-Reverse-Pipetting-Technique/): source for the adapted plunger-sequence diagrams.
+- [RheoPipette inline-adapter instructions](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoPipette/RheoPipette_CAD/inline_pipette_sensor_prototype.scad): assembly checks, dry sensor branch and manual tip removal.
+- [Socorex Acura instructions, Forward / Fig. 4 and Reverse / Fig. 5](https://www.socorex.com/images/Documents/LAB/Operating%20Instructions/Acura%20manual/Acura_manual_815_825_835_855_Operating_Instructions_EN_DE_FR.pdf): stops, immersion depth, aspiration pause, wall withdrawal and excess disposal.
+- [Finnpipette F1 instructions, Pipetting techniques, p. 7](https://documents.thermofisher.com/TFS-Assets/LCD/manuals/F1%20IFU%201508980-08.pdf): conditioning, controlled plunger movement and retaining excess during reverse pipetting. Socorex instructions determine the immersion depth in these protocols.
+- [IKA technique guide](https://www.ika.com/en/Knowledge-Center/Knowledge-Base-ckb/Correct-Pipetting-Techniques-for-Different-Sample-Types-ckbb-161.html) and [Eppendorf challenging-liquids poster](https://www.eppendorf.com/product-media/doc/en/336668/Liquid-Handling_Poster_Pipette_Multipette_Master-Your-Challenging-Liquids.pdf): method selection and illustration references.
+- [Image sources and adaptations](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/README.md).
+
+- [Forward plunger-stop overview](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/ika-forward-plunger-stops.webp) and [reverse plunger-stop overview](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/ika-reverse-plunger-stops.webp).
+- [Original Izon illustration](https://support.izon.com/pipetting-techniques).
+- [RheoPipette controls](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/rheopipette-controls.png).
+
+**Protocols:** [Forward pipetting](Protocol-Forward-Pipette) · [Reverse pipetting](Protocol-Reverse-Pipette)
