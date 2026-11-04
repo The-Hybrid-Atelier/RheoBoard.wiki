@@ -27,7 +27,7 @@
    - Angle the tip against the receiving wall, above the liquid.
    - Press gently to the **first stop**.
    - Wait for liquid to drain at the first stop.
-   - Continue to the **second stop** without releasing between stops.
+   - Press slowly to the **second stop** without releasing between stops.
 3. **Withdrawal**
    - Hold the **second stop**.
    - Slide the tip **10–15 mm** along the wall.
@@ -72,7 +72,7 @@ Each pass uses these five actions:
 4. Withdraw the tip.
 5. Release slowly to rest once clear.
 
-Further passes are optional, only while droplets come out. If none come out or only a film remains, clearing is finished.
+Repeats are optional RheoPipette cleanup, not manufacturer-prescribed. They end when no droplets come out or only a film remains.
 
 ## Remove the tip
 
