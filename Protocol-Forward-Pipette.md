@@ -18,9 +18,9 @@ Use **forward pipetting** for **water-like aqueous liquids**, including:
 
 ## 2. Start recording
 
-- With the tip outside the liquid and plunger at rest, click **Sense** in **RheoData** to start recording.
+- With the tip outside the liquid and plunger at rest, click **Sense** in **RheoData**.
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/rheodata-sense-start-recording.png" width="560" alt="RheoData sidebar: the green Sense button below Connect is outlined in orange, with a Click Sense arrow pointing to it to start recording.">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/rheodata-sense-start-recording.png" width="560" alt="Orange outline and arrow highlight the green Sense button below Connect in RheoData.">
 
 ## 3. Press to the first stop
 

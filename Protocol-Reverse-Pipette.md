@@ -13,7 +13,7 @@ For **volatile or low-surface-tension liquids**, check pipette, adapter, tubing 
 
 - Fit a clean, compatible tip; set the volume within the marked range.
 - For viscous samples, use a compatible **wide-bore tip**.
-- Allow room for **excess liquid**; keep it in the tip.
+- Allow room in the tip for **excess liquid**.
 - Check for leaks; keep the sensor connection dry.
 - Slowly fill and empty the tip with sample **before recording**.
 
@@ -21,9 +21,9 @@ For **volatile or low-surface-tension liquids**, check pipette, adapter, tubing 
 
 ## 2. Start recording
 
-- With the tip outside the liquid and plunger at rest, click **Sense** in **RheoData** to start recording.
+- With the tip outside the liquid and plunger at rest, click **Sense** in **RheoData**.
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/rheodata-sense-start-recording.png" width="560" alt="RheoData sidebar: the green Sense button below Connect is outlined in orange, with a Click Sense arrow pointing to it to start recording.">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/rheodata-sense-start-recording.png" width="560" alt="Orange outline and arrow highlight the green Sense button below Connect in RheoData.">
 
 ## 3. Press to the second stop
 
