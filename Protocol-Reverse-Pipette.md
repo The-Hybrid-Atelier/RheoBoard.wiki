@@ -9,9 +9,9 @@ Leaving excess in the tip avoids blowing air into the receiving sample and helps
 
 For **volatile liquids**, confirm compatibility of the pipette, adapter, tubing and sensor, and follow liquid-specific pre-wetting and timing guidance.
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-recording-sequence.png" width="560" alt="Reverse sequence: press to second stop, aspirate to rest, dispense to first stop and hold; after recording stops, expel excess to second stop and release once clear.">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-recording-sequence.png?v=74ed1ecbe8" width="560" alt="Reverse sequence: press to second stop, aspirate to rest, dispense to first stop and hold; after recording stops, expel excess to second stop and release once clear.">
 
-**Reverse plunger sequence:** second stop → rest → first stop. Hold until recording stops, then discard the excess into waste and return to rest.
+**Reverse:** hold the first stop after dispensing (3). Stop recording before discarding excess into waste (4a) and releasing (4b).
 
 ## 1. Prepare the pipette and sample
 

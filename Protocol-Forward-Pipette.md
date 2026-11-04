@@ -5,9 +5,9 @@
 - Dilute buffers
 - Nucleotide solutions that flow like water
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-recording-sequence.png" width="560" alt="Forward sequence: press to first stop, aspirate to rest, dispense to first stop, blow out to second stop, withdraw and release to rest before stopping recording.">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-recording-sequence.png?v=8e62815c3e" width="560" alt="Forward sequence: press to first stop, aspirate to rest, dispense to first stop, blow out to second stop, withdraw and release to rest before stopping recording.">
 
-**Forward plunger sequence:** first stop → rest → first stop, then second stop → rest.
+**Forward:** dispense to the first stop (3a), then continue to the second stop (3b) without releasing.
 
 ## 1. Prepare the pipette and sample
 
