@@ -26,6 +26,8 @@
 - [Portable parts to 3D print](Portable-parts-to-3D-print)
 - [Protocol Forward Pipette](Protocol-Forward-Pipette)
 - [Protocol Reverse Pipette](Protocol-Reverse-Pipette)
+- [Video Tutorial](Video-Tutorial)
+- [Tutorial](Tutorial)
 
 ### Code
 

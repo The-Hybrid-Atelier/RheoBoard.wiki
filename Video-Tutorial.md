@@ -1,0 +1,2 @@
+- [Watch the video on YouTube](https://www.youtube.com/watch?v=gSPpBy3bv_E)
+- [Written tutorial: forward and reverse pipetting](Tutorial)
