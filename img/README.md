@@ -168,3 +168,8 @@ On 2026-11-03 the reverse overview was replaced with `portable/protocol/reverse-
 ### Clearer plunger-motion grouping (2026-11-04)
 
 The two recording overview SVG/PNG pairs now label plunger motions explicitly. Forward groups first-stop dispensing (3a) and second-stop blow-out (3b) under delivery, matching the two movements combined in American Laboratory Figure 1 step 3. Reverse labels excess disposal and subsequent release as 4a/4b after recording, expanding the source figure’s final return to show the actual waste-handling procedure. Diagram motion numbers are separate from page-step numbers. Footers specify withdrawal before release and the Qwiic recording boundary; Qwiic timing is the RheoPipette workflow. All ten procedure steps and per-action illustrations are unchanged. These remain native vector diagrams with PNG exports.
+
+
+## RheoData start-recording instruction
+
+`portable/protocol/rheodata-sense-start-recording.png` is an AI-assisted instructional close-up of the maintainer-supplied RheoData screenshot (2026-11-04). It preserves the sidebar labels and button order and adds an orange outline and arrow to **Sense**, below **Connect**. Both protocols use it in the start-recording step. The surrounding chart and account controls are omitted; the image identifies the click target and does not demonstrate a connection or an active recording.

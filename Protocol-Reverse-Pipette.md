@@ -21,7 +21,9 @@ For **volatile or low-surface-tension liquids**, check pipette, adapter, tubing 
 
 ## 2. Start recording
 
-- With the tip outside the liquid and plunger at rest, start recording in **RheoData**.
+- With the tip outside the liquid and plunger at rest, click **Sense** in **RheoData** to start recording.
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/rheodata-sense-start-recording.png" width="560" alt="RheoData sidebar: the green Sense button below Connect is outlined in orange, with a Click Sense arrow pointing to it to start recording.">
 
 ## 3. Press to the second stop
 
