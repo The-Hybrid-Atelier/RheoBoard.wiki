@@ -2,23 +2,22 @@ Hoang Vuong and Cesar Torres describe this routine in [RheoMap: Mapping Inks, Ge
 
 ## RheoPipette protocol references
 
-- [SparkFun 1500 mAh battery (PRT-26059)](https://www.sparkfun.com/lithium-ion-battery-1500mah-iec62133-certified.html): portable power for the ESP32 Thing Plus.
-- [SparkFun Qwiic Button](https://www.sparkfun.com/sparkfun-qwiic-button-red-led.html): product photograph.
-- [University of York, Micropipetting Technique](https://chemtl.york.ac.uk/techniques/quantification/micropipettes/micropipetting-technique): source of the tip-placement photographs.
-- [American Laboratory, protein-sample study and Figure 1](https://www.americanlaboratory.com/914-Application-Notes/1133-Increasing-Precision-When-Pipetting-Protein-Samples-Assessing-Reliability-of-the-Reverse-Pipetting-Technique/): forward dispensing followed by blow-out, retained excess in reverse pipetting, reduced foaming in protein samples, and source for the adapted plunger-sequence diagrams.
-- [RheoPipette inline-adapter instructions](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoPipette/RheoPipette_CAD/inline_pipette_sensor_prototype.scad): assembly checks, dry sensor branch, manual tip removal, and complete-assembly volume-calibration notes.
-- [Socorex Acura instructions, Forward / Fig. 4 and Reverse / Fig. 5](https://www.socorex.com/images/Documents/LAB/Operating%20Instructions/Acura%20manual/Acura_manual_815_825_835_855_Operating_Instructions_EN_DE_FR.pdf): stops, immersion depth, aspiration pause, wall withdrawal, excess disposal, and manufacturer calibration instructions.
-- [Finnpipette F1 instructions, Pipetting techniques, p. 7](https://documents.thermofisher.com/TFS-Assets/LCD/manuals/F1%20IFU%201508980-08.pdf): conditioning, controlled plunger movement and retaining excess during reverse pipetting. Socorex instructions determine the immersion depth in these protocols.
-- [IKA technique guide and sample-selection table](https://www.ika.com/en/Knowledge-Center/Knowledge-Base-ckb/Correct-Pipetting-Techniques-for-Different-Sample-Types-ckbb-161.html): water-like solutions, filtered tips for nucleotide samples, wide-bore tips and slow handling for viscous samples, and illustration references.
-- [Implen, Forward vs Reverse Pipetting](https://implen.com/implen-academy/forward-vs-reverse-pipetting/): water-like samples, low-surface-tension and volatile liquids, retained excess, and liquid-specific method selection.
-- [Sartorius, Reverse Pipetting](https://www.sartorius.com/en/products/pipetting/reverse-pipetting): viscous, oily, foaming and volatile liquids; excess disposal and avoiding blow-out into the sample.
-- [Microlit, Reverse pipetting technique](https://www.microlit.us/faqs/what-is-reverse-pipetting-technique/): vertical aspiration, slow plunger release, angled dispensing against the receiving wall, and wall withdrawal.
-- [Eppendorf challenging-liquids poster](https://www.eppendorf.com/product-media/doc/en/336668/Liquid-Handling_Poster_Pipette_Multipette_Master-Your-Challenging-Liquids.pdf): reverse pipetting for viscous liquids, aerosol protection and liquid-specific preparation.
-- [Image sources and adaptations](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/README.md).
+Socorex instructions determine model-specific handling. Recording timing follows the RheoPipette workflow.
 
-- [Forward plunger-stop overview](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/ika-forward-plunger-stops.webp) and [reverse plunger-stop overview](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/ika-reverse-plunger-stops.webp).
-- [Izon, Pipetting Techniques](https://support.izon.com/pipetting-techniques): original illustrations, suitable pipette range, calibration, angled delivery, and avoiding bubbles in sensitive fluid systems.
-- [RheoPipette controls](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/rheopipette-controls.png).
+- [Socorex Acura instructions, Forward / Fig. 4 and Reverse / Fig. 5](https://www.socorex.com/images/Documents/LAB/Operating%20Instructions/Acura%20manual/Acura_manual_815_825_835_855_Operating_Instructions_EN_DE_FR.pdf): stop positions, immersion depth, aspiration pause, wall withdrawal and excess disposal; also manufacturer calibration guidance.
+- [Finnpipette F1 instructions, Pipetting techniques, p. 7](https://documents.thermofisher.com/TFS-Assets/LCD/manuals/F1%20IFU%201508980-08.pdf): tip conditioning, controlled plunger movement and reverse-pipetting excess.
+- [American Laboratory, protein-sample study and Figure 1](https://www.americanlaboratory.com/914-Application-Notes/1133-Increasing-Precision-When-Pipetting-Protein-Samples-Assessing-Reliability-of-the-Reverse-Pipetting-Technique/): forward/reverse stop sequences, foaming protein samples and the basis for the adapted sequence diagrams.
+- [IKA technique guide and sample-selection table](https://www.ika.com/en/Knowledge-Center/Knowledge-Base-ckb/Correct-Pipetting-Techniques-for-Different-Sample-Types-ckbb-161.html): water-like and viscous sample selection, filtered and wide-bore tips, and source artwork for the adapted action illustrations and plunger close-ups.
+- [Implen, Forward vs Reverse Pipetting](https://implen.com/implen-academy/forward-vs-reverse-pipetting/): method selection for water-like, volatile and low-surface-tension liquids.
+- [Sartorius, Reverse Pipetting](https://www.sartorius.com/en/products/pipetting/reverse-pipetting): viscous and foaming liquids; retained excess and waste disposal.
+- [Microlit, Reverse pipetting technique](https://www.microlit.us/faqs/what-is-reverse-pipetting-technique/): upright aspiration, controlled release and angled wall dispensing.
+- [Izon, Pipetting Techniques](https://support.izon.com/pipetting-techniques): pipette-range selection, angled delivery and bubble avoidance.
+- [Eppendorf challenging-liquids poster](https://www.eppendorf.com/product-media/doc/en/336668/Liquid-Handling_Poster_Pipette_Multipette_Master-Your-Challenging-Liquids.pdf): viscous-liquid handling, aerosol protection and liquid-specific preparation.
+- [RheoPipette inline-adapter instructions](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoPipette/RheoPipette_CAD/inline_pipette_sensor_prototype.scad): assembly checks, dry sensor branch, manual tip removal and assembly calibration.
+- [SparkFun 1500 mAh battery (PRT-26059)](https://www.sparkfun.com/lithium-ion-battery-1500mah-iec62133-certified.html): portable power for the ESP32 Thing Plus.
+- [SparkFun Qwiic Button](https://www.sparkfun.com/sparkfun-qwiic-button-red-led.html): button photograph used in both protocols.
+- [University of York, Micropipetting Technique](https://chemtl.york.ac.uk/techniques/quantification/micropipettes/micropipetting-technique): tip-placement photographs used in both protocols.
+- [Image sources and adaptations](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/README.md).
 
 **Protocols:** [Forward pipetting](Protocol-Forward-Pipette) · [Reverse pipetting](Protocol-Reverse-Pipette)
 
