@@ -183,3 +183,8 @@ The two recording overview SVG/PNG pairs now label plunger motions explicitly. F
 ## Forward waste-cleanup visuals
 
 `portable/protocol/forward-step-waste.png` is an AI-assisted adaptation of the existing IKA-derived reverse waste illustration, with the inset starting label changed to Rest. It depicts optional post-recording cleanup into waste; source artwork rights remain with IKA. `forward-stop-step-waste.svg/png` adapts the existing native waste guide using the established rest-position plunger artwork and a rest-to-second-stop expulsion arrow. Withdrawal precedes release to rest. The forward page uses the same 180px action-picture and 560px stop-guide layout as the other action steps. Reverse keeps its first-to-second-stop initial-waste visuals; later repeats in either method start at rest.
+
+
+### Waste first-pass and repeat labels
+
+Both waste stop guides now label their main diagrams as the first pass after recording and include the same repeat sequence: rest → second stop → withdraw → rest. The first-pass artwork retains its correct starting position: rest for optional forward cleanup, first stop for reverse excess disposal. Both keep the second stop held until the tip is withdrawn. Layout, 560px display width and the existing action pictures are unchanged.
