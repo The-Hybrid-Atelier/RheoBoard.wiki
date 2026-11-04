@@ -8,8 +8,6 @@
 
 ## Forward pipetting
 
-For water-like liquids. [Illustrated protocol and tip selection](Protocol-Forward-Pipette).
-
 1. Press to the **first stop** and hold.
 2. Hold upright; immerse **2–3 mm**, clear of the bottom.
 3. With your thumb controlling the plunger, release slowly to rest. Keep the tip submerged until uptake finishes.
@@ -20,8 +18,6 @@ For water-like liquids. [Illustrated protocol and tip selection](Protocol-Forwar
 8. Press the **Qwiic button** to stop recording.
 
 ## Reverse pipetting
-
-For viscous or foaming liquids. [Illustrated protocol, tip selection and compatibility](Protocol-Reverse-Pipette).
 
 1. Press to the **second stop** and hold.
 2. Hold upright; immerse **2–3 mm**, clear of the bottom.
