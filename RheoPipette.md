@@ -8,14 +8,14 @@ Print files: [Portable parts to 3D print](Portable-parts-to-3D-print).
 
 ## Pipette Technique
 
-For preparation, pipetting and pressure recording, follow [Protocol Forward Pipette](Protocol-Forward-Pipette) or [Protocol Reverse Pipette](Protocol-Reverse-Pipette).
+Choose a technique below, then follow the [forward](Protocol-Forward-Pipette) or [reverse protocol](Protocol-Reverse-Pipette) for preparation and recording.
 
 | Sample | Technique |
 |---|---|
 | Water-like solutions: water, dilute saline, buffers and nucleotide solutions | Forward |
 | Viscous solutions: glycerol and oils | Reverse |
 | Foaming solutions: protein, serum or detergent samples | Reverse |
-| Volatile or low-surface-tension liquids | Liquid-specific preparation and timing; see the reverse protocol’s compatibility guidance. |
+| Volatile or low-surface-tension liquids | Liquid-specific procedure; see the reverse protocol’s compatibility guidance. |
 | Acids and bases | Chemical-specific procedure with compatible equipment. |
 | Radioactive compounds | Radiation-safety procedure with approved equipment and contamination controls. |
 
