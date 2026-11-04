@@ -2,9 +2,9 @@ Hoang Vuong and Cesar Torres describe this routine in [RheoMap: Mapping Inks, Ge
 
 ## RheoPipette protocol references
 
-Socorex instructions determine model-specific handling. Recording timing and optional waste-clearing repeats are RheoPipette workflow steps, separate from sample delivery.
+Socorex instructions guide model-specific handling. Recording controls and timing follow the RheoPipette workflow. Optional waste-clearing repeats are project-specific cleanup, not a procedure prescribed by the manufacturers below.
 
-- [Socorex Acura instructions, Forward / Fig. 4 and Reverse / Fig. 5](https://www.socorex.com/images/Documents/LAB/Operating%20Instructions/Acura%20manual/Acura_manual_815_825_835_855_Operating_Instructions_EN_DE_FR.pdf): stop positions, immersion depth, aspiration pause, wall withdrawal and excess disposal; also manufacturer calibration guidance.
+- [Socorex Acura instructions, Forward / Fig. 4 and Reverse / Fig. 5](https://www.socorex.com/images/Documents/LAB/Operating%20Instructions/Acura%20manual/Acura_manual_815_825_835_855_Operating_Instructions_EN_DE_FR.pdf): stop positions, immersion depth, wall withdrawal and excess disposal; also manufacturer calibration guidance.
 - [Finnpipette F1 instructions, Pipetting techniques, p. 7](https://documents.thermofisher.com/TFS-Assets/LCD/manuals/F1%20IFU%201508980-08.pdf): tip conditioning, controlled plunger movement and reverse-pipetting excess.
 - [American Laboratory, protein-sample study and Figure 1](https://www.americanlaboratory.com/914-Application-Notes/1133-Increasing-Precision-When-Pipetting-Protein-Samples-Assessing-Reliability-of-the-Reverse-Pipetting-Technique/): forward/reverse stop sequences, foaming protein samples and the basis for the adapted sequence diagrams.
 - [IKA technique guide and sample-selection table](https://www.ika.com/en/Knowledge-Center/Knowledge-Base-ckb/Correct-Pipetting-Techniques-for-Different-Sample-Types-ckbb-161.html): water-like and viscous sample selection, filtered and wide-bore tips, and source artwork for the adapted action illustrations and plunger close-ups.

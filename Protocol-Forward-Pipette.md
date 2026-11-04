@@ -42,7 +42,6 @@ Use **forward pipetting** for **water-like aqueous liquids**, including:
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-immerse.png" width="180" alt="Hold the pipette upright with the tip immersed 2–3 mm below the liquid surface."></td>
 <td valign="top"><ul>
 <li>Hold the <strong>first stop</strong>; keep the pipette upright and immerse the tip <strong>2–3 mm</strong>, clear of the bottom.</li>
-<li>Wait <strong>2 seconds</strong>.</li>
 </ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-immerse.png" width="560" alt="Hold the first stop. Immerse the tip; do not release yet"></p></td>
 </tr>
@@ -54,9 +53,9 @@ Use **forward pipetting** for **water-like aqueous liquids**, including:
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-aspirate.png" width="180" alt="Release the plunger upward to rest while liquid rises into the submerged tip."></td>
 <td valign="top"><ul>
-<li>Keep the tip submerged and thumb on the plunger; release <strong>slowly to rest</strong>.</li>
-<li>Let uptake finish, then withdraw vertically without touching the source vessel wall.</li>
-<li>If bubbles enter, stop recording and restart the cycle.</li>
+<li>Keep the tip submerged and thumb on the plunger; release <strong>slowly to rest</strong> and wait for uptake to finish.</li>
+<li>Withdraw vertically without touching the source vessel wall.</li>
+<li>If bubbles or dripping appear, stop recording; discard the aspirate before restarting.</li>
 </ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-aspirate.png" width="560" alt="First stop → rest. Release slowly with the tip submerged"></p></td>
 </tr>
@@ -120,7 +119,7 @@ Use **forward pipetting** for **water-like aqueous liquids**, including:
 </tr>
 </table>
 
-Repeat from **rest**; stop when no more droplets come out or only a film remains. **Do not aspirate waste.**
+Optional cleanup: repeat from **rest** only while droplets come out; leave any remaining film in the discarded tip. **Do not aspirate waste.**
 
 ## 11. Remove the tip
 
