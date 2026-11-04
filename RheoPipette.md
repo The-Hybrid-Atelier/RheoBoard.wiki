@@ -8,19 +8,16 @@ Print files: [Portable parts to 3D print](Portable-parts-to-3D-print).
 
 ## Pipette Technique
 
-Pressure recording: [Protocol Forward Pipette](Protocol-Forward-Pipette) or [Protocol Reverse Pipette](Protocol-Reverse-Pipette).
+For preparation, pipetting and pressure recording, follow [Protocol Forward Pipette](Protocol-Forward-Pipette) or [Protocol Reverse Pipette](Protocol-Reverse-Pipette).
 
-### Pipetting technique by sample
-
-| Sample | Technique | Tip and preparation |
-|---|---|---|
-| Water-like solutions: water, dilute saline and buffers | Forward | Pre-wet the tip 2–3 times. |
-| Viscous solutions: glycerol and oils | Reverse | Use a compatible wide-bore tip; aspirate and dispense slowly. |
-| Foaming solutions: protein, serum or detergent samples | Reverse | Leave excess in the tip; do not blow out into the receiving sample. |
-| Water-like nucleotide solutions | Forward | Use a compatible filtered tip. |
-| Volatile compounds | Reverse with liquid-specific preparation | Confirm chemical compatibility of the pipette, adapter, tubing and sensor; follow the manufacturer's pre-wetting and timing guidance. |
-| Acids and bases | Chemical-specific procedure | Use a chemically compatible pipette, adapter, tubing and sensor. |
-| Radioactive compounds | Radiation-safety procedure | Use approved equipment and contamination controls. |
+| Sample | Technique |
+|---|---|
+| Water-like solutions: water, dilute saline, buffers and nucleotide solutions | Forward |
+| Viscous solutions: glycerol and oils | Reverse |
+| Foaming solutions: protein, serum or detergent samples | Reverse |
+| Volatile or low-surface-tension liquids | Liquid-specific preparation and timing; see the reverse protocol’s compatibility guidance. |
+| Acids and bases | Chemical-specific procedure with compatible equipment. |
+| Radioactive compounds | Radiation-safety procedure with approved equipment and contamination controls. |
 
 [References](Citation-and-Acknowledgements#rheopipette-protocol-references)
 
