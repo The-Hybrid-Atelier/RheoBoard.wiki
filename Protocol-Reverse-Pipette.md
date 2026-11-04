@@ -7,7 +7,7 @@
 
 Leaving excess in the tip avoids blowing air into the receiving sample and helps reduce foaming.
 
-For **volatile liquids**, confirm compatibility of the pipette, adapter, tubing and sensor, and follow liquid-specific pre-wetting and timing guidance.
+For **volatile or low-surface-tension liquids**, confirm compatibility of the pipette, adapter, tubing and sensor, and follow liquid-specific pre-wetting and timing guidance.
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-recording-sequence.png?v=74ed1ecbe8" width="560" alt="Reverse sequence: press to second stop, aspirate to rest, dispense to first stop and hold; after recording stops, expel excess to second stop and release once clear.">
 
@@ -77,9 +77,9 @@ For **volatile liquids**, confirm compatibility of the pipette, adapter, tubing 
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-step-dispense.png" width="180" alt="Press only to the first stop against the receiving wall, leaving visible excess liquid inside the tip."></td>
 <td valign="top"><ul>
-<li>Place the tip against the receiving vessel’s <strong>inner wall</strong>, above the liquid.</li>
+<li>Place the tip <strong>at an angle against the receiving vessel’s inner wall</strong>, above the liquid.</li>
 <li>Press slowly to the <strong>first stop only</strong>; let the liquid drain.</li>
-<li><strong>Leave the excess in the tip. Do not blow out.</strong></li>
+<li><strong>Leave the excess in the tip; do not blow it into the receiving sample.</strong></li>
 </ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-step-dispense.png" width="560" alt="Rest → first stop. Leave the excess in the tip; no blow-out"></p></td>
 </tr>

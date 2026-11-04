@@ -72,7 +72,7 @@
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-dispense.png" width="180" alt="Dispense against the receiving vessel inner wall by pressing to the first stop."></td>
 <td valign="top"><ul>
-<li>Place the tip against the receiving vessel’s <strong>inner wall</strong>, above the liquid.</li>
+<li>Place the tip <strong>at an angle against the receiving vessel’s inner wall</strong>, above the liquid.</li>
 <li>Press gently to the <strong>first stop</strong>; pause to let the liquid drain.</li>
 <li>Hold there without releasing before the next step.</li>
 </ul>
@@ -87,7 +87,7 @@
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-blowout.png" width="180" alt="Continue pressing from the first to the second stop while the tip stays at the vessel wall."></td>
 <td valign="top"><ul>
 <li>Keep the tip against the wall.</li>
-<li>Continue pressing to the <strong>second stop</strong> and hold.</li>
+<li>Continue to the <strong>second stop</strong> to expel the remaining droplets; hold.</li>
 </ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-blowout.png" width="560" alt="First → second stop. Continue pressing; do not release between stops"></p></td>
 </tr>
