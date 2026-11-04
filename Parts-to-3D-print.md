@@ -1,6 +1,6 @@
 Print these parts for **one current RheoBoardOTS DIY panel**, with two pumps, one valve, two L298N modules and one PCA9685 board. Use the quantities below with [Parts to buy](Parts-to-buy) and [Assembly instructions](Assembly-instructions).
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-labeled-overview.png?v=045aec1a9305" width="480" alt="Labeled overview of the RheoBoardOTS panel">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-labeled-overview.png?v=b43b52849bda" width="480" alt="Labeled overview of the RheoBoardOTS panel">
 
 The overview shows the current flat panel with wiring and tubing hidden for clarity. The print list covers the plate, pump holders, valve bracket and electronics trays.
 
