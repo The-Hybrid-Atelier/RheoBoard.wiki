@@ -85,8 +85,7 @@ For **volatile or low-surface-tension liquids**, check pipette, adapter, tubing 
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-step-withdraw.png" width="180" alt="Withdraw the tip with retained liquid while holding the plunger at the first stop."></td>
 <td valign="top"><ul>
-<li>Hold the <strong>first stop</strong>; slide the tip about <strong>10–15 mm</strong> along the wall and withdraw.</li>
-<li>Keep holding until recording stops.</li>
+<li>Hold the <strong>first stop until recording stops</strong>; slide the tip about <strong>10–15 mm</strong> along the wall and withdraw.</li>
 </ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-step-withdraw.png" width="560" alt="Hold the first stop. Withdraw and keep holding through recording stop"></p></td>
 </tr>
@@ -112,7 +111,7 @@ For **volatile or low-surface-tension liquids**, check pipette, adapter, tubing 
 </tr>
 </table>
 
-Repeat from **rest** only while droplets are expelled. Stop when nothing more comes out or only a film remains. **Do not aspirate waste.**
+Repeat from **rest**; stop when no more droplets come out or only a film remains. **Do not aspirate waste.**
 
 ## 10. Remove the tip
 

@@ -120,7 +120,7 @@ Use **forward pipetting** for **water-like aqueous liquids**, including:
 </tr>
 </table>
 
-Repeat from **rest** only while droplets are expelled. Stop when nothing more comes out or only a film remains. **Do not aspirate waste.**
+Repeat from **rest**; stop when no more droplets come out or only a film remains. **Do not aspirate waste.**
 
 ## 11. Remove the tip
 
