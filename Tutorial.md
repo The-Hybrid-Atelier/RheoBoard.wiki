@@ -4,7 +4,7 @@
 2. Set the volume within the pipette’s range.
 3. Check for leaks.
 4. Keep the sensor connection dry.
-5. Pre-wet with sample: **2–3 cycles for forward**; slowly for reverse.
+5. **Tip pre-wetting** — **2–3 cycles for forward**; slowly for reverse.
    - Fill the tip with sample.
    - Empty the tip.
 6. With the tip outside the liquid and plunger at rest, click **Sense** in RheoData.
@@ -16,19 +16,19 @@
 
 ## Forward pipetting
 
-1. **Aspirate**
+1. **Aspiration**
    - Press to the **first stop**.
    - Hold the plunger there.
    - Immerse the upright tip **2–3 mm**, clear of the bottom.
    - Release slowly to rest under thumb control, with the tip submerged.
    - Wait for uptake to finish, with the tip still submerged.
    - Withdraw vertically without touching the source wall.
-2. **Dispense**
+2. **Delivery**
    - Angle the tip against the receiving wall, above the liquid.
    - Press gently to the **first stop**.
    - Wait for liquid to drain at the first stop.
    - Continue to the **second stop** without releasing between stops.
-3. **Withdraw**
+3. **Withdrawal**
    - Hold the **second stop**.
    - Slide the tip **10–15 mm** along the wall.
    - Withdraw the tip.
@@ -37,18 +37,18 @@
 
 ## Reverse pipetting
 
-1. **Aspirate**
+1. **Aspiration**
    - Press to the **second stop**.
    - Hold the plunger there.
    - Immerse the upright tip **2–3 mm**, clear of the bottom.
    - Release slowly to rest under thumb control, with the tip submerged.
    - Wait for uptake to finish, with the tip still submerged.
    - Withdraw vertically without touching the source wall.
-2. **Dispense**
+2. **Delivery**
    - Angle the tip against the receiving wall, above the liquid.
    - Press slowly to the **first stop only**.
-   - Wait for liquid to drain, retaining the excess in the tip.
-3. **Withdraw**
+   - Wait for liquid to drain at the first stop.
+3. **Withdrawal**
    - Hold the **first stop until recording stops**.
    - Slide the tip **10–15 mm** along the wall.
    - Withdraw the tip.
@@ -56,19 +56,23 @@
 
 ## Waste clearing
 
-After recording only. Forward clearing is optional if liquid remains; reverse clearing discards retained excess. **Do not aspirate waste.**
+After recording only. Reverse delivery leaves excess in the tip. Forward clearing is optional if liquid remains. **Do not aspirate waste.**
+
+| Pass | Starting plunger position |
+|---|---|
+| Forward first pass | Rest |
+| Reverse first pass | First stop |
+| Any optional repeat | Rest |
+
+Each pass uses these five actions:
 
 1. Aim into a waste vessel, above the liquid.
-2. Press slowly to the **second stop**:
-   - Forward first pass: from **rest**.
-   - Reverse first pass: from the **first stop**.
-   - Optional repeats: from **rest**.
+2. Press slowly to the **second stop**.
 3. Hold the **second stop**.
 4. Withdraw the tip.
 5. Release slowly to rest once clear.
-6. Optionally repeat steps 1–5 only while droplets come out.
 
-Any remaining film can stay in the discarded tip.
+Further passes are optional, only while droplets come out. If none come out or only a film remains, clearing is finished.
 
 ## Remove the tip
 
