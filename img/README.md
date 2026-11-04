@@ -178,3 +178,8 @@ The two recording overview SVG/PNG pairs now label plunger motions explicitly. F
 ## Qwiic stop-recording instruction
 
 `portable/protocol/qwiic-button-stop-recording.png` is an AI-assisted annotated adaptation of `qwiic-button/qwiic-button.jpg`, the SparkFun product photograph credited above. It matches the RheoData Sense instruction card with a white background, navy labels and an orange callout. The circle and arrow identify the large round red actuator inside the white switch housing. Both protocols display it at 560px in Finish recording. It is an instructional adaptation, not an unaltered photograph; source artwork rights remain with SparkFun.
+
+
+## Forward waste-cleanup visuals
+
+`portable/protocol/forward-step-waste.png` is an AI-assisted adaptation of the existing IKA-derived reverse waste illustration, with the inset starting label changed to Rest. It depicts optional post-recording cleanup into waste; source artwork rights remain with IKA. `forward-stop-step-waste.svg/png` adapts the existing native waste guide using the established rest-position plunger artwork and a rest-to-second-stop expulsion arrow. Withdrawal precedes release to rest. The forward page uses the same 180px action-picture and 560px stop-guide layout as the other action steps. Reverse keeps its first-to-second-stop initial-waste visuals; later repeats in either method start at rest.
