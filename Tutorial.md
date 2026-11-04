@@ -1,37 +1,81 @@
 ## Prepare and start
 
-- Fit a clean, compatible tip; set the volume within range. Leave room for excess when using reverse pipetting.
-- Check for leaks; keep the sensor connection dry.
-- Pre-wet with sample: **2–3 times for forward**; slowly for reverse.
-- If bubbles or dripping appear during aspiration, stop recording; discard the aspirate before restarting.
-- With the tip outside the liquid and plunger at rest, click **Sense** in RheoData.
+1. Fit a clean, compatible tip with room for reverse-pipetting excess.
+2. Set the volume within the pipette’s range.
+3. Check for leaks.
+4. Keep the sensor connection dry.
+5. Pre-wet with sample: **2–3 cycles for forward**; slowly for reverse.
+   - Fill the tip with sample.
+   - Empty the tip.
+6. With the tip outside the liquid and plunger at rest, click **Sense** in RheoData.
+
+**If bubbles or dripping appear during aspiration:**
+- Stop recording.
+- Discard the aspirate.
+- Restart from preparation.
 
 ## Forward pipetting
 
-1. Press to the **first stop** and hold.
-2. Hold upright; immerse **2–3 mm**, clear of the bottom.
-3. With your thumb controlling the plunger, release slowly to rest. Keep the tip submerged until uptake finishes.
-4. Withdraw vertically without touching the source wall.
-5. Angle the tip against the receiving wall, above the liquid. Press gently to the **first stop**; let liquid drain.
-6. Without releasing, continue to the **second stop** to blow out.
-7. Hold second; slide **10–15 mm** along the wall and withdraw. Once clear, release slowly to rest.
-8. Press the **Qwiic button** to stop recording.
+1. **Aspirate**
+   - Press to the **first stop**.
+   - Hold the plunger there.
+   - Immerse the upright tip **2–3 mm**, clear of the bottom.
+   - Release slowly to rest under thumb control, with the tip submerged.
+   - Wait for uptake to finish, with the tip still submerged.
+   - Withdraw vertically without touching the source wall.
+2. **Dispense**
+   - Angle the tip against the receiving wall, above the liquid.
+   - Press gently to the **first stop**.
+   - Wait for liquid to drain at the first stop.
+   - Continue to the **second stop** without releasing between stops.
+3. **Withdraw**
+   - Hold the **second stop**.
+   - Slide the tip **10–15 mm** along the wall.
+   - Withdraw the tip.
+   - Release slowly to rest once clear.
+4. Press the **Qwiic button** to stop recording.
 
 ## Reverse pipetting
 
-1. Press to the **second stop** and hold.
-2. Hold upright; immerse **2–3 mm**, clear of the bottom.
-3. With your thumb controlling the plunger, release slowly to rest. Keep the tip submerged until uptake finishes.
-4. Withdraw vertically without touching the source wall.
-5. Angle the tip against the receiving wall, above the liquid. Press slowly to the **first stop only**; let liquid drain, retaining the excess.
-6. Hold first; slide **10–15 mm** along the wall and withdraw. Keep holding while pressing the **Qwiic button** to stop recording.
+1. **Aspirate**
+   - Press to the **second stop**.
+   - Hold the plunger there.
+   - Immerse the upright tip **2–3 mm**, clear of the bottom.
+   - Release slowly to rest under thumb control, with the tip submerged.
+   - Wait for uptake to finish, with the tip still submerged.
+   - Withdraw vertically without touching the source wall.
+2. **Dispense**
+   - Angle the tip against the receiving wall, above the liquid.
+   - Press slowly to the **first stop only**.
+   - Wait for liquid to drain, retaining the excess in the tip.
+3. **Withdraw**
+   - Hold the **first stop until recording stops**.
+   - Slide the tip **10–15 mm** along the wall.
+   - Withdraw the tip.
+4. Press the **Qwiic button** to stop recording.
 
-## After recording
+## Waste clearing
 
-- Aim into a waste vessel, above the liquid.
-- Press slowly: **rest → second stop** for forward (only if liquid remains); **first → second stop** for reverse (retained excess).
-- Hold second while withdrawing; release slowly to rest once clear.
-- Optional repeats start at **rest**. Stop when droplets cease; leave any film in the discarded tip. **Do not aspirate waste.**
-- Support the adapter, remove the tip manually and discard it appropriately. **Do not use the tip ejector.**
+After recording only. Forward clearing is optional if liquid remains; reverse clearing discards retained excess. **Do not aspirate waste.**
+
+1. Aim into a waste vessel, above the liquid.
+2. Press slowly to the **second stop**:
+   - Forward first pass: from **rest**.
+   - Reverse first pass: from the **first stop**.
+   - Optional repeats: from **rest**.
+3. Hold the **second stop**.
+4. Withdraw the tip.
+5. Release slowly to rest once clear.
+6. Optionally repeat steps 1–5 only while droplets come out.
+
+Any remaining film can stay in the discarded tip.
+
+## Remove the tip
+
+**Do not use the tip ejector.**
+
+1. Support the adapter.
+2. Remove the tip manually.
+3. Discard the tip appropriately.
 
 [Video Tutorial](Video-Tutorial) · [References](Citation-and-Acknowledgements#rheopipette-protocol-references)
