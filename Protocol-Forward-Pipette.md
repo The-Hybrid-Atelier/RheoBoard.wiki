@@ -106,7 +106,16 @@ Use **forward pipetting** for **water-like aqueous liquids**, including:
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/qwiic-button-stop-recording.png" width="560" alt="Orange circle and arrow mark the large round red actuator on the Qwiic Button board: press here to stop recording.">
 
-## 10. Remove the tip
+## 10. Discard remaining liquid into waste (if needed)
+
+Forward normally empties during blowout; this is cleanup only, after recording stops.
+
+- If liquid remains, aim the tip into a waste vessel, above the waste liquid.
+- Press slowly from **rest to the second stop**. Hold while withdrawing; once clear, release slowly to rest.
+
+If droplets remain, repeat this waste-only cycle slowly from **rest → second stop**, withdrawing before each release. Stop when no more liquid comes out or only a film remains; discard the tip with any residue. **Do not aspirate waste.**
+
+## 11. Remove the tip
 
 - Support the adapter, remove the tip manually, and discard it appropriately.
 - **Do not use the pipette’s tip-ejector button with this adapter.**

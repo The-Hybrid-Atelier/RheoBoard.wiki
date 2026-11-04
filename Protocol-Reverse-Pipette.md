@@ -104,13 +104,15 @@ For **volatile or low-surface-tension liquids**, check pipette, adapter, tubing 
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-step-waste.png" width="180" alt="After recording stops, press to the second stop to expel retained liquid into a separate waste vessel."></td>
 <td valign="top"><ul>
-<li><strong>After recording stops</strong>, move the tip to a waste vessel.</li>
-<li>Press to the <strong>second stop</strong> to expel the excess.</li>
+<li><strong>After recording stops</strong>, aim the tip into a waste vessel, above the waste liquid.</li>
+<li>Press slowly from the <strong>first to the second stop</strong> to expel the excess.</li>
 <li>Hold while withdrawing; once clear, release slowly to rest.</li>
 </ul>
-<p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-step-waste.png" width="560" alt="First → second → rest. Waste only: press, withdraw, then release when clear"></p></td>
+<p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-step-waste.png" width="560" alt="First waste pass after reverse recording: first → second stop; withdraw, then release to rest."></p></td>
 </tr>
 </table>
+
+If droplets remain, repeat this waste-only cycle slowly from **rest → second stop**, withdrawing before each release. Stop when no more liquid comes out or only a film remains; discard the tip with any residue. **Do not aspirate waste.**
 
 ## 10. Remove the tip
 
