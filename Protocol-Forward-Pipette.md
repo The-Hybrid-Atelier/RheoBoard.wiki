@@ -102,12 +102,9 @@ Use **forward pipetting** for **water-like aqueous liquids**, including:
 
 ## 9. Finish recording
 
-<table>
-<tr>
-<td width="140"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/qwiic-button/qwiic-button.jpg" width="120" alt="Photograph of the SparkFun Qwiic Button board with its large round button."></td>
-<td><ul><li>Press the <strong>Qwiic button</strong> to stop recording.</li></ul></td>
-</tr>
-</table>
+- Press the **Qwiic button**.
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/qwiic-button-stop-recording.png" width="560" alt="Orange circle and arrow mark the large round red actuator on the Qwiic Button board: press here to stop recording.">
 
 ## 10. Remove the tip
 

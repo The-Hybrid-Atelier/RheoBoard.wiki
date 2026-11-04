@@ -173,3 +173,8 @@ The two recording overview SVG/PNG pairs now label plunger motions explicitly. F
 ## RheoData start-recording instruction
 
 `portable/protocol/rheodata-sense-start-recording.png` is an AI-assisted instructional close-up of the maintainer-supplied RheoData screenshot (2026-11-04). It preserves the sidebar labels and button order and adds an orange outline and arrow to **Sense**, below **Connect**. Both protocols use it in the start-recording step. The surrounding chart and account controls are omitted; the image identifies the click target and does not demonstrate a connection or an active recording.
+
+
+## Qwiic stop-recording instruction
+
+`portable/protocol/qwiic-button-stop-recording.png` is an AI-assisted annotated adaptation of `qwiic-button/qwiic-button.jpg`, the SparkFun product photograph credited above. It matches the RheoData Sense instruction card with a white background, navy labels and an orange callout. The circle and arrow identify the large round red actuator inside the white switch housing. Both protocols display it at 560px in Finish recording. It is an instructional adaptation, not an unaltered photograph; source artwork rights remain with SparkFun.
