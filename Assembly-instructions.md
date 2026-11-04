@@ -1,6 +1,6 @@
 Build and wire the RheoBoardOTS - DIY panel, then check its first power-on. Finish with the linked controller test on the Firmware page.
 
-Two pumps and one valve run a [REP](What-is-REP). The ESP32 controls them through a PCA9685 and reads a Qwiic MicroPressure sensor.
+These steps assemble one current RheoBoardOTS DIY panel: **two pumps, one valve, two L298N modules, and one Adafruit 815 PCA9685 breakout**. The ESP32 reads the Qwiic MicroPressure sensor and controls a [REP](What-is-REP) through the drivers.
 
 ## Contents
 
@@ -20,8 +20,10 @@ Two pumps and one valve run a [REP](What-is-REP). The ESP32 controls them throug
 - Purchased parts are on [Parts to buy](Parts-to-buy). Printed parts are on [Parts to 3D print](Parts-to-3D-print).
 - Wiring files: [`electronic-wiring`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/hardware/electronic-wiring) and [`tube-wiring`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/hardware/tube-wiring).
 - Tools are on [Assembly tools](Assembly-tools).
-- Solder only if a board lacks headers or an actuator lead is not fitted.
-- Keep USB and the 12 V adapter disconnected while assembling and wiring. See [Safety](Safety).
+- Prepare two Qwiic-to-Qwiic cables, one Qwiic-to-female-jumper cable (CAB-17261), three female-to-female PWM leads, driver-input jumpers, hookup wire, and zip ties from [Parts to buy](Parts-to-buy).
+- Have the 12 V, 2 A center-positive adapter, a matching female barrel-jack-to-screw-terminal connector, one breadboard, and a data-capable micro-USB cable ready.
+- Keep USB and the 12 V adapter disconnected while assembling and wiring. Leave the optional battery disconnected throughout these steps. See [Safety](Safety).
+- Solder the PCA9685’s supplied headers if they are not fitted: the control header for GND/VCC/SDA/SCL and the output header covering channels 8–10. Fit any missing actuator leads before mounting. The 220 Ω output resistors are already on the Adafruit 815 board.
 
 <a id="step-01-assemble-the-platform"></a>
 <a id="step-01-mount-the-components"></a>
@@ -33,7 +35,7 @@ Two pumps and one valve run a [REP](What-is-REP). The ESP32 controls them throug
 *Labeled overview; wiring and tubing hidden for clarity. [Built panel photo](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-built-panel.jpg). Use Steps 02–04 for connections and wiring checks.*
 
 1. Use the two-L298N plate, `part_01_large_two_L298N.stl` (218 × 208 × 3 mm). Put each pump in a printed holder and the valve on its bracket; zip-tie them to the plate.
-2. Seat the boards in their trays as shown below. Use two L298N trays. Put the Qwiic Button in its holder.
+2. Seat one ESP32 Thing Plus, one PCA9685, one MicroPressure sensor, and two L298N modules in their respective trays. Put the Qwiic Button in its holder.
 
 <table>
 <tr><td>ESP32 Thing Plus tray</td><td>L298N tray — use two</td></tr>
@@ -44,7 +46,8 @@ Two pumps and one valve run a [REP](What-is-REP). The ESP32 controls them throug
 
 *CAD views show seating in the trays; use the board labels for wiring.*
 
-3. Identify PUMP1 as vacuum and PUMP2 as pressure. The left L298N drives PUMP1; the right drives PUMP2 and the valve. Leave cable and tubing paths clear.
+3. Label the pumps: **PUMP1 = vacuum**, **PUMP2 = pressure**. In the wiring picture, **D1/left L298N** drives PUMP1; **D2/right L298N** drives PUMP2 and the valve.
+4. Position the breadboard and barrel-jack connector within reach of both drivers. Leave the USB socket, screw terminals, cable paths and tubing paths accessible.
 
 - [ ] Boards are seated, actuators are secured, and cables and tubing have a clear path
 
@@ -68,7 +71,10 @@ Current panel connections.
 
 ### Connect the Qwiic boards
 
-Connect ESP32 Thing Plus → Qwiic Button → MicroPressure with two Qwiic cables. Use the sensor’s spare Qwiic port for the PCA9685 connection below.
+1. Connect one Qwiic cable from the ESP32 Thing Plus to the Qwiic Button.
+2. Connect the second Qwiic cable from the button’s spare port to the MicroPressure sensor.
+
+Choose cable lengths that reach without pulling on the sockets. The sensor’s remaining Qwiic port is for the PCA9685 connection below.
 
 <a id="2-connect-the-pca9685"></a>
 
@@ -76,10 +82,7 @@ Connect ESP32 Thing Plus → Qwiic Button → MicroPressure with two Qwiic cable
 
 ### Connect the PCA9685
 
-Plug a Qwiic-to-jumper cable into the MicroPressure sensor’s spare Qwiic port. Connect its four jumper ends to the PCA9685 (Adafruit product 815) as listed below. Leave the address jumpers unset (`0x40`).
-
-<details>
-<summary>Pin-by-pin PCA9685 connections</summary>
+Plug the **Qwiic-to-female-jumper cable (CAB-17261)** into the MicroPressure sensor’s spare Qwiic port. Connect its four female ends to the fitted PCA9685 control header as listed below. Leave the address solder jumpers open (`0x40`).
 
 | Qwiic-to-jumper cable from MicroPressure | PCA9685 |
 |---|---|
@@ -88,9 +91,7 @@ Plug a Qwiic-to-jumper cable into the MicroPressure sensor’s spare Qwiic port.
 | Blue · SDA | SDA |
 | Yellow · SCL | SCL |
 
-</details>
-
-Leave V+ and OE open.
+Leave **V+ and OE open**, including the PCA9685 V+ power terminal. VCC receives 3.3 V through Qwiic. PCA9685 GND also comes through this cable.
 
 - [ ] Qwiic chain reaches the PCA9685 through the sensor’s breakout cable; V+ and OE are open
 
@@ -127,12 +128,16 @@ Leave V+ and OE open.
 Follow the [Fritzing-style wiring picture in Step 02](#connect-control-boards) for the full wiring layout.
 
 1. On **both L298N modules**, keep `5V-EN` installed and remove the `ENA` and `ENB` jumper caps.
-2. Connect the PCA9685, drivers, pumps, and valve as pictured. Use channels **10 → left ENA**, **9 → right ENB**, and **8 → right ENA**. Leave channel 11 unwired.
-3. Connect the jack's **positive** terminal through the breadboard to both motor-power inputs. Connect **negative** through the breadboard to both L298N GND terminals.
+2. Use three female-to-female leads from the PCA9685 **PWM signal row**: **10 → left ENA**, **9 → right ENB**, and **8 → right ENA**. Leave channel 11 unwired.
+3. Connect each driver’s input pins and actuator leads using the table below. The left driver’s unused ENB, IN3 and IN4 go to that driver’s GND; its OUT3/OUT4 stay open.
+4. Connect the barrel jack’s **positive** screw terminal through the breadboard to both L298N **motor-power inputs**.
+5. Connect the jack’s **negative** screw terminal through the breadboard to both L298N **GND** terminals.
+
+Use the pin labels on your modules. The breadboard picture shows a mini board; a board with power buses has a different hole layout. With power disconnected, use a continuity meter to identify connected groups and any split power buses. Keep positive and negative on separate groups.
 
 **Keep the two drivers' +5 V outputs separate from each other, the ESP32, and any other 5 V source.** `5V-EN` is the jumper; `+5 V` is the regulator output.
 
-Confirm the plug fits the jack before power-on: the [ALT-1202 plug and PRT-10288 jack](Parts-to-buy) are listed as 5.5 × 2.5 mm and 5.5 × 2.1 mm respectively. The adapter is center-positive.
+Confirm a secure electrical fit between the plug and jack before power-on: the [ALT-1202 plug and PRT-10288 jack](Parts-to-buy#power-and-cables) are listed as 5.5 × 2.5 mm and 5.5 × 2.1 mm respectively. Select a matching connector if needed. The adapter is center-positive.
 
 <details>
 <summary>Pin-by-pin driver and power connections</summary>
@@ -173,12 +178,12 @@ Each 5 V connection below uses only that driver's own regulator output.
 
 **Power distribution**
 
-Connect the barrel plug to the jack and wire the screw terminals below. Center contact is positive; outer sleeve is negative.
+Wire the jack’s screw terminals with the adapter disconnected. Center contact is positive; outer sleeve is negative. Connect the adapter in Step 07.
 
 | From | To |
 |---|---|
-| PRT-10288 positive screw terminal, via a breadboard | Left L298N motor-power screw and right L298N motor-power screw |
-| PRT-10288 negative screw terminal, via a breadboard | Left L298N GND and right L298N GND |
+| Barrel jack positive screw terminal, via a breadboard | Left L298N motor-power screw and right L298N motor-power screw |
+| Barrel jack negative screw terminal, via a breadboard | Left L298N GND and right L298N GND |
 
 </details>
 
@@ -192,8 +197,12 @@ Connect the barrel plug to the jack and wire the screw terminals below. Center c
 - With all power disconnected, compare the connections with the [Step 02 wiring picture](#connect-control-boards).
 - Check the sensor’s Qwiic-to-jumper cable reaches PCA9685 GND, VCC (3.3 V), SDA, and SCL; leave V+ and OE open.
 - Check both drivers have `5V-EN` installed and `ENA`/`ENB` jumper caps removed.
+- Check the three PWM leads use the signal row and match channels 10/9/8 to left ENA/right ENB/right ENA.
+- Check left ENB, IN3 and IN4 are tied to left GND, and left OUT3/OUT4 are open.
 - Check jack positive connects to both motor-power inputs, and jack negative connects to both L298N GND terminals.
 - Keep each driver's +5 V output separate from the other driver and the ESP32.
+- Check that the breadboard’s positive and negative groups are separate, with no short between them.
+- Confirm the PCA9685 and L298N have the shared signal-ground reference required by [Safety → DIY panel](Safety#diy-panel) before applying driver power.
 - Check wires are secure and no loose strands bridge adjacent terminals.
 
 <a id="6-connect-the-tubing"></a>
@@ -207,8 +216,15 @@ Connect the barrel plug to the jack and wire the screw terminals below. Center c
 
 [Open full-size figure](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/03-tubing-pca9685.png?v=c0d103a2155a)
 
-1. Connect the two pumps to the valve ports shown. Leave the unused pump ports open to atmosphere.
-2. Connect the valve’s **middle, flanged common port** through a tee to the MicroPressure sensor and the sensing tube.
+Use the **3 mm-ID, 5 mm-OD silicone tubing** and one tee from [Parts to buy](Parts-to-buy#sensing). Cut each run to reach without kinks or tension.
+
+1. Connect PUMP1’s **side inlet** to the valve’s **metal-end port**.
+2. Connect PUMP2’s **end outlet** to the valve’s **plastic-end port**.
+3. Connect the valve’s **middle, flanged common port** to the tee.
+4. Connect one tee branch to the MicroPressure sensor port.
+5. Connect the other branch to the sensing tube. For the GL45 arrangement, use the printed cap, sensing tube and 3 mm hose connector on [Sensing Setup](Sensing-Setup).
+
+Leave PUMP1’s end outlet and PUMP2’s side inlet open to atmosphere. Keep the sensor branch and pumps dry.
 
 The ZR370-02PM draws air through its side port and pushes it out its tubing port. Reversing motor wires does not reverse that airflow. See [Tube ports](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/hardware/tube-wiring/README.md) to identify them.
 
@@ -238,8 +254,11 @@ The ZR370-02PM draws air through its side port and pushes it out its tubing port
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/assembly/04-firmware-startup.png?v=1c1aec0d9db5" alt="Firmware setup reference: open RheoBoardOTS.ino, choose SparkFun ESP32 Thing Plus and its USB port, upload with 12 V off, and find the initialized line at 115200 baud." width="800">
 
-1. **USB power only for this step.** Follow [Install firmware](Firmware#install) for the board package and libraries, then upload. The 12 V supply stays off because startup briefly pulses the actuator outputs.
-2. Open Serial Monitor at **115200 baud**. Complete the [DIY startup check](Firmware#diy-startup-check), looking for the exact initialized line in the image.
+1. **USB power only for this step.** Open `code/firmware/RheoBoardOTS/RheoBoardOTS.ino` with the default **DIY profile**. Follow [Install firmware](Firmware#install) for the board package, libraries and upload. Leave the 12 V adapter unplugged from the wall: startup briefly pulses channels 9 and 8.
+2. Open Serial Monitor at **115200 baud**. Complete the [DIY startup check](Firmware#diy-startup-check), looking for `RheoBoardOTS initialized. Send rheo/api for supported commands.` and no hardware-initialization failure.
+3. Check for the `Qwiic button ready` message. If the button is reported missing, disconnect USB before checking its cables, then repeat startup with USB only.
+
+Some boot messages call the PCA9685 connection “header jumpers”; these are the jumper ends of the sensor’s Qwiic breakout cable in Step 02. Keep the documented cable route. Disconnect 12 V before any reset or re-upload.
 
 - [ ] Startup check passed with no HAL initialization failure; USB stays connected
 
@@ -261,8 +280,9 @@ The 12 V adapter feeds both L298N motor inputs directly, with no extra converter
 Before switching on, confirm the plug-to-jack fit described in [Step 03](#connect-the-power-wiring).
 
 1. Set the panel on a stable surface with slack in its cables and tubing.
-2. Plug the adapter into the wall. **Keep USB and 12 V connected through Step 08.**
-3. Send no command and do not press the Qwiic Button. If either pump or the valve moves, **unplug the adapter and stop**.
+2. With the adapter still unplugged from the wall, insert its barrel plug into the matching jack.
+3. Plug the adapter into the wall. **Keep USB and 12 V connected for the Step 08 test.**
+4. Send no command and do not press the Qwiic Button. If either pump or the valve moves, or a component becomes excessively hot, **unplug the adapter and stop**.
 
 **Check before continuing:**
 
@@ -279,8 +299,10 @@ Before switching on, confirm the plug-to-jack fit described in [Step 03](#connec
 
 ## Step 08: Run one REP and finish
 
-1. With **USB and 12 V connected**, follow [Firmware → First REP test](Firmware#first-rep-test) to run one REP. The log should show `#REP_END` and a sample count greater than zero.
-2. **When testing is finished**, unplug the **12 V adapter**, then disconnect **USB**.
+1. With **USB and 12 V connected**, follow [Firmware → First REP test](Firmware#first-rep-test) to run one REP and check its log.
+2. At the end of that test, unplug the **12 V adapter first**, then disconnect **USB**. The valve can remain energized after `#REP_END`; removing 12 V cuts its coil power.
+
+A completed log and positive sample count confirm controller completion, not tubing fit, pressure accuracy or calibration.
 
 - [ ] REP log complete and power disconnected
 
