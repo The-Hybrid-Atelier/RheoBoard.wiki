@@ -1,4 +1,4 @@
-**Forward pipetting** draws liquid into the tip using the first-stop stroke, then dispenses it and uses a second-stop **blow-out** to expel the remainder. It is the usual method for **water-like, low-viscosity aqueous solutions**, including:
+Use **forward pipetting** for **water-like aqueous liquids**, including:
 
 - Water
 - Dilute saline
@@ -7,21 +7,18 @@
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-recording-sequence.png?v=8e62815c3e" width="560" alt="Forward sequence: press to first stop, aspirate to rest, dispense to first stop, blow out to second stop, withdraw and release to rest before stopping recording.">
 
-**Forward:** dispense to the first stop (3a), then continue to the second stop (3b) without releasing.
-
 ## 1. Prepare the pipette and sample
 
-- Fit a clean, compatible tip and set the volume within the pipette's marked range.
+- Fit a clean, compatible tip; set the volume within the marked range.
 - For nucleotide samples, use a compatible **filtered tip**.
-- Check for leaks and keep the sensor connection dry.
-- Pre-wet the tip: fill and empty it with the sample **2–3 times before recording**.
+- Check for leaks; keep the sensor connection dry.
+- Fill and empty the tip with sample **2–3 times before recording**.
 
 💡 **Tip:** Choose the smallest compatible pipette for the volume.
 
 ## 2. Start recording
 
-- Keep the tip outside the liquid and the plunger at rest.
-- Start pressure recording in **RheoData**.
+- With the tip outside the liquid and plunger at rest, start recording in **RheoData**.
 
 ## 3. Press to the first stop
 
@@ -29,7 +26,6 @@
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-press.png" width="180" alt="Press the plunger from rest to the first stop with the empty tip outside the liquid."></td>
 <td valign="top"><ul>
-<li>Keep the tip outside the liquid.</li>
 <li>Press to the <strong>first stop only</strong> and hold.</li>
 </ul>
 <p>💡 <strong>Tip:</strong> The first stop is the first distinct increase in plunger resistance.</p>
@@ -43,9 +39,8 @@
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-immerse.png" width="180" alt="Hold the pipette upright with the tip immersed 2–3 mm below the liquid surface."></td>
 <td valign="top"><ul>
-<li>Hold the plunger at the <strong>first stop</strong>.</li>
-<li>Keep the pipette upright; immerse the tip <strong>2–3 mm</strong>, clear of the bottom.</li>
-<li>Wait <strong>2 seconds</strong> before releasing.</li>
+<li>Hold the <strong>first stop</strong>; keep the pipette upright and immerse the tip <strong>2–3 mm</strong>, clear of the bottom.</li>
+<li>Wait <strong>2 seconds</strong>.</li>
 </ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-immerse.png" width="560" alt="Hold the first stop. Immerse the tip; do not release yet"></p></td>
 </tr>
@@ -58,8 +53,7 @@
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-aspirate.png" width="180" alt="Release the plunger upward to rest while liquid rises into the submerged tip."></td>
 <td valign="top"><ul>
 <li>Keep the tip submerged and thumb on the plunger; release <strong>slowly to rest</strong>.</li>
-<li>Wait until liquid uptake finishes.</li>
-<li>Withdraw vertically without touching the source vessel wall.</li>
+<li>Let uptake finish, then withdraw vertically without touching the source vessel wall.</li>
 <li>If bubbles enter, stop recording and restart the cycle.</li>
 </ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-aspirate.png" width="560" alt="First stop → rest. Release slowly with the tip submerged"></p></td>
@@ -72,9 +66,8 @@
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-dispense.png" width="180" alt="Dispense against the receiving vessel inner wall by pressing to the first stop."></td>
 <td valign="top"><ul>
-<li>Place the tip <strong>at an angle against the receiving vessel’s inner wall</strong>, above the liquid.</li>
-<li>Press gently to the <strong>first stop</strong>; pause to let the liquid drain.</li>
-<li>Hold there without releasing before the next step.</li>
+<li>Angle the tip against the <strong>receiving vessel’s inner wall</strong>, above the liquid.</li>
+<li>Press gently to the <strong>first stop</strong>; let liquid drain. <strong>Do not release.</strong></li>
 </ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-dispense.png" width="560" alt="Rest → first stop. Dispense against the receiving wall"></p></td>
 </tr>
@@ -86,8 +79,7 @@
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-step-blowout.png" width="180" alt="Continue pressing from the first to the second stop while the tip stays at the vessel wall."></td>
 <td valign="top"><ul>
-<li>Keep the tip against the wall.</li>
-<li>Continue to the <strong>second stop</strong> to expel the remaining droplets; hold.</li>
+<li>Keep the tip at the wall; continue to the <strong>second stop</strong> to expel remaining droplets.</li>
 </ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/forward-stop-step-blowout.png" width="560" alt="First → second stop. Continue pressing; do not release between stops"></p></td>
 </tr>
@@ -117,8 +109,7 @@
 
 ## 10. Remove the tip
 
-- Support the inline adapter and remove the used tip manually.
-- Discard the tip into an appropriate waste container.
+- Support the adapter, remove the tip manually, and discard it appropriately.
 - **Do not use the pipette’s tip-ejector button with this adapter.**
 
 <details>

@@ -1,32 +1,27 @@
-**Reverse pipetting** draws extra liquid into the tip using the second-stop stroke, then dispenses to the **first stop only**, leaving excess liquid in the tip. It is useful for **viscous liquids and liquids that foam easily**, including:
+Use **reverse pipetting** for **viscous or foaming liquids**, including:
 
 - Glycerol solutions
 - Oils
 - Foaming protein or serum solutions
 - Foaming detergent solutions
 
-Leaving excess in the tip avoids blowing air into the receiving sample and helps reduce foaming.
-
-For **volatile or low-surface-tension liquids**, confirm compatibility of the pipette, adapter, tubing and sensor, and follow liquid-specific pre-wetting and timing guidance.
+For **volatile or low-surface-tension liquids**, check pipette, adapter, tubing and sensor compatibility; follow liquid-specific preparation and timing.
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-recording-sequence.png?v=74ed1ecbe8" width="560" alt="Reverse sequence: press to second stop, aspirate to rest, dispense to first stop and hold; after recording stops, expel excess to second stop and release once clear.">
 
-**Reverse:** hold the first stop after dispensing (3). Stop recording before discarding excess into waste (4a) and releasing (4b).
-
 ## 1. Prepare the pipette and sample
 
-- Fit a clean, compatible tip and set the volume within the pipette's marked range.
-- For viscous samples, use a compatible **wide-bore tip** and pipette slowly.
-- Leave room in the tip for the **extra aspirated liquid**; keep liquid out of the adapter.
-- Check for leaks and keep the sensor connection dry.
-- Pre-wet the tip: slowly fill and empty it with the sample **before recording**.
+- Fit a clean, compatible tip; set the volume within the marked range.
+- For viscous samples, use a compatible **wide-bore tip**.
+- Allow room for **excess liquid**; keep it in the tip.
+- Check for leaks; keep the sensor connection dry.
+- Slowly fill and empty the tip with sample **before recording**.
 
 💡 **Tip:** Choose the smallest compatible pipette for the volume.
 
 ## 2. Start recording
 
-- Keep the tip outside the liquid and the plunger at rest.
-- Start pressure recording in **RheoData**.
+- With the tip outside the liquid and plunger at rest, start recording in **RheoData**.
 
 ## 3. Press to the second stop
 
@@ -34,7 +29,6 @@ For **volatile or low-surface-tension liquids**, confirm compatibility of the pi
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-step-press.png" width="180" alt="Press fully from rest to the second stop while the empty tip is outside the liquid."></td>
 <td valign="top"><ul>
-<li>Keep the tip outside the liquid.</li>
 <li>Press past the first stop to the <strong>second stop</strong> and hold.</li>
 </ul>
 <p>💡 <strong>Tip:</strong> The first stop is the first distinct increase in plunger resistance.</p>
@@ -48,9 +42,8 @@ For **volatile or low-surface-tension liquids**, confirm compatibility of the pi
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-step-immerse.png" width="180" alt="Hold the plunger at the second stop and immerse the tip 2–3 mm below the surface."></td>
 <td valign="top"><ul>
-<li>Hold the plunger at the <strong>second stop</strong>.</li>
-<li>Keep the pipette upright; immerse the tip <strong>2–3 mm</strong>, clear of the bottom.</li>
-<li>Wait <strong>2 seconds</strong> before releasing.</li>
+<li>Hold the <strong>second stop</strong>; keep the pipette upright and immerse the tip <strong>2–3 mm</strong>, clear of the bottom.</li>
+<li>Wait <strong>2 seconds</strong>.</li>
 </ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-step-immerse.png" width="560" alt="Hold the second stop. Immerse the tip; do not release yet"></p></td>
 </tr>
@@ -63,8 +56,7 @@ For **volatile or low-surface-tension liquids**, confirm compatibility of the pi
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-step-aspirate.png" width="180" alt="Release from the second stop to rest while liquid rises inside the submerged tip."></td>
 <td valign="top"><ul>
 <li>Keep the tip submerged and thumb on the plunger; release <strong>slowly to rest</strong>.</li>
-<li>Wait until liquid uptake finishes; allow extra time for viscous samples.</li>
-<li>Withdraw vertically without touching the source vessel wall.</li>
+<li>Let uptake finish, then withdraw vertically without touching the source vessel wall.</li>
 <li>Stop recording if bubbles or dripping appear.</li>
 </ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-step-aspirate.png" width="560" alt="Second stop → rest. Release slowly with the tip submerged"></p></td>
@@ -77,9 +69,9 @@ For **volatile or low-surface-tension liquids**, confirm compatibility of the pi
 <tr>
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-step-dispense.png" width="180" alt="Press only to the first stop against the receiving wall, leaving visible excess liquid inside the tip."></td>
 <td valign="top"><ul>
-<li>Place the tip <strong>at an angle against the receiving vessel’s inner wall</strong>, above the liquid.</li>
+<li>Angle the tip against the <strong>receiving vessel’s inner wall</strong>, above the liquid.</li>
 <li>Press slowly to the <strong>first stop only</strong>; let the liquid drain.</li>
-<li><strong>Leave the excess in the tip; do not blow it into the receiving sample.</strong></li>
+<li><strong>Keep excess in the tip; do not blow out into the sample.</strong></li>
 </ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-step-dispense.png" width="560" alt="Rest → first stop. Leave the excess in the tip; no blow-out"></p></td>
 </tr>
@@ -92,7 +84,7 @@ For **volatile or low-surface-tension liquids**, confirm compatibility of the pi
 <td width="200"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-step-withdraw.png" width="180" alt="Withdraw the tip with retained liquid while holding the plunger at the first stop."></td>
 <td valign="top"><ul>
 <li>Hold the <strong>first stop</strong>; slide the tip about <strong>10–15 mm</strong> along the wall and withdraw.</li>
-<li>Keep holding the first stop until recording stops.</li>
+<li>Keep holding until recording stops.</li>
 </ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-step-withdraw.png" width="560" alt="Hold the first stop. Withdraw and keep holding through recording stop"></p></td>
 </tr>
@@ -115,8 +107,7 @@ For **volatile or low-surface-tension liquids**, confirm compatibility of the pi
 <td valign="top"><ul>
 <li><strong>After recording stops</strong>, move the tip to a waste vessel.</li>
 <li>Press to the <strong>second stop</strong> to expel the excess.</li>
-<li>Hold the second stop while withdrawing.</li>
-<li>Once clear, release slowly to rest.</li>
+<li>Hold while withdrawing; once clear, release slowly to rest.</li>
 </ul>
 <p><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/portable/protocol/reverse-stop-step-waste.png" width="560" alt="First → second → rest. Waste only: press, withdraw, then release when clear"></p></td>
 </tr>
@@ -124,8 +115,7 @@ For **volatile or low-surface-tension liquids**, confirm compatibility of the pi
 
 ## 10. Remove the tip
 
-- Support the inline adapter and remove the used tip manually.
-- Discard the tip into an appropriate waste container.
+- Support the adapter, remove the tip manually, and discard it appropriately.
 - **Do not use the pipette’s tip-ejector button with this adapter.**
 
 <details>
