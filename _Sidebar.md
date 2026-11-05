@@ -49,6 +49,5 @@
 ### About
 
 - [Certification](Certification)
-- [Disclaimer](Disclaimer)
 - [Versions](Versions)
 - [Citation and Acknowledgements](Citation-and-Acknowledgements)

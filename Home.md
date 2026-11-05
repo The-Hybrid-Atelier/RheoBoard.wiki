@@ -18,8 +18,10 @@ Hardware designs are CERN-OHL-W-2.0. Firmware is MIT. Documentation is [CC BY-SA
 
 The current version is version 1. This is the same version certified by OSHWA as [US002865](https://certification.oshwa.org/us002865.html). See [Certification](Certification).
 
-## Author
+## Authors
 
-Created and maintained by [Charlie Vuong](https://charlie-vuong.com) (The Hybrid Atelier at UT Arlington).
+This project was created and maintained by [Cesar Torres](https://www.cearto.com) and [Charlie Vuong](https://charlie-vuong.com/) (The Hybrid Atelier at UT Arlington).
+
+> **RheoBoard is part of [Rheoverse](https://rheoverse.cearto.com/)**, the public platform for the NSF CAREER project “Towards Interactive Sensor-Driven Tools for Exploring, Replicating, and Sharing Material Recipes” ([Award 2543683](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2543683)).
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/hybrid-atelier-logo.png" alt="The Hybrid Atelier, The University of Texas at Arlington" width="96">
