@@ -16,7 +16,9 @@ Print list for one RheoBoardOTS DIY panel with two pumps and one valve.
 
 ### Qwiic Button holder
 
-The [built panel](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-built-panel.jpg) also has one Qwiic Button holder. Its STL is missing from the panel CAD folder.
+<a href="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-built-panel.jpg"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/qwiic-button-holder-on-panel.png" width="340" alt="Close-up of the built panel showing the yellow Qwiic Button on its red board, seated in the purple printed holder"></a>
+
+The purple holder surrounds the Qwiic Button board. Its STL is missing from the panel CAD folder.
 
 ### Layout
 
@@ -25,6 +27,8 @@ The [built panel](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/Rheo
 The ESP32 and PCA9685 positions are reversed between the two views.
 
 ### Plates to print
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/two-l298n-base-plate.png" width="650" alt="Angled view of the bare two-L298N base plate showing its mounting-hole pattern and thin edge">
 
 Print one [two-L298N base plate](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/part_01_large_two_L298N.stl), 218 × 208 × 3 mm.
 
