@@ -16,11 +16,11 @@
 #### RheoBoard PCB
 
 - [RheoBoard_v1.05](RheoBoard_v1.05)
-  - [BOM](BOM#v105-assembly-package)
-  - [PCB Design](RheoBoard_v1#v105-files-and-libraries)
-- [RheoBoard_v2(under-developing)](RheoBoard_v2%28under-developing%29)
-  - [BOM](BOM#v2-components)
+  - [BOM](BOM)
   - [PCB Design](PCB-Design)
+- [RheoBoard_v2(under-developing)](RheoBoard_v2%28under-developing%29)
+  - [BOM](RheoBoard_v2-BOM)
+  - [PCB Design](RheoBoard_v2-PCB-Design)
 
 #### RheoPipette - Portable
 
