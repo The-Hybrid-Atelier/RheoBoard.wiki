@@ -7,15 +7,17 @@ Building v1.05? Use the [v1.05 KiCad BOM and assembly package](RheoBoard_v1.05-B
 
 | Item | File | Use |
 |---|---|---|
-| Purchasing BOM | [BOM_RheoBoard_v2.xlsx](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/BOM/BOM_RheoBoard_v2.xlsx) | Choose parts, set the board quantity and enter unit prices to calculate the parts cost. |
+| Purchasing BOM | [BOM_RheoBoard_v2.xlsx](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/BOM/BOM_RheoBoard_v2.xlsx) | Reviewed purchasing part numbers, order quantities and USD unit prices for five boards. |
 | Design BOM | [RheoBoard_v2-design-BOM.csv](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/files/RheoBoard_v2-design-BOM.csv) | Look up schematic part numbers, reference designators and quantities for one board. |
 | Bare-board artwork | [Gerber layers](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v2/Manufacturing/Gerber) · [NC drill files](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v2/Manufacturing/NC-Drill) | View the copper, solder mask, silkscreen and drill patterns. |
 
-Each board uses **120 electronic components, two ZR370-02PM pumps and two external FA0520E valves**. For five boards, that is 600 electronic components, 10 pumps and 10 valves. The valve connectors at J8 and J9 count toward the 120. The 11 bare test pads are etched into the PCB.
+**Parts for five boards cost an estimated US$334.16**, or **US$66.83 per board**, at November 24, 2026 catalog prices. This covers the electronics ($235.96), 10 ZR370-02PM pumps ($71.60) and 10 external FA0520E valves ($26.60). PCB fabrication, assembly, shipping and tax are additional.
+
+Each board uses 120 electronic components, two pumps and two valves. The estimate includes 20 valve headers for J8 and J9 to meet the supplier minimum. Five boards use 10 of them. The 11 bare test pads per board are etched into the copper.
 
 ## Full component reference
 
-The [purchasing workbook](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/BOM/BOM_RheoBoard_v2.xlsx) lists 43 parts groups. It identifies nine v1.05 purchasing entries that cover 24 positions per v2 build. Filter **Selection** to **Review** for the inductors, flyback diodes, green LEDs and two capacitor groups that need a footprint, rating or tolerance check.
+The [purchasing workbook](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/BOM/BOM_RheoBoard_v2.xlsx) prices all 43 parts groups. Its **Part review** tab documents six reviewed groups, including five that still need a fit or electrical check. The component list below gives the original Altium part numbers.
 
 <details>
 <summary>View the component list by reference designator</summary>
