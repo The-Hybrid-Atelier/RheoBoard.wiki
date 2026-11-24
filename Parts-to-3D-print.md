@@ -22,6 +22,12 @@ Download the STL files from [`RheoBoardOTS_CAD`](https://github.com/The-Hybrid-A
 
 Use `pump_holder1.stl` twice, one for each pump. `pump_holder2.stl` remains in the CAD folder; it is not an additional required print in this list. `part_03_valve_bracket_1.stl` is an identical copy of `valve_bracket.stl`; print only one bracket in total.
 
+### Shared FA0520E valve holder
+
+RheoBoardOTS DIY and all RheoBoard PCB revisions share this three-sided holder for the FA0520E valve. Use SolidCraft 0.30.1 to edit the feature history, the STEP model for CAD interchange, or the STL for printing. The zip-tied bracket shown in the DIY assembly photos is listed separately in the print table above.
+
+[SolidCraft 0.30.1 project](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/mechanical/valve-holder/FA0520E-valve-holder.sc) · [STEP model](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/mechanical/valve-holder/FA0520E-valve-holder.step) · [Printable STL](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/mechanical/valve-holder/FA0520E-valve-holder.stl)
+
 ### Qwiic Button holder
 
 The [built panel photo](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-built-panel.jpg) shows **one Qwiic Button holder**. Its printable file is not included in the current CAD folder, so it is not part of the nine downloadable pieces above.

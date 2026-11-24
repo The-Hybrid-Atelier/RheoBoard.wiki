@@ -1,5 +1,11 @@
 The current custom PCB revision is v1.05, within repository version 1: a prototype, 1.6 mm thick, with two copper layers. The board carries power regulation, drivers for two pumps and two external valves, an MPRLS pressure sensor, and Qwiic connectors. The ESP32 Thing Plus is the master controller, and it connects over Qwiic.
 
+## FA0520E valve holder
+
+All RheoBoard PCB revisions and RheoBoardOTS DIY share this valve-holder design. Four low stops locate three sides of the metal valve frame and leave the plastic head open.
+
+[SolidCraft 0.30.1 project](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/mechanical/valve-holder/FA0520E-valve-holder.sc) · [STEP model](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/mechanical/valve-holder/FA0520E-valve-holder.step) · [Printable STL](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/mechanical/valve-holder/FA0520E-valve-holder.stl)
+
 ## v1.05 files and libraries
 
 Open `RheoBoard_v1.05.kicad_pro` in KiCad 10. The project uses one schematic sheet.
