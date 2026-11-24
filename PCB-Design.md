@@ -64,7 +64,9 @@ At **U9** or **U10**, use double-sided tape to attach the holder over the round 
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/fa0520e-valve-holder-on-pcb-v105.png" width="960" alt="Top view of the v1.05 PCB locating U9 and U10, with an angled detail showing the empty holder at U9 and a simplified valve seated at U10 with its white head extending past the board edge.">
 
-[SolidCraft 0.30.1](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.sc) · [STEP](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.step) · [Printable STL](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.stl) · [Print guide](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Parts-to-3D-print#shared-fa0520e-valve-holder)
+This holder was designed in SolidCraft.
+
+[Printable STL](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.stl) · [Print guide](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Parts-to-3D-print#shared-fa0520e-valve-holder)
 
 ## PCB layout
 
