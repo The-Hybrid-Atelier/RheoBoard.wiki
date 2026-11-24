@@ -2,11 +2,11 @@ RheoBoard project version 1 is certified by OSHWA as [US002865](https://certific
 
 ## Current PCB
 
-**[RheoBoard v2](RheoBoard_v2)** is the assembled and tested Altium Designer board. See [PCB Design](PCB-Design) for the board marking, project and schematics.
+**[RheoBoard v2](RheoBoard_v2%28under-developing%29)** is the assembled and tested Altium Designer board. See [PCB Design](PCB-Design) for the board marking, project and schematics.
 
 ## Earlier revisions
 
-- [v1.05](RheoBoard_v1) — KiCad 10 design with [fabrication and assembly files](BOM#v105-assembly-package).
+- [v1.05](RheoBoard_v1.05) — KiCad 10 design with [fabrication and assembly files](BOM#v105-assembly-package).
 - [v1](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1) — original KiCad design.
 - [Earlier Altium project](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/7b488b7e0867bf857df016b13881cf4e57572d25/RheoBoard_PCB/RheoBoard_V2/RheoBoard_V1.PrjPcb) — v1 design snapshot.
 - [v0.05 Altium import](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v0.05-altium).

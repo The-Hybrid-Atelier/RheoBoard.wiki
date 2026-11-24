@@ -10,7 +10,7 @@ RheoBoardOTS - DIY uses two air pumps, one valve, an ESP32 with BLE, and a Qwiic
 
 **Next:** [Parts to buy](Parts-to-buy).
 
-## [RheoBoard v2 - PCB](RheoBoard_v2)
+## [RheoBoard v2 - PCB](RheoBoard_v2%28under-developing%29)
 
 The assembled and tested v2 board has two pump channels and connectors for two external valves. Look for the `RheoBoard_V2` marking on the PCB.
 
