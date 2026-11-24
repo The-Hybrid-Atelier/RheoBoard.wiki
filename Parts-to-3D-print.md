@@ -9,16 +9,10 @@ Print list for one RheoBoardOTS DIY panel with two pumps and one valve.
 | Valve bracket | **1** | [`valve_bracket.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/valve_bracket.stl) |
 | ESP32 Thing Plus tray | **1** | [`ESP32_ThingPlus_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/ESP32_ThingPlus_tray.stl) |
 | L298N driver tray | **2** | [`L298N_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/L298N_tray.stl) |
-| MicroPressure sensor tray | **1** | [`MicroPressure_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/MicroPressure_tray.stl) |
+| MicroPressure sensor and Qwiic Button tray | **2** | [`MicroPressure_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/MicroPressure_tray.stl) |
 | PCA9685 driver tray | **1** | [`PCA9685_ServoDriver_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/PCA9685_ServoDriver_tray.stl) |
 
-**9 printed pieces from 7 files.**
-
-### Qwiic Button holder
-
-<a href="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-built-panel.jpg"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/qwiic-button-holder-on-panel.png" width="340" alt="Close-up of the built panel showing the yellow Qwiic Button on its red board, seated in the purple printed holder"></a>
-
-The purple holder surrounds the Qwiic Button board. Its STL is missing from the panel CAD folder.
+**10 printed pieces from 7 files.**
 
 ### Layout
 
@@ -51,9 +45,13 @@ Print the trays and valve holder flat side down at 100% scale in millimetres.
 
 [L298N driver tray](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/L298N_tray.stl) · **2 copies** · 62 × 50 × 5 mm. The 45 × 45 mm pocket has side cutouts for the motor terminals.
 
+<a id="qwiic-button-holder"></a>
+
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/MicroPressure_tray_with_module.png" width="720" alt="SparkFun MicroPressure seated in its tray, angled view and top view">
 
-[MicroPressure tray](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/MicroPressure_tray.stl) · **1 copy** · 44.4 × 32.4 × 5 mm. Qwiic connectors face the open edges.
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/Qwiic_Button_in_MicroPressure_tray.png" width="720" alt="Angled and top views of the Qwiic Button seated in the shared MicroPressure tray">
+
+[MicroPressure tray](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/MicroPressure_tray.stl) · **2 copies** · 44.4 × 32.4 × 5 mm. Print one for the MicroPressure sensor and one for the Qwiic Button. Face the Qwiic connectors toward the open edges.
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/PCA9685_ServoDriver_tray_with_module.png" width="720" alt="Adafruit PCA9685 servo driver seated in its tray, angled view and top view">
 
