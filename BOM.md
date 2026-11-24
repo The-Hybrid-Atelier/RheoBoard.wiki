@@ -7,7 +7,7 @@ Building the KiCad v1.05 board? [Open the v1.05 BOM, placement file and ordering
 
 Quantities are for one RheoBoard v2. The Altium design contains **120 electronic component positions**, **two board-mounted pumps**, **two external valves** and **11 bare test pads**. Part numbers describe the design. Check the package notes before ordering replacements for the tested board.
 
-[Download the v2 design BOM (CSV)](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/files/RheoBoard_v2-design-BOM.csv) · [Main schematic](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v2/Altium/MAIN.SchDoc) · [Power schematic](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v2/Altium/POWER.SchDoc) · [v2 PCB Design](RheoBoard_v2-PCB-Design)
+[Download the v2 design BOM (CSV)](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/files/RheoBoard_v2-design-BOM.csv) · [Main schematic](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v2/Altium/MAIN.SchDoc) · [Power schematic](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v2/Altium/POWER.SchDoc) · [v2 PCB Design](PCB-Design)
 
 ### Control, sensing and power
 

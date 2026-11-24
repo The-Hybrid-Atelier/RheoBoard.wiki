@@ -6,4 +6,4 @@ The Altium BOM lists quantities, part numbers, PCB references and package notes 
 
 [Control, sensing and power](BOM#control-sensing-and-power) · [Drivers and indicators](BOM#drivers-and-indicators) · [Connectors and switches](BOM#connectors-switches-and-test-points) · [Capacitors](BOM#capacitors) · [Resistors](BOM#resistors-0805) · [Pumps and external valves](BOM#pumps-external-valves-and-bare-pads)
 
-[v2 overview](RheoBoard_v2%28under-developing%29) · [v2 PCB Design](RheoBoard_v2-PCB-Design)
+[v2 overview](RheoBoard_v2%28under-developing%29) · [v2 PCB Design](PCB-Design)

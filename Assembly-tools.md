@@ -18,7 +18,7 @@
 
 ## PCB
 
-- Use Altium Designer for the current [v2 PCB](RheoBoard_v2-PCB-Design). The earlier v1.05 project opens in KiCad 10.
+- Use Altium Designer for the current [v2 PCB](PCB-Design). The earlier v1.05 project opens in KiCad 10.
 - Multimeter and current-limited 12 V supply for unloaded checks.
 - Soldering iron and solder for separately fitted parts. See the [v1.05 assembly package](RheoBoard_v1.05-BOM#v105-assembly-package) if building that revision.
 

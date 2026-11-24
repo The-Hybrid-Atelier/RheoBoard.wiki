@@ -7,7 +7,7 @@ The sketch is [`RheoBoardOTS.ino`](https://github.com/The-Hybrid-Atelier/RheoBoa
 | Hardware | Firmware |
 |---|---|
 | RheoBoardOTS - DIY | `code/firmware/RheoBoardOTS`; default DIY profile. Install instructions below. |
-| Current v2 PCB | PCA9685 I²C address `0x55`. Pumps use channels 14 and 15. Valves use channels 4 and 5. The published DIY and original-v1 sketches target `0x40`. [PCB Design](RheoBoard_v2-PCB-Design) |
+| Current v2 PCB | PCA9685 I²C address `0x55`. Pumps use channels 14 and 15. Valves use channels 4 and 5. The published DIY and original-v1 sketches target `0x40`. [PCB Design](PCB-Design) |
 | Original v1 PCB | Dedicated [`code/RheoBoardPCB`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/RheoBoardPCB), using both valves and four PCB buttons. Follow that folder's build and connection instructions. |
 | Earlier v1.05 PCB | PWM0–PWM4 drive the pumps and PWM5–PWM6 drive the valves. PWM8–PWM10 are unconnected. The published sketches use different mappings. |
 | RheoPipette | The DIY and PCB sketches are not the portable recording program. Use the [portable protocols](Protocol) for the measurement sequence. |

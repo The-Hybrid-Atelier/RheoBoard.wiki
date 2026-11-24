@@ -17,7 +17,7 @@ The current custom PCB is **v2**. The repository release is **version 1**. [Vers
 - **12 V** input at J6. The pump rail is **4.5 V** and the valve rail is **6 V** nominal.
 - Two ZR370 pumps and two FA0520E valves. The external valves connect at **J8** and **J9**.
 
-[Altium project and board layout](RheoBoard_v2-PCB-Design) · [Firmware compatibility](Firmware#firmware-compatibility)
+[Altium project and board layout](PCB-Design) · [Firmware compatibility](Firmware#firmware-compatibility)
 
 ## RheoPipette - Portable
 

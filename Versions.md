@@ -2,7 +2,7 @@ RheoBoard project version 1 is certified by OSHWA as [US002865](https://certific
 
 ## Current PCB
 
-**[RheoBoard v2](RheoBoard_v2%28under-developing%29)** is the assembled and tested Altium Designer board. See [PCB Design](RheoBoard_v2-PCB-Design) for the board marking, project and schematics.
+**[RheoBoard v2](RheoBoard_v2%28under-developing%29)** is the assembled and tested Altium Designer board. See [PCB Design](PCB-Design) for the board marking, project and schematics.
 
 ## Earlier revisions
 

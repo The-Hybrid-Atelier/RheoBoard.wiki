@@ -24,4 +24,4 @@ The older SMT-only BOM and CPL outside the JLCPCB order folder omit the five thr
 
 [Earlier revisions](Versions).
 
-**Next:** [PCB Design](PCB-Design).
+**Next:** [PCB Design](RheoBoard_v1.05-PCB-Design).
