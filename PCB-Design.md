@@ -2,7 +2,9 @@
 
 ## v2 Altium project
 
-The public downloads below cover earlier revisions. If you have the v2 design, open `RheoBoard_PCB/RheoBoard_v2/Altium/RheoBoard_v2.PrjPcb` in Altium Designer. Keep the entire `Altium` folder together when copying the project.
+**[Download the RheoBoard v2 Altium project (ZIP)](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/RheoBoard_v2-Altium.zip)** · [Browse the design files on GitHub](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v2/Altium)
+
+Extract the ZIP and open `RheoBoard_v2/Altium/RheoBoard_v2.PrjPcb` in Altium Designer. Keep the `Altium` folder together so the project can find its schematics, PCB and parts library.
 
 | To inspect | Open in the project |
 | --- | --- |
