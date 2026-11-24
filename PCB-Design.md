@@ -18,6 +18,7 @@ Extract the ZIP and open `RheoBoard_v2/Altium/RheoBoard_v2.PrjPcb` in Altium Des
 | System overview (eight original linked images are missing) | [RheoBoard_v2.SchDoc](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v2/Altium/RheoBoard_v2.SchDoc) |
 | PCB layout | [RheoBoard_v2.PcbDoc](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v2/Altium/RheoBoard_v2.PcbDoc) |
 | Symbols and footprints | [RheoBoard_v2.IntLib](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v2/Altium/RheoBoard_v2.IntLib) |
+| Board STEP model | [RheoBoard_v2.step](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/3D/RheoBoard_v2.step) · [3D preview](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/Previews/RheoBoard_v2-STEP.png) |
 
 ## Schematic
 
@@ -89,21 +90,30 @@ S1 is a Honeywell MPRLS0025PA00001A, a **25 psi absolute** pressure sensor on th
 
 The FA0520E valves connect to J8 and J9. Print one holder per valve and seat the white head at the open end. The holder was designed in SolidCraft.
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/FA0520E_valve_holder_with_valve.png" width="640" alt="Angled and top views of the FA0520E valve seated in its three-sided holder">
+<a href="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/Previews/fa0520e-valve-holder-on-pcb-v2.png"><img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/Previews/fa0520e-valve-holder-on-pcb-v2.png" width="960" alt="J8 and J9 on the v2 board, beside the empty FA0520E holder and one valve seated in it"></a>
 
 [Printable STL](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.stl) · [Print guide](Parts-to-3D-print#shared-fa0520e-valve-holder)
 
 ## PCB layout
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/pcb-v2-copper-layers.png" width="1100" alt="Top and bottom copper of the RheoBoard v2 Altium layout, with the RheoBoard_V2 board marking visible">
+<a href="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/Previews/v2-copper-routing.png"><img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/Previews/v2-copper-routing.png" width="1000" alt="Top copper in red and bottom copper in blue, both viewed from the component side at the same scale"></a>
 
 Top and bottom copper are shown at the same scale, both viewed from the component side.
 
 ## Board top view
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/pcb-v2-connector-locations.png" width="960" alt="Component-side map of RheoBoard v2 showing the 12 V jack, Qwiic ports, headers, pumps, valve connectors and pressure sensor">
+<a href="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/Previews/v2-board-overview.png"><img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/Previews/v2-board-overview.png" width="900" alt="Component-side view of the 136.04 × 88.34 mm RheoBoard v2 with the two pumps and valve connectors"></a>
+
+<details>
+<summary>Angled assembly view</summary>
+
+<a href="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/Previews/v2-board-perspective.png"><img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/Previews/v2-board-perspective.png" width="1000" alt="Angled view of RheoBoard v2 showing the two pumps and external valve connectors J8 and J9"></a>
+
+</details>
 
 ## Connectors
+
+[Connector location map](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/pcb-v2-connector-locations.png)
 
 | Board reference | Connection | Pins |
 | --- | --- | --- |
@@ -116,7 +126,9 @@ Top and bottom copper are shown at the same scale, both viewed from the componen
 
 ## Outline and fabrication
 
-**136.04 × 88.34 mm** · **2 copper layers**. The [Altium PCB file](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v2/Altium/RheoBoard_v2.PcbDoc) contains the board outline and routing. A matching set of v2 Gerbers, drill files and assembly files has not been published.
+**136.04 × 88.34 mm** · **2 copper layers**. The [Altium PCB file](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v2/Altium/RheoBoard_v2.PcbDoc) contains the board outline and routing.
+
+[Gerber layers](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v2/Manufacturing/Gerber) · [NC drill files](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v2/Manufacturing/NC-Drill) · [Bare-board preview](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/Previews/RheoBoard_v2-Gerber.png)
 
 ## Earlier revisions
 

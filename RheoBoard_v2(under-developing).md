@@ -2,9 +2,9 @@
 
 ## v2 board overview
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/pcb-v2-connector-locations.png" width="960" alt="Component-side view showing the 12 V jack at J6, both pump positions, the valve outputs at J8 and J9, the pressure sensor and the Qwiic ports">
+<a href="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/Previews/v2-board-perspective.png"><img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/Previews/v2-board-perspective.png" width="1000" alt="Angled view of RheoBoard v2 showing the two pumps and external valve connectors J8 and J9"></a>
 
-Connect regulated 12 V at J6. Valve 1 plugs into J8 and valve 2 into J9. The external controller shares the sensor’s 3.3 V I²C bus through the Qwiic ports. [Connector pinouts](PCB-Design#connectors)
+Connect regulated 12 V at J6. Valve 1 plugs into J8 and valve 2 into J9. The external controller shares the sensor’s 3.3 V I²C bus through the Qwiic ports. [Board top view](PCB-Design#board-top-view) · [Connector pinouts](PCB-Design#connectors)
 
 ## Schematic and board layout
 
