@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="572" viewBox="0 0 920 572" role="img" aria-labelledby="title desc">
+  <title id="title">RheoBoard v2 circuit overview</title>
+  <desc id="desc">Power distribution from J6 and I²C control of the pressure sensor, LEDs, valves and pumps.</desc>
+  <rect width="920" height="572" fill="white" />
+  <text x="18" y="32.36" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#152a35">Power distribution</text>
+  <text x="760" y="29.8" font-size="15" font-family="Arial, Helvetica, sans-serif" font-weight="normal" fill="#405866">POWER.SchDoc</text>
+  <polyline points="18,45 902,45" fill="none" stroke="#c8d4d7" stroke-width="1" stroke-linejoin="round" />
+  <polyline points="179,144 218,144" fill="none" stroke="#516c77" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="218,81 218,207" fill="none" stroke="#516c77" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="218,81 263,81" fill="none" stroke="#516c77" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="518,81 561,81" fill="none" stroke="#516c77" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="261,81 254,77 254,85" fill="#516c77" />
+  <polygon points="559,81 552,77 552,85" fill="#516c77" />
+  <polyline points="218,144 263,144" fill="none" stroke="#516c77" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="518,144 561,144" fill="none" stroke="#516c77" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="261,144 254,140 254,148" fill="#516c77" />
+  <polygon points="559,144 552,140 552,148" fill="#516c77" />
+  <polyline points="218,207 263,207" fill="none" stroke="#516c77" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="518,207 561,207" fill="none" stroke="#516c77" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="261,207 254,203 254,211" fill="#516c77" />
+  <polygon points="559,207 552,203 552,211" fill="#516c77" />
+  <circle cx="218" cy="144" r="3" fill="#516c77" />
+  <rect x="18" y="117" width="162" height="54" rx="6" fill="#f1f5f6" stroke="#aec1c7" />
+  <text x="31" y="139.12" font-size="16" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#152a35">12 V DC input</text>
+  <text x="31" y="159.48" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="normal" fill="#405866">J6 · D8 input FET</text>
+  <rect x="263" y="54" width="255" height="54" rx="6" fill="#f1f5f6" stroke="#aec1c7" />
+  <text x="276" y="76.12" font-size="16" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#152a35">U4 · TPS56339</text>
+  <text x="276" y="96.48" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="normal" fill="#405866">Buck regulator</text>
+  <rect x="263" y="117" width="255" height="54" rx="6" fill="#f1f5f6" stroke="#aec1c7" />
+  <text x="276" y="139.12" font-size="16" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#152a35">U2 · TPS563203</text>
+  <text x="276" y="159.48" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="normal" fill="#405866">Buck regulator</text>
+  <rect x="263" y="180" width="255" height="54" rx="6" fill="#f1f5f6" stroke="#aec1c7" />
+  <text x="276" y="202.12" font-size="16" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#152a35">U3 · TPS563203</text>
+  <text x="276" y="222.48" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="normal" fill="#405866">Buck regulator</text>
+  <rect x="561" y="54" width="341" height="54" rx="6" fill="#eaf4f3" stroke="#89b7b3" />
+  <text x="574" y="76.12" font-size="16" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#166663">3.3 V</text>
+  <text x="574" y="96.48" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="normal" fill="#405866">Pressure sensor and Qwiic ports</text>
+  <rect x="561" y="117" width="341" height="54" rx="6" fill="#eaf4f3" stroke="#89b7b3" />
+  <text x="574" y="139.12" font-size="16" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#166663">4.5 V</text>
+  <text x="574" y="159.48" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="normal" fill="#405866">Pump supply and PCA9685 VDD</text>
+  <rect x="561" y="180" width="341" height="54" rx="6" fill="#eaf4f3" stroke="#89b7b3" />
+  <text x="574" y="202.12" font-size="16" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#166663">6 V</text>
+  <text x="574" y="222.48" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="normal" fill="#405866">Valve supply on J8 and J9</text>
+  <text x="18" y="284.36" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#152a35">I²C and PWM control</text>
+  <text x="760" y="281.8" font-size="15" font-family="Arial, Helvetica, sans-serif" font-weight="normal" fill="#405866">MAIN.SchDoc</text>
+  <polyline points="18,297 902,297" fill="none" stroke="#c8d4d7" stroke-width="1" stroke-linejoin="round" />
+  <polyline points="212,387 249,387" fill="none" stroke="#516c77" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="249,341 249,450" fill="none" stroke="#516c77" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="249,341 284,341" fill="none" stroke="#516c77" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="249,450 284,450" fill="none" stroke="#516c77" stroke-width="2" stroke-linejoin="round" />
+  <circle cx="249" cy="387" r="3" fill="#516c77" />
+  <rect x="18" y="360" width="194" height="54" rx="6" fill="#eaf2f8" stroke="#a2bed3" />
+  <text x="31" y="382.12" font-size="16" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#225880">I²C bus · SDA / SCL</text>
+  <text x="31" y="402.48" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="normal" fill="#405866">J2 and Qwiic J1, J3–J5</text>
+  <rect x="284" y="314" width="233" height="54" rx="6" fill="#eaf2f8" stroke="#a2bed3" />
+  <text x="297" y="336.12" font-size="16" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#225880">S1 · MPRLS</text>
+  <text x="297" y="356.48" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="normal" fill="#405866">Absolute pressure sensor</text>
+  <rect x="284" y="423" width="233" height="54" rx="6" fill="#eaf2f8" stroke="#a2bed3" />
+  <text x="297" y="445.12" font-size="16" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#225880">U1 · PCA9685</text>
+  <text x="297" y="465.48" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="normal" fill="#405866">PWM controller · I²C 0x55</text>
+  <polyline points="517,450 558,450" fill="none" stroke="#516c77" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="558,384 558,516" fill="none" stroke="#516c77" stroke-width="2" stroke-linejoin="round" />
+  <polyline points="558,384 594,384" fill="none" stroke="#516c77" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="592,384 585,380 585,388" fill="#516c77" />
+  <polyline points="558,450 594,450" fill="none" stroke="#516c77" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="592,450 585,446 585,454" fill="#516c77" />
+  <polyline points="558,516 594,516" fill="none" stroke="#516c77" stroke-width="2" stroke-linejoin="round" />
+  <polygon points="592,516 585,512 585,520" fill="#516c77" />
+  <circle cx="558" cy="450" r="3" fill="#516c77" />
+  <rect x="594" y="357" width="308" height="54" rx="6" fill="#fbf2e9" stroke="#d5baa1" />
+  <text x="607" y="379.12" font-size="16" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#874c19">PWM 0–3 · Onboard LEDs</text>
+  <text x="607" y="399.48" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="normal" fill="#405866">MOSFETs D1, D3, D5, D7</text>
+  <rect x="594" y="423" width="308" height="54" rx="6" fill="#fbf2e9" stroke="#d5baa1" />
+  <text x="607" y="445.12" font-size="16" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#874c19">PWM 4–5 · Valves</text>
+  <text x="607" y="465.48" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="normal" fill="#405866">MOSFETs D15, D14 → J8, J9</text>
+  <rect x="594" y="489" width="308" height="54" rx="6" fill="#fbf2e9" stroke="#d5baa1" />
+  <text x="607" y="511.12" font-size="16" font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="#874c19">PWM 14–15 · Pumps</text>
+  <text x="607" y="531.48" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="normal" fill="#405866">MOSFETs D21, D20 → pumps 1, 2</text>
+</svg>
