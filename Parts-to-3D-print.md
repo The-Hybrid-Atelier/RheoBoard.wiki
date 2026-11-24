@@ -1,13 +1,5 @@
 Print these parts for **one current RheoBoardOTS DIY panel**, with two pumps, one valve, two L298N modules and one PCA9685 board. Use the quantities below with [Parts to buy](Parts-to-buy) and [Assembly instructions](Assembly-instructions).
 
-## Shared FA0520E valve holder
-
-RheoBoardOTS DIY and all RheoBoard PCB revisions share this holder. Print the STL in millimetres at 100% scale, flat side down. The photographed DIY panel uses the zip-tied valve bracket listed under [Print these](#print-these).
-
-**[Download the SolidCraft 0.30.1 project (.sc)](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.sc)** · [STEP model](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.step) · [Printable STL](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.stl)
-
-<a href="https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/mechanical/valve-holder/FA0520E-valve-holder.stl"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/fa0520e-valve-holder.png" width="420" alt="FA0520E valve holder with a flat base and four raised stops around three sides"></a>
-
 ## Print these
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-labeled-overview.png?v=b43b52849bda" width="480" alt="Labeled overview of the RheoBoardOTS panel">
@@ -59,7 +51,7 @@ Print **1 copy** of the two-L298N plate below. The one-L298N plate is not used f
 
 ### Trays
 
-Print **five trays**: one ESP32 tray, two L298N trays, one MicroPressure tray and one PCA9685 tray. Each picture below is a CAD view of a board in its tray; the electronics are purchased parts.
+The photographed DIY panel uses **five electronics trays**: one ESP32 tray, two L298N trays, one MicroPressure tray and one PCA9685 tray.
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/ESP32_ThingPlus_tray_with_module.png" width="720" alt="ESP32 Thing Plus seated in its tray, angled view and top view">
 
@@ -78,6 +70,16 @@ SparkFun Qwiic MicroPressure. The Qwiic connectors line up with the two open edg
 Adafruit PCA9685 servo driver. The terminal block lines up with the notch. The servo headers are on the opposite edge. Print **1 copy** of [`PCA9685_ServoDriver_tray.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/PCA9685_ServoDriver_tray.stl). Mesh size 69.2 × 44.4 × 5 mm.
 
 The tray dimensions above are mesh bounding-box sizes. Orient each tray with its flat underside on the build plate; the STL coordinate axes do not all use Z for tray thickness. Confirm the displayed size in millimetres before slicing.
+
+#### Shared FA0520E valve holder
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/FA0520E_valve_holder_with_valve.png" width="720" alt="Angled and top views of a simplified FA0520E valve seated in the printed holder, with its white plastic head facing the open end">
+
+RheoBoardOTS DIY and all RheoBoard PCB revisions share this holder. The four stops locate the metal frame, with the white plastic head at the open end. Print **1 copy per valve** of [`FA0520E-valve-holder.stl`](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.stl), flat side down at 100% scale in millimetres. Holder size 18.6 × 14.1 × 4 mm.
+
+[Edit the SolidCraft 0.30.1 project](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.sc) · [Download the STEP model](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.step)
+
+The photographed DIY panel uses the zip-tied valve bracket listed under [Parts to print](#parts-to-print).
 
 ### GL45 sensing parts
 
