@@ -1,4 +1,4 @@
-The sketch is [`RheoBoardOTS.ino`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/RheoBoardOTS/RheoBoardOTS.ino) in [`RheoBoardOTS`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware/RheoBoardOTS). It is the RheoBoardOTS DIY controller. Use Arduino IDE 2.x and the board **SparkFun ESP32 Thing Plus**. The DIY pin mapping is incompatible with the v1.05 PCB. That board's PCA9685 uses PWM0–PWM4 for pumps and PWM5–PWM6 for valves. PWM8–PWM10 on that board are unconnected.
+The sketch is [`RheoBoardOTS.ino`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/code/firmware/RheoBoardOTS/RheoBoardOTS.ino) in [`RheoBoardOTS`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/firmware/RheoBoardOTS). It is the RheoBoardOTS DIY controller. Use Arduino IDE 2.x and the board **SparkFun ESP32 Thing Plus**.
 
 <a id="firmware-compatibility"></a>
 
@@ -7,8 +7,9 @@ The sketch is [`RheoBoardOTS.ino`](https://github.com/The-Hybrid-Atelier/RheoBoa
 | Hardware | Firmware |
 |---|---|
 | RheoBoardOTS - DIY | `code/firmware/RheoBoardOTS`; default DIY profile. Install instructions below. |
+| Current v2 PCB | PCA9685 I²C address `0x55`. Pumps use channels 14 and 15. Valves use channels 4 and 5. The published DIY and original-v1 sketches target `0x40`. [PCB Design](PCB-Design) |
 | Original v1 PCB | Dedicated [`code/RheoBoardPCB`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/RheoBoardPCB), using both valves and four PCB buttons. Follow that folder's build and connection instructions. |
-| v1.05 PCB | Neither sketch above supports this revision's output mapping. |
+| Earlier v1.05 PCB | PWM0–PWM4 drive the pumps and PWM5–PWM6 drive the valves. PWM8–PWM10 are unconnected. The published sketches use different mappings. |
 | RheoPipette | The DIY and PCB sketches are not the portable recording program. Use the [portable protocols](Protocol) for the measurement sequence. |
 
 The shared OTS sketch also retains an experimental original-v1 profile, documented in its repository README. It is separate from the dedicated two-valve `RheoBoardPCB` program. The instructions below apply to the default DIY build.

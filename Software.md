@@ -1,6 +1,6 @@
 RheoData software notes are in [`software`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/code/software).
 
-The sketch on [Firmware](Firmware) is the RheoBoardOTS DIY controller. Its pin mapping is incompatible with the v1.05 PCB, and it is not the RheoPipette program.
+The installation guide covers the RheoBoardOTS DIY sketch. For the current v2 PCB and earlier boards, see [firmware compatibility](Firmware#firmware-compatibility).
 
 RheoPipette measurement steps are on [Forward pipetting](Protocol-Forward-Pipette) and [Reverse pipetting](Protocol-Reverse-Pipette). They start pressure recording in RheoData and finish it with the Qwiic button.
 

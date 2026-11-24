@@ -1,5 +1,16 @@
-The current version is version 1. This is the same version certified by OSHWA as [US002865](https://certification.oshwa.org/us002865.html).
+RheoBoard project version 1 is certified by OSHWA as [US002865](https://certification.oshwa.org/us002865.html).
+
+## Current PCB
+
+**v2** is the assembled and tested Altium Designer board. See [PCB Design](PCB-Design) for the board marking, project and schematics.
+
+## Earlier revisions
+
+- [v1.05](RheoBoard_v1) — KiCad 10 design with [fabrication and assembly files](BOM#v105-assembly-package).
+- [v1](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1) — original KiCad design.
+- [Earlier Altium project](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/7b488b7e0867bf857df016b13881cf4e57572d25/RheoBoard_PCB/RheoBoard_V2/RheoBoard_V1.PrjPcb) — v1 design snapshot.
+- [v0.05 Altium import](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v0.05-altium).
+
+## RheoBoardOTS DIY
 
 The current DIY hardware is a flat 3D-printed panel in PLA (Bambu Lab printer, normal profile). The CAD design for RheoBoardOTS is [`RheoBoardOTS_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD): layout drawings, plates to print, the other parts to print, and a tray for each electronics board. The GL45 cap and tube are on [Sensing Setup](Sensing-Setup). The CAD is in [`Sensing Setup`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/Sensing%20Setup). Concept visuals are in [`concept`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/concept).
-
-The current KiCad PCB revision in [`RheoBoard_PCB`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB) is v1.05. It remains a prototype within repository version 1. The earlier native v1 and Altium-import designs are retained as historical files.

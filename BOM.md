@@ -1,4 +1,6 @@
-This page covers the current **RheoBoard v1.05 PCB**. For the DIY panel, use [Parts to buy](Parts-to-buy); for RheoPipette, use [Portable parts to buy](Portable-parts-to-buy).
+The current **RheoBoard v2 PCB** uses two ZR370 pumps and two external FA0520E valves connected at J8 and J9. Component designators and footprints are in the v2 Altium schematics and layout. [PCB Design](PCB-Design)
+
+The ordering files below are for the earlier **v1.05** board only. For the DIY panel, see [Parts to buy](Parts-to-buy). For RheoPipette, see [Portable parts to buy](Portable-parts-to-buy).
 
 ## v1.05 assembly package
 

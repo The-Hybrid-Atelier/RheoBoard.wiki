@@ -19,7 +19,8 @@ Disconnect USB, battery, and 12 V before wiring, soldering, or changing tubing.
 ### PCB
 
 - First check unloaded rails with the controller and loads disconnected, using a current-limited supply.
-- **v1.05:** connect the host at **J9**, not the local powered sensor ports. See [PCB connections and rails](PCB-Design).
+- **v2** uses J8 and J9 for the two 6 V valves. Check the PCB revision before connecting a host cable. [PCB Design](PCB-Design)
+- **v1.05** uses J9 for the ESP32 host. Its local powered sensor ports have a different connection. [v1.05 connectors](PCB-Design#connectors)
 - **Original v1:** follow its host-power instructions listed in References to avoid tying regulator outputs together. Do not hot-plug.
 
 ## Battery
@@ -35,7 +36,7 @@ Disconnect USB, battery, and 12 V before wiring, soldering, or changing tubing.
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/safety/burn.png" width="72" alt="Hot soldering iron">
 
 - Disconnect all power; avoid touching the hot iron.
-- See [Assembly tools](Assembly-tools) and [PCB assembly scope](BOM#v105-assembly-package) for parts requiring soldering.
+- See [Assembly tools](Assembly-tools) and the [v1.05 assembly scope](BOM#v105-assembly-package) for parts requiring soldering.
 
 ## Air and pumps
 

@@ -13,11 +13,11 @@
 - [Parts to 3D print](Parts-to-3D-print)
 - [Assembly instructions](Assembly-instructions)
 
-#### RheoBoard_v1 - PCB
+#### RheoBoard PCB
 
-- [RheoBoard_v1](RheoBoard_v1)
+- [v2 PCB design](PCB-Design)
 - [BOM](BOM)
-- [PCB Design](PCB-Design)
+- [Earlier revisions](Versions#earlier-revisions)
 
 #### RheoPipette - Portable
 

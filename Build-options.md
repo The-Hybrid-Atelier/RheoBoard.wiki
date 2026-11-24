@@ -10,15 +10,11 @@ RheoBoardOTS - DIY uses two air pumps, one valve, an ESP32 with BLE, and a Qwiic
 
 **Next:** [Parts to buy](Parts-to-buy).
 
-## [RheoBoard v1.05 - PCB](RheoBoard_v1)
+## [RheoBoard v2 - PCB](PCB-Design)
 
-RheoBoard v1.05 is the current custom PCB prototype within repository version 1. The 109 × 126.4 mm board has two copper layers, is 1.6 mm thick, and takes regulated 12 V power. It provides two pump channels, two external-valve channels, an MPRLS pressure sensor, and a Qwiic interface to an external ESP32 Thing Plus controller.
+The assembled and tested v2 board has two pump channels and connectors for two external valves. Look for the `RheoBoard_V2` marking on the PCB.
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-board-perspective.png" width="1000" alt="Angled KiCad render of RheoBoard v1.05 with pump models, PCA9685 control, MPRLS pressure sensing and Qwiic host interface">
-
-Perspective view of the current v1.05 board, rendered from its KiCad design and 3D models. Pumps U8/U11 are shown but are ordered separately. See [PCB Design](PCB-Design) for the schematic, copper layout, and board top view.
-
-**Next:** [BOM](BOM).
+[Earlier PCB revisions](Versions#earlier-revisions)
 
 ## [RheoPipette - Portable](RheoPipette)
 

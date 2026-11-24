@@ -1,4 +1,4 @@
-Repository **version 1**; current PCB revision **v1.05**.
+The current custom PCB is **v2**. The repository release is **version 1**. [Version history](Versions)
 
 ## RheoBoardOTS - DIY
 
@@ -11,15 +11,13 @@ Repository **version 1**; current PCB revision **v1.05**.
 
 [Parts and ratings](Parts-to-buy) · [Print dimensions](Parts-to-3D-print) · [Wiring](Assembly-instructions) · [Firmware mapping and defaults](Firmware#i2c-addresses)
 
-## PCB v1.05
+## PCB v2
 
-- **109 × 126.4 mm**, two copper layers, **1.6 mm** thick.
-- Regulated **12 V** input; nominal **4.5 V pump, 5.4 V valve, 3.3 V logic** rails.
-- Two pump channels, two external-valve channels, onboard MPRLS.
-- External ESP32 host at **J9**; PCA9685 drives pumps and valves.
-- Assembly package: **142 positions**, including five through-hole connectors; pumps excluded.
+- **136.04 × 88.34 mm** board outline with two copper layers.
+- **12 V** input at J6. The pump rail is **4.5 V** and the valve rail is **6 V** nominal.
+- Two ZR370 pumps and two FA0520E valves. The external valves connect at **J8** and **J9**.
 
-[PCB design and connectors](PCB-Design) · [BOM and order files](BOM)
+[Altium project and board layout](PCB-Design) · [Firmware compatibility](Firmware#firmware-compatibility)
 
 ## RheoPipette - Portable
 
@@ -31,5 +29,17 @@ Repository **version 1**; current PCB revision **v1.05**.
 [Portable parts](Portable-parts-to-buy) · [Print files](Portable-parts-to-3D-print) · [Protocols](Protocol)
 
 Check [firmware compatibility](Firmware#firmware-compatibility) for the exact build; DIY controls and timing do not apply to every version.
+
+## Earlier revisions
+
+### PCB v1.05
+
+- **109 × 126.4 mm**, two copper layers, **1.6 mm** thick.
+- Regulated **12 V** input; nominal **4.5 V pump, 5.4 V valve, 3.3 V logic** rails.
+- Two pump channels, two external-valve channels, onboard MPRLS.
+- External ESP32 host at **J9**; PCA9685 drives pumps and valves.
+- Assembly package: **142 positions**, including five through-hole connectors; pumps excluded.
+
+[v1.05 board overview](RheoBoard_v1) · [v1.05 BOM and order files](BOM#v105-assembly-package)
 
 [References](Citation-and-Acknowledgements#support-page-references)

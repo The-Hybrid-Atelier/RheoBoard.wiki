@@ -6,9 +6,11 @@
 
 **Welcome to the RheoBoard wiki.**
 
-<a href="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/home-versions.png?v=dd5ae6e24419"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/home-versions.png?v=dd5ae6e24419" alt="RheoBoard versions"></a>
+<a href="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/home-versions.png?v=dd5ae6e24419"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/home-versions.png?v=dd5ae6e24419" alt="RheoBoard builds, including the earlier v1.05 PCB in panel (c)"></a>
 
-RheoBoard is an open, low-cost rheology device. It reads how a soft or viscous sample responds when the sample is pulled into a tube and pushed back out. A digital pressure sensor on that air line records the trace. The DIY controller sends REP pressure samples over Bluetooth; its USB log reports phases and sample count. Three builds share this measurement: RheoBoardOTS - DIY, RheoBoard_v1 - PCB, and RheoPipette - Portable. It is for teaching and research laboratories, not a medical or safety-critical device.
+The PCB pictured in panel (c) is the earlier v1.05 revision.
+
+RheoBoard is an open, low-cost rheology device. It reads how a soft or viscous sample responds when the sample is pulled into a tube and pushed back out. A digital pressure sensor on that air line records the trace. The DIY controller sends REP pressure samples over Bluetooth; its USB log reports phases and sample count. Three builds share this measurement: RheoBoardOTS - DIY, [RheoBoard v2 PCB](PCB-Design), and RheoPipette - Portable. It is for teaching and research laboratories, not a medical or safety-critical device.
 
 ## License
 
@@ -16,7 +18,7 @@ Hardware designs are CERN-OHL-W-2.0. Firmware is MIT. Documentation is [CC BY-SA
 
 <a href="https://certification.oshwa.org/us002865.html"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/oshwa-certification-mark-US002865-wide.svg" alt="OSHW certification mark US002865" height="48"></a>
 
-The current version is version 1. This is the same version certified by OSHWA as [US002865](https://certification.oshwa.org/us002865.html). See [Certification](Certification).
+RheoBoard project version 1 is certified by OSHWA as [US002865](https://certification.oshwa.org/us002865.html). See [Certification](Certification).
 
 ## Authors
 

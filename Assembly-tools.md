@@ -18,9 +18,9 @@
 
 ## PCB
 
-- KiCad 10 to inspect or edit [design files](PCB-Design).
+- Use Altium Designer for the current [v2 PCB](PCB-Design). The earlier v1.05 project opens in KiCad 10.
 - Multimeter and current-limited 12 V supply for unloaded checks.
-- Soldering iron and solder for separately fitted parts: [assembly scope](BOM#v105-assembly-package).
+- Soldering iron and solder for separately fitted parts. See the [v1.05 assembly package](BOM#v105-assembly-package) if building that revision.
 
 [Safety](Safety) · [Firmware compatibility](Firmware#firmware-compatibility)
 
