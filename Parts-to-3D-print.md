@@ -47,9 +47,7 @@ Print the trays and valve holder flat side down at 100% scale in millimetres.
 
 <a id="qwiic-button-holder"></a>
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/MicroPressure_tray_with_module.png" width="720" alt="SparkFun MicroPressure seated in its tray, angled view and top view">
-
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/Qwiic_Button_in_MicroPressure_tray.png" width="720" alt="Angled and top views of the Qwiic Button seated in the shared MicroPressure tray">
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/MicroPressure-and-Qwiic-Button-trays.png" width="720" alt="MicroPressure sensor above and Qwiic Button below, each in a copy of the same tray. Angled views are on the left and top views on the right.">
 
 [MicroPressure tray](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/MicroPressure_tray.stl) · **2 copies** · 44.4 × 32.4 × 5 mm. Print one for the MicroPressure sensor and one for the Qwiic Button. Face the Qwiic connectors toward the open edges.
 
