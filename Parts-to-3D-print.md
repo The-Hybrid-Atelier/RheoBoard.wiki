@@ -61,9 +61,7 @@ Print the trays and valve holder flat side down at 100% scale in millimetres.
 
 [Print 1 holder per valve](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.stl) · 18.6 × 14.1 × 4 mm. On DIY and all PCB revisions, the white head faces the open end.
 
-[Edit the SolidCraft 0.30.1 project](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.sc) · [Download the STEP model](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.step)
-
-The photographed panel uses the [zip-tied valve bracket](#parts-to-print).
+This holder was designed in SolidCraft.
 
 ### GL45 sensing parts
 
