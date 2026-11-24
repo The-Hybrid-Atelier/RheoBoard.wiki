@@ -1,23 +1,17 @@
-The current DIY hardware is the flat 3D-printed panel. The CAD design is [`RheoBoardOTS_CAD`](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD): layout drawings, plates to print, the other parts to print, and a tray for each electronics board. The GL45 cap and tube are on [Sensing Setup](Sensing-Setup). Print files and previews for the panel are on [Parts to 3D print](Parts-to-3D-print).
+RheoBoardOTS runs a [REP](What-is-REP) using two air pumps, one valve and a Qwiic MicroPressure sensor on a flat 3D-printed panel. An ESP32 streams pressure readings over BLE and controls the actuators through a PCA9685 and two L298N drivers.
+
+1. [Buy the parts](Parts-to-buy).
+2. [Print the panel, holders and trays](Parts-to-3D-print).
+3. [Assemble, wire and test the panel](Assembly-instructions). Check the REP log in the USB Serial Monitor.
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-labeled-overview.png?v=b43b52849bda" width="720" alt="Labeled RheoBoardOTS panel overview">
 
-RheoBoardOTS panel. Wiring and tubing hidden for clarity.
+Component layout. [Panel CAD](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD) · [GL45 cap and sensing tube](Sensing-Setup)
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/panel/assembly-open.jpg" width="720" alt="RheoBoardOTS enclosure with the lid off">
 
 Enclosure concept with the lid off.
 
-RheoBoardOTS - DIY uses two air pumps, one valve, an ESP32 with BLE, a PCA9685, and a Qwiic MicroPressure sensor. On command, it runs a REP ([What is REP?](What-is-REP)) and streams the pressure trace.
-
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-built-panel.jpg" width="720" alt="Actual wired RheoBoardOTS panel">
 
-Actual wired panel.
-
-This route finishes with the panel assembled, the firmware started, and one REP log checked in USB Serial Monitor. REP pressure samples are sent over BLE; they are not displayed in that USB log.
-
-1. Buy the parts on [Parts to buy](Parts-to-buy).
-2. Print the parts on [Parts to 3D print](Parts-to-3D-print).
-3. Mount, wire, and check the panel on [Assembly instructions](Assembly-instructions).
-
-**Next:** [Parts to buy](Parts-to-buy).
+Assembled DIY panel.
