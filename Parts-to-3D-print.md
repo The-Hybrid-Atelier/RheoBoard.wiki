@@ -2,8 +2,6 @@ Print list for one RheoBoardOTS DIY panel with two pumps and one valve.
 
 ## Print these
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/rheoboardots-labeled-overview.png?v=b43b52849bda" width="480" alt="Labeled overview of the RheoBoardOTS panel">
-
 | Printed part | Qty | STL file |
 |---|---|---|
 | Two-L298N base plate | **1** | [`part_01_large_two_L298N.stl`](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/BuildYourOwn/RheoBoardOTS/cad/RheoBoardOTS_CAD/part_01_large_two_L298N.stl) |
@@ -22,7 +20,9 @@ The [built panel](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/Rheo
 
 ### Layout
 
-<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/plate_two_L298N_top.png" width="720" alt="Top layout drawing of the two-L298N plate, 218 by 208 by 3 mm">
+<a href="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/rheoboardots-plate-and-panel.png"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/ots/rheoboardots-plate-and-panel.png" width="1100" alt="Two-L298N mounting plate drawing on the left and labeled RheoBoardOTS panel on the right"></a>
+
+The ESP32 and PCA9685 positions are reversed between the two views.
 
 ### Plates to print
 
