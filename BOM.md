@@ -5,7 +5,11 @@ Building the KiCad v1.05 board? [Open the v1.05 BOM, placement file and ordering
 
 ## v2 components
 
-Quantities are for one RheoBoard v2. The Altium design contains **120 electronic component positions**, **two board-mounted pumps**, **two external valves** and **11 bare test pads**. Part numbers describe the design. Check the package notes before ordering replacements for the tested board.
+**[Download the v2 purchasing BOM (Excel)](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/BOM/BOM_RheoBoard_v2.xlsx)** for supplier part numbers and quantities. Enter unit prices to calculate costs for your build.
+
+Nine v1.05 purchasing entries cover 24 positions per v2 build, including the pumps and valves. The workbook marks exact matches, compatible alternatives and parts that need review.
+
+One v2 board uses **120 electronic components**, **two board-mounted pumps** and **two external valves**. The **11 bare test pads** are etched into the board.
 
 [Download the v2 design BOM (CSV)](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/files/RheoBoard_v2-design-BOM.csv) · [Main schematic](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v2/Altium/MAIN.SchDoc) · [Power schematic](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v2/Altium/POWER.SchDoc) · [v2 PCB Design](PCB-Design)
 
@@ -83,6 +87,6 @@ Quantities are for one RheoBoard v2. The Altium design contains **120 electronic
 | `VALE_1`, `VALE_2` | 2 | FA0520E, 6 V valve | External, one each at J8 and J9 |
 | `PUMP1`, `PUMP2`, `VALE1`, `VALE2`, `12V`, `6V`, `4V5`, `3V3`, `GND` (×3) | 11 | 1 mm copper probe pad | Etched into the PCB |
 
-The pump and valve model numbers above come from the Altium symbol descriptions. For replacement components, check the fitted inductors at L1/L2 and flyback diodes at D12/D13/D18/D19 against the PCB lands. Allow for the 6 V regulator’s output tolerance when selecting C17/C18.
+The pump and valve models come from the Altium symbol descriptions. In Excel, filter **Selection** to **Review** to see the flagged inductors, flyback diodes, green LEDs, 100 nF capacitors with conflicting tolerances, and C17/C18 on the 6 V rail.
 
 [v2 overview](RheoBoard_v2%28under-developing%29) · [v2 PCB layout](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v2/Altium/RheoBoard_v2.PcbDoc)

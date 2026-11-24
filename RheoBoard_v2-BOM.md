@@ -1,6 +1,6 @@
 ## v2 components
 
-**[Open the full RheoBoard v2 BOM](BOM#v2-components)** · [Download the v2 design BOM (CSV)](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/files/RheoBoard_v2-design-BOM.csv)
+**[Open the full RheoBoard v2 BOM](BOM#v2-components)** · [Purchasing workbook (Excel)](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/BOM/BOM_RheoBoard_v2.xlsx) · [Design BOM (CSV)](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/files/RheoBoard_v2-design-BOM.csv)
 
 The Altium BOM lists quantities, part numbers, PCB references and package notes for one board.
 
