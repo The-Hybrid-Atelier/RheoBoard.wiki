@@ -1,13 +1,5 @@
 The current custom PCB revision is v1.05, within repository version 1: a prototype, 1.6 mm thick, with two copper layers. The board carries power regulation, drivers for two pumps and two external valves, an MPRLS pressure sensor, and Qwiic connectors. The ESP32 Thing Plus is the master controller, and it connects over Qwiic.
 
-## FA0520E valve holder
-
-All RheoBoard PCB revisions and RheoBoardOTS DIY share this valve-holder design. Four low stops locate three sides of the metal valve frame and leave the plastic head open.
-
-**[Download the SolidCraft 0.30.1 project (.sc)](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.sc)** · [STEP model](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.step) · [Printable STL](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.stl)
-
-<a href="https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/mechanical/valve-holder/FA0520E-valve-holder.stl"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/fa0520e-valve-holder.png" width="420" alt="FA0520E valve holder with a flat base and four raised stops around three sides"></a>
-
 ## v1.05 files and libraries
 
 Open `RheoBoard_v1.05.kicad_pro` in KiCad 10. The project uses one schematic sheet.
@@ -88,6 +80,18 @@ U7, the PCA9685, drives the pumps and valves; the valve outputs use PWM5/PWM6.
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/v105-sch-mprls-5de8b1fd.png" width="640" alt="Current v1.05 MPRLS U5 with U14 reset supervisor and C70">
 
 `5_Pressure Sensor`. U5 is the MPRLS pressure sensor. U14 (TLV803EA29DBZR) and C70 sit inside this block, above U5, on +3V3; U14 drives U5 RES to hold the sensor in reset during supply startup.
+
+## FA0520E valve holder
+
+On the v1.05 board, the two valve positions are marked **VALVE U9** and **VALVE U10** on the component side. Place one holder at each position you use. The flat base sits over the round hole beside the two-pin connector. Face the open side toward the board edge so the valve’s white plastic head and tubing ports extend past it.
+
+<img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/fa0520e-valve-holder-on-pcb-v105.png" width="960" alt="Top view of the v1.05 PCB locating U9 and U10, with an angled detail showing the empty holder at U9 and a valve seated at U10 with its white head extending past the board edge.">
+
+The illustration shows the printed holder at both positions and a simplified FA0520E at U10. The four stops locate the metal frame on three sides. Use double-sided tape under the flat base and check the valve and tubing clearance before securing the valve to the holder.
+
+All RheoBoard PCB revisions and RheoBoardOTS DIY share the same [three-sided holder](https://github.com/The-Hybrid-Atelier/RheoBoard/wiki/Parts-to-3D-print#shared-fa0520e-valve-holder).
+
+**[Download the SolidCraft 0.30.1 project (.sc)](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.sc)** · [STEP model](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.step) · [Printable STL](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.stl)
 
 ## PCB layout
 
