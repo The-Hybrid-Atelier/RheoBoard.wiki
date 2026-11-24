@@ -4,7 +4,9 @@ The current custom PCB revision is v1.05, within repository version 1: a prototy
 
 All RheoBoard PCB revisions and RheoBoardOTS DIY share this valve-holder design. Four low stops locate three sides of the metal valve frame and leave the plastic head open.
 
-[SolidCraft 0.30.1 project](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/mechanical/valve-holder/FA0520E-valve-holder.sc) · [STEP model](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/mechanical/valve-holder/FA0520E-valve-holder.step) · [Printable STL](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/mechanical/valve-holder/FA0520E-valve-holder.stl)
+**[Download the SolidCraft 0.30.1 project (.sc)](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.sc)** · [STEP model](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.step) · [Printable STL](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/mechanical/valve-holder/FA0520E-valve-holder.stl)
+
+<a href="https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/mechanical/valve-holder/FA0520E-valve-holder.stl"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/img/cad/fa0520e-valve-holder.png" width="420" alt="FA0520E valve holder with a flat base and four raised stops around three sides"></a>
 
 ## v1.05 files and libraries
 
