@@ -20,7 +20,7 @@ Disconnect USB, battery, and 12 V before wiring, soldering, or changing tubing.
 
 - First check unloaded rails with the controller and loads disconnected, using a current-limited supply.
 - **v2** uses J8 and J9 for the two 6 V valves. Check the PCB revision before connecting a host cable. [PCB Design](PCB-Design)
-- **v1.05** uses J9 for the ESP32 host. Its local powered sensor ports have a different connection. [v1.05 connectors](PCB-Design#connectors)
+- **v1.05** uses J9 for the ESP32 host. Its local powered sensor ports have a different connection. [v1.05 connectors](RheoBoard_v1#connectors)
 - **Original v1:** follow its host-power instructions listed in References to avoid tying regulator outputs together. Do not hot-plug.
 
 ## Battery
