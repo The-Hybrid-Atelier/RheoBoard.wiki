@@ -101,7 +101,7 @@ Both copper layers are shown from the component side.
 
 109 × 126.4 mm · 1.6 mm thick · 2 copper layers
 
-[Fabrication files](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing) · [Assembly package and separate purchases](BOM#v105-assembly-package) · [Firmware compatibility](Firmware#firmware-compatibility)
+[Fabrication files](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing) · [Assembly package and separate purchases](RheoBoard_v1.05-BOM#v105-assembly-package) · [Firmware compatibility](Firmware#firmware-compatibility)
 
 <a id="v2-files-and-libraries"></a>
 <a id="v2-altium-project"></a>

@@ -12,4 +12,4 @@ Connect regulated 12 V at J6. Valve 1 plugs into J8 and valve 2 into J9. The ext
 
 [Altium project download](RheoBoard_v2-PCB-Design#v2-files-and-libraries) · [Circuit diagrams](RheoBoard_v2-PCB-Design#schematic) · [Top and bottom copper](RheoBoard_v2-PCB-Design#pcb-layout)
 
-[Bill of materials](RheoBoard_v2-BOM) · [Earlier PCB revisions, including v1.05](Versions#earlier-revisions)
+[Bill of materials](BOM#v2-components) · [Earlier PCB revisions, including v1.05](Versions#earlier-revisions)

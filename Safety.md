@@ -36,7 +36,7 @@ Disconnect USB, battery, and 12 V before wiring, soldering, or changing tubing.
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/safety/burn.png" width="72" alt="Hot soldering iron">
 
 - Disconnect all power; avoid touching the hot iron.
-- See [Assembly tools](Assembly-tools) and the [v1.05 assembly scope](BOM#v105-assembly-package) for parts requiring soldering.
+- See [Assembly tools](Assembly-tools) and the [v1.05 assembly scope](RheoBoard_v1.05-BOM#v105-assembly-package) for parts requiring soldering.
 
 ## Air and pumps
 

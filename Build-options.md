@@ -16,7 +16,7 @@ The assembled and tested v2 board has two pump channels and connectors for two e
 
 <img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/pcb-v2-connector-locations.png" width="700" alt="RheoBoard v2 component side with the pump positions and valve connectors marked">
 
-[Bill of materials](RheoBoard_v2-BOM) · [PCB Design](RheoBoard_v2-PCB-Design) · [Earlier PCB revisions](Versions#earlier-revisions)
+[Bill of materials](BOM#v2-components) · [PCB Design](RheoBoard_v2-PCB-Design) · [Earlier PCB revisions](Versions#earlier-revisions)
 
 ## [RheoPipette - Portable](RheoPipette)
 

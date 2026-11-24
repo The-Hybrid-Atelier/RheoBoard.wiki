@@ -1,31 +1,88 @@
-This page covers the **RheoBoard v1.05 PCB**. For the DIY panel, use [Parts to buy](Parts-to-buy); for RheoPipette, use [Portable parts to buy](Portable-parts-to-buy).
+<a id="v105-assembly-package"></a>
+<a id="full-component-reference"></a>
 
-## v1.05 assembly package
+Building the KiCad v1.05 board? [Open the v1.05 BOM, placement file and ordering guide](RheoBoard_v1.05-BOM#v105-assembly-package).
 
-Use the [JLCPCB order folder](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/JLCPCB) and its ordering guide. Upload these three matching files together:
+## v2 components
 
-| Item | File | Use |
-|---|---|---|
-| Fabrication ZIP | [RheoBoard_v1.05_fabrication.zip](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/JLCPCB/RheoBoard_v1.05_fabrication.zip) | PCB fabrication upload |
-| Assembly BOM | [BOM_RheoBoard_v1.05_no_pumps.csv](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/JLCPCB/BOM_RheoBoard_v1.05_no_pumps.csv) | 142 component positions; pumps excluded |
-| Placement file (CPL) | [CPL_RheoBoard_v1.05_no_pumps.csv](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/JLCPCB/CPL_RheoBoard_v1.05_no_pumps.csv) | Matching positions and rotations for those 142 parts |
+Quantities are for one RheoBoard v2. The Altium design contains **120 electronic component positions**, **two board-mounted pumps**, **two external valves** and **11 bare test pads**. Part numbers describe the design. Check the package notes before ordering replacements for the tested board.
 
-The assembly BOM includes **142 positions per board**: 137 surface-mount parts and five through-hole connectors (`J2`, `J3`, `J19`, `U9`, `U10`). It contains 51 BOM groups and 46 distinct LCSC part codes. `U9` and `U10` are the valve connectors, not the external valves.
+[Download the v2 design BOM (CSV)](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/files/RheoBoard_v2-design-BOM.csv) · [Main schematic](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v2/Altium/MAIN.SchDoc) · [Power schematic](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v2/Altium/POWER.SchDoc) · [v2 PCB Design](RheoBoard_v2-PCB-Design)
 
-For five assembled boards, set **both PCB quantity and assembly quantity to 5**, and choose **Standard PCBA, Top Side**, as specified in the order folder's guide.
+### Control, sensing and power
 
-The two pumps (`U8`, `U11`) are excluded from the assembly package. Pumps, the external ESP32 controller, power supplies, valves, cables, and tubing are separate purchases. Review current part availability and placements before ordering; follow the order folder's component-handling instructions.
+| References | Qty | Component | Manufacturer and schematic part number |
+|---|---:|---|---|
+| `U1` | 1 | 16-channel PWM controller · TSSOP-28 | NXP Semiconductors `PCA9685PW,118` |
+| `S1` | 1 | 25 psi absolute pressure sensor · MPRLS, I²C | Honeywell `MPRLS0025PA00001A` |
+| `U2`, `U3` | 2 | 3 A step-down regulator · SOT-563 · U2 supplies 4.5 V and U3 supplies 6 V | Texas Instruments `TPS563203DRLR` |
+| `U4` | 1 | 3 A step-down regulator · SOT-23-6 · 3.3 V output | Texas Instruments `TPS56339DDCT` |
+| `L1`, `L2` | 2 | 2.2 µH inductor · 12.5 × 12.5 mm footprint. The listed part cannot span the 7 mm pad gap. | Vishay `IFSC1515AHER2R2M01` |
+| `L3` | 1 | 4.7 µH inductor · 6.8 × 6.5 mm footprint | Sumida `0630CDMCCDS-4R7MC` |
+| `D8` | 1 | P-channel MOSFET · SOT-23 | Diodes Inc. `DMG3415U-7` |
+| `D9` | 1 | 5.1 V Zener · SOD-123 | Diodes Inc. `BZT52C5V1-7-F` |
 
-## Full component reference
+### Drivers and indicators
 
-The [full BOM workbook](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/BOM/BOM_RheoBoard_v1.05.xlsx) contains the component reference and substitution requirements. Use it when sourcing parts; use the matching assembly CSV files above for the complete no-pump order.
+| References | Qty | Component | Manufacturer and schematic part number |
+|---|---:|---|---|
+| `D1`, `D3`, `D5`, `D7`, `D14`, `D15`, `D20`, `D21` | 8 | N-channel MOSFET · SOT-23 | Alpha & Omega `AO3400A` |
+| `D12`, `D13`, `D18`, `D19` | 4 | 3 A, 40 V flyback diode · SMB footprint, SMC listed part | onsemi `SS34` |
+| `LED1`, `LED2`, `LED3`, `lLED1`, `lLED2`, `lLED3` | 6 | Red indicator · 0805 | ams OSRAM `LS R976-NR-1-0-20-R18` |
+| `D10`, `D11`, `D16`, `D17`, `LED4`, `LED5`, `LED6` | 7 | Green LED · 0805 footprint, 0603 listed part | Lite-On `LTST-C190GKT` |
 
-The older SMT-only BOM and CPL outside the JLCPCB order folder omit the five through-hole connectors. Do not mix those exports with the 142-position package.
+### Connectors, switches and test points
 
-[Earlier revisions](Versions).
+| References | Qty | Component | Manufacturer and schematic part number |
+|---|---:|---|---|
+| `J1`, `J3`, `J4`, `J5` | 4 | 4-pin Qwiic connector · SMD | SparkFun `14417` |
+| `J2`, `J7` | 2 | 4-pin header · 2.54 mm, through-hole | Samtec `TS-104-T-A` |
+| `J6` | 1 | DC barrel jack · 2.1 × 5.5 mm | Würth Elektronik `694106301002` |
+| `J8`, `J9` | 2 | 2-pin XH valve header · 2.50 mm, through-hole | JST `B2B-XH-A` |
+| `SW1`, `SW2`, `SW3`, `SW4` | 4 | Momentary tactile switch · through-hole | Omron `B3F-1020` |
+| `TP1`, `TP2` | 2 | White miniature test point · through-hole | Keystone `5002` |
 
-**Next:** [PCB Design](PCB-Design).
+### Capacitors
 
-<a id="v2-components"></a>
+| References | Qty | Component | Manufacturer and schematic part number |
+|---|---:|---|---|
+| `C1`, `C2`, `C3`, `C5`, `C6`, `C9`, `C12`, `C19`, `C20`, `C21`, `C22` | 11 | 100 nF, 50 V · 0805 | Nextgen `0805B104K500BD` |
+| `C4` | 1 | 1 nF, 50 V · 0805 | Yageo Group `C0805C102K5HACAUTO` |
+| `C7`, `C8`, `C10`, `C11` | 4 | 10 µF, 50 V · 0805 | Nextgen `0805W106K500CC` |
+| `C13`, `C14` | 2 | 18 pF, 50 V · 0805 | Yageo Group `C0805C180J5HACTU` |
+| `C15`, `C16`, `C25`, `C26` | 4 | 22 µF, 6.3 V · 0603 | Murata `GRM188C80J226ME15D` |
+| `C17`, `C18` | 2 | 22 µF, 6.3 V · 0603, on the 6 V valve rail | Murata `GRM188C80J226ME15D` |
+| `C23`, `C24` | 2 | 10 µF, 25 V · 0805 | Nextgen `0805W106K250CC` |
+| `C28`, `C29`, `C30`, `C31` | 4 | 100 µF, 25 V polymer · 10 × 12.4 mm, matching the PCB lands | Würth Elektronik `875075561005` |
 
-[RheoBoard v2 Altium BOM](RheoBoard_v2-BOM)
+### Resistors (0805)
+
+| References | Qty | Component | Manufacturer and schematic part number |
+|---|---:|---|---|
+| `R21` | 1 | 30 Ω, 1% | Yageo Group `RC0805FR-0730RL` |
+| `R31`, `R32`, `R37`, `R38` | 4 | 100 Ω, 1% | Panasonic `ERJ6ENF1000V` |
+| `R9`, `R10`, `R11`, `R13`, `R14`, `R15`, `R29`, `R30`, `R35`, `R36` | 10 | 220 Ω, 1% | TE Connectivity `CRGCQ0805F220R` |
+| `R25` | 1 | 470 Ω, 5% | TE Connectivity `CRGCQ0805J470R` |
+| `R12`, `R17` | 2 | 1 kΩ, 1% | Yageo Group `RC0805FR-071KL` |
+| `R1`, `R2`, `R3`, `R4`, `R6`, `R7`, `R8`, `R33`, `R34`, `R39`, `R40` | 11 | 10 kΩ, 1% | Vishay `CRCW080510K0FKEA` |
+| `R19` | 1 | 20 kΩ, 1% | Panasonic `ERJ6ENF2002V` |
+| `R27` | 1 | 24 kΩ, 1% | Yageo Group `RC0805FR-0724KL` |
+| `R20` | 1 | 30 kΩ, 1% | Stackpole Electronics `RMCF0805FT30K0` |
+| `R41` | 1 | 36.5 kΩ, 1% | Stackpole Electronics `RMCF0805FT36K5` |
+| `R26` | 1 | 75 kΩ, 1% | Bourns `CR0805-FX-7502ELF` |
+| `R22`, `R23`, `R28` | 3 | 100 kΩ, 1% | Yageo Group `RC0805FR-07100KL` |
+| `R16` | 1 | 130 kΩ, 1% | Yageo Group `RC0805FR-07130KL` |
+| `R24` | 1 | 174 kΩ, 1% | Vishay `CRCW0805174KFKEA` |
+| `R18` | 1 | 270 kΩ, 5% | Yageo Group `RC0805JR-07270KL` |
+
+### Pumps, external valves and bare pads
+
+| References | Qty | Component | Connection |
+|---|---:|---|---|
+| `PUMP_1`, `PUMP_2` | 2 | ZR370-02PM, 4.5 V air pump | Board-mounted pump terminals |
+| `VALE_1`, `VALE_2` | 2 | FA0520E, 6 V valve | External, one each at J8 and J9 |
+| `PUMP1`, `PUMP2`, `VALE1`, `VALE2`, `12V`, `6V`, `4V5`, `3V3`, `GND` (×3) | 11 | 1 mm copper probe pad | Etched into the PCB |
+
+The pump and valve model numbers above come from the Altium symbol descriptions. For replacement components, check the fitted inductors at L1/L2 and flyback diodes at D12/D13/D18/D19 against the PCB lands. Allow for the 6 V regulator’s output tolerance when selecting C17/C18.
+
+[v2 overview](RheoBoard_v2%28under-developing%29) · [v2 PCB layout](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v2/Altium/RheoBoard_v2.PcbDoc)

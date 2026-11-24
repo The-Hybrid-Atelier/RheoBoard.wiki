@@ -40,6 +40,6 @@ Check [firmware compatibility](Firmware#firmware-compatibility) for the exact bu
 - External ESP32 host at **J9**; PCA9685 drives pumps and valves.
 - Assembly package: **142 positions**, including five through-hole connectors; pumps excluded.
 
-[v1.05 board overview](RheoBoard_v1.05) · [v1.05 BOM and order files](BOM#v105-assembly-package)
+[v1.05 board overview](RheoBoard_v1.05) · [v1.05 BOM and order files](RheoBoard_v1.05-BOM#v105-assembly-package)
 
 [References](Citation-and-Acknowledgements#support-page-references)

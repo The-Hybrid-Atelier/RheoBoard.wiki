@@ -4,7 +4,7 @@
 
 ## v2 files and libraries
 
-**[Download the v2 Altium project (ZIP)](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/RheoBoard_v2-Altium.zip)** · [Browse the design files](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v2/Altium) · [v2 bill of materials](RheoBoard_v2-BOM)
+**[Download the v2 Altium project (ZIP)](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/RheoBoard_v2-Altium.zip)** · [Browse the design files](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v2/Altium) · [v2 bill of materials](BOM#v2-components)
 
 Extract the ZIP and open `RheoBoard_v2/Altium/RheoBoard_v2.PrjPcb` in Altium Designer. Keep the schematics, layout and library in the same folder.
 

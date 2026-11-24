@@ -1,6 +1,6 @@
 RheoBoard v1.05 is a custom PCB prototype within repository version 1. The 109 × 126.4 mm board has two copper layers, is 1.6 mm thick, and takes regulated 12 V power. It provides two pump channels, two external-valve channels, an MPRLS pressure sensor, and a Qwiic interface to an external ESP32 Thing Plus controller.
 
-The [v1.05 order folder](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/JLCPCB) contains the matching fabrication ZIP, assembly BOM, placement file, and ordering guide. See [BOM](BOM#v105-assembly-package) for the included parts and separate purchases.
+The [v1.05 order folder](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/JLCPCB) contains the matching fabrication ZIP, assembly BOM, placement file, and ordering guide. See [BOM](RheoBoard_v1.05-BOM#v105-assembly-package) for the included parts and separate purchases.
 
 ## v1.05 board overview
 
@@ -14,4 +14,4 @@ Angled view of the v1.05 KiCad board with pump models U8/U11. The ESP32 Thing Pl
 
 v1.05 schematic on the left and front-copper layout on the right. See [v1.05 PCB Design](PCB-Design#schematic) for individual schematic blocks and layout details.
 
-**Next:** [BOM](BOM).
+**Next:** [BOM](RheoBoard_v1.05-BOM).

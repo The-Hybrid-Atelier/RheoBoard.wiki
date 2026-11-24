@@ -1,0 +1,45 @@
+Group,Designators,Quantity per board,Component,Manufacturer,Design part number or model,Package or assembly note
+"Control, sensing and power",U1,1,"16-channel PWM controller, TSSOP-28",NXP Semiconductors,"PCA9685PW,118",
+"Control, sensing and power",S1,1,"25 psi absolute pressure sensor, MPRLS, I²C",Honeywell,MPRLS0025PA00001A,
+"Control, sensing and power","U2, U3",2,"3 A step-down regulator, SOT-563, U2 supplies 4.5 V and U3 supplies 6 V",Texas Instruments,TPS563203DRLR,
+"Control, sensing and power",U4,1,"3 A step-down regulator, SOT-23-6, 3.3 V output",Texas Instruments,TPS56339DDCT,
+"Control, sensing and power","L1, L2",2,"2.2 µH inductor, 12.5 × 12.5 mm footprint. The listed part cannot span the 7 mm pad gap.",Vishay,IFSC1515AHER2R2M01,PCB footprint 12.5 × 12.5 mm. The listed 4 mm part cannot span the 7 mm pad gap. Match the fitted inductor before ordering.
+"Control, sensing and power",L3,1,"4.7 µH inductor, 6.8 × 6.5 mm footprint",Sumida,0630CDMCCDS-4R7MC,
+"Control, sensing and power",D8,1,"P-channel MOSFET, SOT-23",Diodes Inc.,DMG3415U-7,
+"Control, sensing and power",D9,1,"5.1 V Zener, SOD-123",Diodes Inc.,BZT52C5V1-7-F,
+Drivers and indicators,"D1, D3, D5, D7, D14, D15, D20, D21",8,"N-channel MOSFET, SOT-23",Alpha & Omega,AO3400A,
+Drivers and indicators,"D12, D13, D18, D19",4,"3 A, 40 V flyback diode, SMB footprint, SMC listed part",onsemi,SS34,PCB uses SMB (DO-214AA) lands. The listed onsemi part is SMC (DO-214AB). Match the fitted diode package.
+Drivers and indicators,"LED1, LED2, LED3, lLED1, lLED2, lLED3",6,"Red indicator, 0805",ams OSRAM,LS R976-NR-1-0-20-R18,
+Drivers and indicators,"D10, D11, D16, D17, LED4, LED5, LED6",7,"Green LED, 0805 footprint, 0603 listed part",Lite-On,LTST-C190GKT,PCB uses 0805 lands. The listed Lite-On green LED is 0603.
+"Connectors, switches and test points","J1, J3, J4, J5",4,"4-pin Qwiic connector, SMD",SparkFun,14417,
+"Connectors, switches and test points","J2, J7",2,"4-pin header, 2.54 mm, through-hole",Samtec,TS-104-T-A,
+"Connectors, switches and test points",J6,1,"DC barrel jack, 2.1 × 5.5 mm",Würth Elektronik,694106301002,
+"Connectors, switches and test points","J8, J9",2,"2-pin XH valve header, 2.50 mm, through-hole",JST,B2B-XH-A,
+"Connectors, switches and test points","SW1, SW2, SW3, SW4",4,"Momentary tactile switch, through-hole",Omron,B3F-1020,
+"Connectors, switches and test points","TP1, TP2",2,"White miniature test point, through-hole",Keystone,5002,
+Capacitors,"C1, C2, C3, C5, C6, C9, C12, C19, C20, C21, C22",11,"100 nF, 50 V, 0805",Nextgen,0805B104K500BD,
+Capacitors,C4,1,"1 nF, 50 V, 0805",Yageo Group,C0805C102K5HACAUTO,
+Capacitors,"C7, C8, C10, C11",4,"10 µF, 50 V, 0805",Nextgen,0805W106K500CC,
+Capacitors,"C13, C14",2,"18 pF, 50 V, 0805",Yageo Group,C0805C180J5HACTU,
+Capacitors,"C15, C16, C25, C26",4,"22 µF, 6.3 V, 0603",Murata,GRM188C80J226ME15D,
+Capacitors,"C17, C18",2,"22 µF, 6.3 V, 0603, on the 6 V valve rail",Murata,GRM188C80J226ME15D,The 6.3 V rating is close to the 6 V valve rail. Allow for regulator tolerance when selecting this part.
+Capacitors,"C23, C24",2,"10 µF, 25 V, 0805",Nextgen,0805W106K250CC,
+Capacitors,"C28, C29, C30, C31",4,"100 µF, 25 V polymer, 10 × 12.4 mm, matching the PCB lands",Würth Elektronik,875075561005,The 10 mm Würth package matches the PCB lands. The alternate schematic supplier link refers to an 8 mm part.
+Resistors (0805),R21,1,"30 Ω, 1%",Yageo Group,RC0805FR-0730RL,
+Resistors (0805),"R31, R32, R37, R38",4,"100 Ω, 1%",Panasonic,ERJ6ENF1000V,
+Resistors (0805),"R9, R10, R11, R13, R14, R15, R29, R30, R35, R36",10,"220 Ω, 1%",TE Connectivity,CRGCQ0805F220R,
+Resistors (0805),R25,1,"470 Ω, 5%",TE Connectivity,CRGCQ0805J470R,
+Resistors (0805),"R12, R17",2,"1 kΩ, 1%",Yageo Group,RC0805FR-071KL,
+Resistors (0805),"R1, R2, R3, R4, R6, R7, R8, R33, R34, R39, R40",11,"10 kΩ, 1%",Vishay,CRCW080510K0FKEA,
+Resistors (0805),R19,1,"20 kΩ, 1%",Panasonic,ERJ6ENF2002V,
+Resistors (0805),R27,1,"24 kΩ, 1%",Yageo Group,RC0805FR-0724KL,
+Resistors (0805),R20,1,"30 kΩ, 1%",Stackpole Electronics,RMCF0805FT30K0,
+Resistors (0805),R41,1,"36.5 kΩ, 1%",Stackpole Electronics,RMCF0805FT36K5,
+Resistors (0805),R26,1,"75 kΩ, 1%",Bourns,CR0805-FX-7502ELF,
+Resistors (0805),"R22, R23, R28",3,"100 kΩ, 1%",Yageo Group,RC0805FR-07100KL,
+Resistors (0805),R16,1,"130 kΩ, 1%",Yageo Group,RC0805FR-07130KL,
+Resistors (0805),R24,1,"174 kΩ, 1%",Vishay,CRCW0805174KFKEA,
+Resistors (0805),R18,1,"270 kΩ, 5%",Yageo Group,RC0805JR-07270KL,
+Pumps,"PUMP_1, PUMP_2",2,4.5 V air pump,,ZR370-02PM,Board-mounted. Model from the Altium symbol description.
+External valves,"VALE_1, VALE_2",2,6 V valve,,FA0520E,Connect to J8 and J9. Model from the Altium symbol description.
+Bare test pads,"PUMP1, PUMP2, VALE1, VALE2, 12V, 6V, 4V5, 3V3, GND, GND, GND",11,1 mm copper probe pad,,,Etched copper. No fitted part.
