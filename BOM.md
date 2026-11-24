@@ -1,17 +1,24 @@
-<a id="v105-assembly-package"></a>
-<a id="full-component-reference"></a>
+This BOM covers the **RheoBoard v2 Altium PCB**. For the DIY panel, see [Parts to buy](Parts-to-buy). For RheoPipette, see [Portable parts to buy](Portable-parts-to-buy).
 
-Building the KiCad v1.05 board? [Open the v1.05 BOM, placement file and ordering guide](RheoBoard_v1.05-BOM#v105-assembly-package).
+<a id="v105-assembly-package"></a>
+Building v1.05? Use the [v1.05 KiCad BOM and assembly package](RheoBoard_v1.05-BOM#v105-assembly-package).
 
 ## v2 components
 
-**[Download the v2 purchasing BOM (Excel)](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/BOM/BOM_RheoBoard_v2.xlsx)** for supplier part numbers and quantities. Enter unit prices to calculate costs for your build.
+| Item | File | Use |
+|---|---|---|
+| Purchasing BOM | [BOM_RheoBoard_v2.xlsx](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/BOM/BOM_RheoBoard_v2.xlsx) | Choose parts, set the board quantity and enter unit prices to calculate the parts cost. |
+| Design BOM | [RheoBoard_v2-design-BOM.csv](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/files/RheoBoard_v2-design-BOM.csv) | Look up schematic part numbers, reference designators and quantities for one board. |
+| Bare-board artwork | [Gerber layers](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v2/Manufacturing/Gerber) · [NC drill files](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v2/Manufacturing/NC-Drill) | View the copper, solder mask, silkscreen and drill patterns. |
 
-Nine v1.05 purchasing entries cover 24 positions per v2 build, including the pumps and valves. The workbook marks exact matches, compatible alternatives and parts that need review.
+Each board uses **120 electronic components, two ZR370-02PM pumps and two external FA0520E valves**. For five boards, that is 600 electronic components, 10 pumps and 10 valves. The valve connectors at J8 and J9 count toward the 120. The 11 bare test pads are etched into the PCB.
 
-One v2 board uses **120 electronic components**, **two board-mounted pumps** and **two external valves**. The **11 bare test pads** are etched into the board.
+## Full component reference
 
-[Download the v2 design BOM (CSV)](https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/files/RheoBoard_v2-design-BOM.csv) · [Main schematic](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v2/Altium/MAIN.SchDoc) · [Power schematic](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v2/Altium/POWER.SchDoc) · [v2 PCB Design](PCB-Design)
+The [purchasing workbook](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/RheoBoard_PCB/RheoBoard_v2/BOM/BOM_RheoBoard_v2.xlsx) lists 43 parts groups. It identifies nine v1.05 purchasing entries that cover 24 positions per v2 build. Filter **Selection** to **Review** for the inductors, flyback diodes, green LEDs and two capacitor groups that need a footprint, rating or tolerance check.
+
+<details>
+<summary>View the component list by reference designator</summary>
 
 ### Control, sensing and power
 
@@ -87,6 +94,8 @@ One v2 board uses **120 electronic components**, **two board-mounted pumps** and
 | `VALE_1`, `VALE_2` | 2 | FA0520E, 6 V valve | External, one each at J8 and J9 |
 | `PUMP1`, `PUMP2`, `VALE1`, `VALE2`, `12V`, `6V`, `4V5`, `3V3`, `GND` (×3) | 11 | 1 mm copper probe pad | Etched into the PCB |
 
-The pump and valve models come from the Altium symbol descriptions. In Excel, filter **Selection** to **Review** to see the flagged inductors, flyback diodes, green LEDs, 100 nF capacitors with conflicting tolerances, and C17/C18 on the 6 V rail.
+</details>
 
-[v2 overview](RheoBoard_v2%28under-developing%29) · [v2 PCB layout](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v2/Altium/RheoBoard_v2.PcbDoc)
+[Earlier revisions](Versions)
+
+**Next** · [PCB Design](PCB-Design)
