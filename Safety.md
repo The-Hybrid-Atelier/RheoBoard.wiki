@@ -52,5 +52,3 @@ Disconnect USB, battery, and 12 V before wiring, soldering, or changing tubing.
 - Keep liquid in the tip and the sensor connection dry; allow room for reverse-pipetting excess.
 - Support the adapter and remove tips manually. **Do not use the tip ejector.**
 - Follow the [forward](Protocol-Forward-Pipette) or [reverse](Protocol-Reverse-Pipette) protocol for recording and disposal.
-
-[References](Citation-and-Acknowledgements#support-page-references)
