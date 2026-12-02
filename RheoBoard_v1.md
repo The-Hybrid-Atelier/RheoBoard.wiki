@@ -1,4 +1,4 @@
-The current PCB is [RheoBoard v2](RheoBoard_v2%28under-developing%29). This page covers the earlier **v1.05 KiCad board**. It measures 109 × 126.4 mm and has two copper layers. Its thickness is 1.6 mm and it takes regulated 12 V power. It provides two pump channels, two external-valve channels, an MPRLS pressure sensor, and a Qwiic interface to an external ESP32 Thing Plus controller.
+The current PCB is [RheoBoard v2](RheoBoard_v2). This page covers the earlier **v1.05 KiCad board**. It measures 109 × 126.4 mm and has two copper layers. Its thickness is 1.6 mm and it takes regulated 12 V power. It provides two pump channels, two external-valve channels, an MPRLS pressure sensor, and a Qwiic interface to an external ESP32 Thing Plus controller.
 
 The [v1.05 order folder](https://github.com/The-Hybrid-Atelier/RheoBoard/tree/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/JLCPCB) contains the matching fabrication ZIP, assembly BOM, placement file, and ordering guide. See [v1.05 assembly package](RheoBoard_v1.05-BOM#v105-assembly-package) for the included parts and separate purchases.
 

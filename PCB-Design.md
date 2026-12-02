@@ -1,4 +1,4 @@
-**[RheoBoard v2](RheoBoard_v2%28under-developing%29)** is the current custom PCB. The assembled and tested board is marked `RheoBoard_V2`. It drives two ZR370 pumps and two external FA0520E valves and measures pressure with an onboard MicroPressure sensor.
+**[RheoBoard v2](RheoBoard_v2)** is the current custom PCB. The assembled and tested board is marked `RheoBoard_V2`. It drives two ZR370 pumps and two external FA0520E valves and measures pressure with an onboard MicroPressure sensor.
 
 [Earlier v1.05 KiCad design](RheoBoard_v1.05-PCB-Design)
 

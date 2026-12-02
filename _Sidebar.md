@@ -15,22 +15,22 @@
 
 #### RheoBoard PCB
 
-- [RheoBoard_v1.05](RheoBoard_v1.05)
-  - [BOM](RheoBoard_v1.05-BOM)
-  - [PCB Design](RheoBoard_v1.05-PCB-Design)
-- [RheoBoard_v2(under-developing)](RheoBoard_v2%28under-developing%29)
+- [RheoBoard_v2](RheoBoard_v2)
   - [BOM](BOM#v2-components)
   - [PCB Design](PCB-Design)
 
 #### RheoPipette - Portable
 
 - [RheoPipette](RheoPipette)
-- [Portable parts to buy](Portable-parts-to-buy)
-- [Portable parts to 3D print](Portable-parts-to-3D-print)
-- [Protocol Forward Pipette](Protocol-Forward-Pipette)
-- [Protocol Reverse Pipette](Protocol-Reverse-Pipette)
-- [Video Tutorial](Video-Tutorial)
-- [Tutorial](Tutorial)
+- Parts
+  - [Portable parts to buy](Portable-parts-to-buy)
+  - [Portable parts to 3D print](Portable-parts-to-3D-print)
+- Protocols
+  - [Protocol Forward Pipette](Protocol-Forward-Pipette)
+  - [Protocol Reverse Pipette](Protocol-Reverse-Pipette)
+- Tutorials
+  - [Video Tutorial](Video-Tutorial)
+  - [Tutorial](Tutorial)
 
 ### Code
 
