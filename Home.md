@@ -6,9 +6,7 @@
 
 **Welcome to the RheoBoard wiki.**
 
-<a href="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/home-versions.png?v=dd5ae6e24419"><img src="https://raw.githubusercontent.com/wiki/The-Hybrid-Atelier/RheoBoard/images/home-versions.png?v=dd5ae6e24419" alt="RheoBoard builds, including the earlier v1.05 PCB in panel (c)"></a>
-
-The PCB pictured in panel (c) is the earlier v1.05 revision.
+<a href="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/docs/img/home-versions.png?v=4dca4a7eab78"><img src="https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/docs/img/home-versions.png?v=4dca4a7eab78" alt="RheoBoardOTS panel, enclosure concept, RheoBoard v2 PCB with two pumps, and RheoPipette"></a>
 
 RheoBoard is an open, low-cost rheology device. It reads how a soft or viscous sample responds when the sample is pulled into a tube and pushed back out. A digital pressure sensor on that air line records the trace. The DIY controller sends REP pressure samples over Bluetooth; its USB log reports phases and sample count. Three builds share this measurement: RheoBoardOTS - DIY, [RheoBoard v2 PCB](RheoBoard_v2%28under-developing%29), and RheoPipette - Portable. It is for teaching and research laboratories, not a medical or safety-critical device.
 

@@ -59,7 +59,7 @@ to the product page for authoritative specs.
 | `portable/thing_plus_tray.png` | CAD view of the former ESP32 Thing Plus tray | Rendered from the former `thing_plus_tray.stp`. That file is not in the repository. Not a photograph. |
 | `portable/micropressure_tray.png` | CAD view of the former Qwiic MicroPressure tray | Rendered from the former `micropressure_tray.stp`. That file is not in the repository. Not a photograph. |
 | `portable/battery_tray.png` | CAD view of the former battery tray | Rendered from the former `battery_tray.stp`. That file is not in the repository. Not a photograph. |
-| `../images/home-versions.png` | Four-panel Home figure | (a) Labeled RheoBoardOTS overview, wiring and tubing hidden for clarity. (b) Open gray enclosure concept. (c) Illustration of the v1.05 board; use the native renders and drawings linked from PCB Design for design details. (d) Current RheoPipette. |
+| [Repository Home banner](https://raw.githubusercontent.com/The-Hybrid-Atelier/RheoBoard/main/docs/img/home-versions.png?v=4dca4a7eab78) | Four-panel Home figure | (a) Labeled RheoBoardOTS panel. (b) Open enclosure concept. (c) Angled RheoBoard v2 PCB with both pumps. (d) RheoPipette. |
 
 ## Notes
 
