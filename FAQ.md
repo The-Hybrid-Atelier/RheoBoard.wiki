@@ -34,5 +34,3 @@ No. See [Calibration and measurement](Calibration-and-measurement).
 ## Can I use the pipette's tip ejector?
 
 No. Support the adapter and remove the tip manually.
-
-[References](Citation-and-Acknowledgements#support-page-references)
