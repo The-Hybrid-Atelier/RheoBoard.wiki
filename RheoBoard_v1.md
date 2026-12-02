@@ -29,7 +29,7 @@ Open `RheoBoard_v1.05.kicad_pro` in KiCad 10. The project uses one schematic she
 
 ## Schematic
 
-[Full schematic (PDF)](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/Drawings/RheoBoard_v1.05_schematic.pdf) · [Editable block diagram (SVG)](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/images/custom-pcb-block-diagram-v105.svg)
+[Full schematic (PDF)](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/Manufacturing/Drawings/RheoBoard_v1.05_schematic.pdf) · [Editable block diagram (SVG)](https://github.com/The-Hybrid-Atelier/RheoBoard/blob/main/RheoBoard_PCB/RheoBoard_v1.05/images/custom-pcb-block-diagram-v105.svg)
 
 <a id="overview"></a>
 
