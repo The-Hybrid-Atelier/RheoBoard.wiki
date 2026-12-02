@@ -29,17 +29,3 @@ The current custom PCB is **v2**. The repository release is **version 1**. [Vers
 [Portable parts](Portable-parts-to-buy) · [Print files](Portable-parts-to-3D-print) · [Protocols](Protocol)
 
 Check [firmware compatibility](Firmware#firmware-compatibility) for the exact build; DIY controls and timing do not apply to every version.
-
-## Earlier revisions
-
-### PCB v1.05
-
-- **109 × 126.4 mm**, two copper layers, **1.6 mm** thick.
-- Regulated **12 V** input; nominal **4.5 V pump, 5.4 V valve, 3.3 V logic** rails.
-- Two pump channels, two external-valve channels, onboard MPRLS.
-- External ESP32 host at **J9**; PCA9685 drives pumps and valves.
-- Assembly package: **142 positions**, including five through-hole connectors; pumps excluded.
-
-[v1.05 board overview](RheoBoard_v1.05) · [v1.05 BOM and order files](RheoBoard_v1.05-BOM#v105-assembly-package)
-
-[References](Citation-and-Acknowledgements#support-page-references)
